@@ -13,6 +13,16 @@ export interface BlogPost {
 /** 全部文章，按日期降序（最新在最前） */
 export const blogPosts: BlogPost[] = [
   {
+    title: "他跟 AI 吵了一架，然后决定只接电话",
+    date: "2026-11-29",
+    url: "/blog/2026-11-29-hang-up-on-the-bot.html",
+  },
+  {
+    title: "谷歌每月给马斯克 9.2 亿美元，租 11 万张显卡",
+    date: "2026-11-29",
+    url: "/blog/2026-11-29-google-pays-musk-rent.html",
+  },
+  {
     title: "苹果告它偷图纸，它反手告苹果堵工厂",
     date: "2026-11-28",
     url: "/blog/2026-11-28-openai-countersues-apple.html",
