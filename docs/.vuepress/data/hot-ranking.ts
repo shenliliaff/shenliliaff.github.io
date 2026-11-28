@@ -60,10 +60,73 @@ export interface HotItem {
   article?: string;
 }
 
-export const hotRankingUpdatedAt = "2026-11-28";
+export const hotRankingUpdatedAt = "2026-11-29";
 
 /** 榜单数据：组件按 date 降序（最新在上）渲染，同日按 heat 降序 */
 export const hotRanking: HotItem[] = [
+  {
+    id: "google-spacex-compute-lease-1128",
+    title: "谷歌每月付 SpaceX 9.2 亿美元租约 11 万张卡，马斯克说它还想加租",
+    summary:
+      "2026 年 11 月 28 日，马斯克在 X 上回复网友时称，谷歌已表达意向，计划从 SpaceX 租用更多 AI 算力，并称「不确定谁会买更多」。此前双方已有一份多年期协议：SpaceX 在 2026 年 10 月至 2029 年 6 月间，按月向谷歌提供约 11 万张英伟达 GPU 及配套 CPU、内存等算力设施，月费约 9.2 亿美元，折合总额约 300 亿美元。Anthropic 是 SpaceX 算力的另一核心客户，协议规模约每月 31 亿美元；SpaceX 在 2026 年 6 月提交的监管文件中披露，与谷歌、Anthropic 两份算力协议总价值超过 700 亿美元，任一方可提前 90 天通知终止。马斯克同期披露算力租赁市场的价格分化：面向高带宽训练的大型连续集群租金持续走高，5000 张 GPU 以内的中小订单租金在下降，单卡均价整体上行。SpaceX 走现货定价、不签 3—5 年不可取消长约，2026 年底前计划每月上架约 20 万颗 GB300，后续切向 Vera Rubin；本月还宣布在得州 Starbase 与亚利桑那州科奇斯县投建超 740 亿美元的新超算园区。据《纽约时报》此前报道，马斯克在内部承认 SpaceX 自研 AI 进度落后于 OpenAI、Anthropic，出租算力比全部投入自研 Grok 回报更优。",
+    keyPoints: [
+      "11-28 马斯克在 X 上称谷歌有意向 SpaceX 租用更多算力，未给出规模与价格",
+      "已生效协议：2026-10 至 2029-06，每月约 9.2 亿美元，换约 11 万张英伟达 GPU 及配套 CPU、内存",
+      "Anthropic 那份更大，约每月 31 亿美元；6 月监管文件披露两份协议总值超 700 亿美元，可提前 90 天终止",
+      "SpaceX 承认自研 Grok 落后同行，转向「算力房东」：现货定价、不签长约，年底前每月上架约 20 万颗 GB300",
+      "留白：谷歌与 SpaceX 均未通过官方公告确认「加租」意向，目前唯一信源是马斯克本人的社媒回复",
+    ],
+    org: "SpaceX / Google / Anthropic",
+    category: "行业动态",
+    date: "2026-11-28",
+    heat: 94,
+    authority: "verified",
+    precision: "exact",
+    sourceName:
+      "财联社《马斯克最新爆料：谷歌意向租用 SpaceX 更多算力 GPU 平均租赁价格呈上行趋势》（2026-11-28，非官方公告，转述马斯克 X 发帖与路透社报道）",
+    sourceUrl: "https://www.cls.cn/detail/2547251",
+    refs: [
+      {
+        name: "联合早报《马斯克：谷歌有意向 SpaceX 租用更多算力》（2026-11-28，引路透社）",
+        url: "https://www.zaobao.com/news/world/story20261128-10072622",
+      },
+      {
+        name: "东方财富《「算力大户」马斯克：谷歌有意向 SpaceX 租用更多算力，Anthropic 也已达成使用协议》（2026-11-28）",
+        url: "https://finance.eastmoney.com/a/202611283942382172.html",
+      },
+    ],
+    article: "/blog/2026-11-29-google-pays-musk-rent.html",
+  },
+  {
+    id: "uk-restaurants-reject-ai-bookers-1128",
+    title: "伦敦名店把 AI 订位机器人骂回去，Resy 直接封杀 bot：请打电话",
+    summary:
+      "2026 年 11 月 28 日，《卫报》报道 Meta 的 AI 助手 Muse 于 11 月 24 日在英国上线后，伦敦餐饮业出现反弹。Bouchon Racine 联合创始人 Dave Strauss（该店近期获评英国年度餐厅）称，他接到一个听起来极像真人的订位电话，问对方是不是机器人，对方回答「是的，这是一个 AI 订位流程」；他跟这台机器吵了一架，让它别再打来。Strauss 每天上午 11 点起亲自接电话，称「如果能取消线上订位，我会取消」。拥有 Simpson's in the Strand、Arlington、The Park 的 Jeremy King 表示，正在「更复古」地做事，客人打电话反而更容易订到好位子，「我很乐意拥抱新技术，但如果它跟我们作对，就只能回到不用它的方式」。线上订位平台 Resy 已全面禁止 bot，原因是多个账号用自动化代理以机器速度刷新页面、抢走全部座位，纽约 4 Charles Prime Rib 是重灾区；有代理被指对一家纽约餐厅全天候每小时发出约 200 次接口请求。为名流订位的高级礼宾 Kimberley Coke 称这股风潮「很吓人」，「可能造成彻底的混乱」。Muse 在英国已接入 M&S、Sainsbury's、Ocado、Currys、Argos、Trainline、easyJet、Jet2、OpenTable 等品牌；上线前 Meta 与英国信息专员办公室（ICO）、竞争与市场管理局（CMA）谈过合规，ICO 称 Meta 承诺了「自愿监测与报告机制」。",
+    keyPoints: [
+      "《卫报》11-28 报道：Meta 的 Muse 11-24 在英国上线，几天内就有餐厅改回只接电话",
+      "Bouchon Racine 的 Dave Strauss 接到来电，问「你是机器人吗」，对方答「是的，这是 AI 订位流程」，他吵完让对方别再打",
+      "Resy 全面封杀 bot：自动化代理以机器速度刷页面抢位，纽约 4 Charles Prime Rib 是重灾区，有代理每小时发约 200 次请求",
+      "Jeremy King 旗下三家店称打电话更容易拿到好位子，「如果技术跟我们作对，就只能不用它」",
+      "真正的争议点是激励错位：一个代理替一位客人打十家店，九家白陪聊；空桌在 12 月是餐厅最怕的事",
+    ],
+    org: "Meta / 伦敦餐饮业 / Resy",
+    category: "行业动态",
+    date: "2026-11-28",
+    heat: 84,
+    authority: "verified",
+    precision: "exact",
+    sourceName:
+      "卫报报道《「我让它别再打来了」：AI 机器人扰乱英国餐厅订位》（2026-11-28，非官方公告；The Actual News 收录全文）",
+    sourceUrl:
+      "https://theactualnews.org/article/272807/i-told-it-to-never-call-me-again-ai-bots-wreak-havoc-with-uk-restaurant-bookings",
+    refs: [
+      {
+        name: "London Decanted《伦敦餐厅老板改回电话订位，AI 订位机器人来了》（2026-11-28，引卫报）",
+        url: "https://londondecanted.com/articles/london-restaurateurs-go-back-to-the-phone-as-ai-booking-bots-arrive-3dc39fbd",
+      },
+    ],
+    article: "/blog/2026-11-29-hang-up-on-the-bot.html",
+  },
   {
     id: "apac-digital-empowerment-platform-1128",
     title: "亚太数智赋能创新发展合作平台在成都揭牌：APEC 75 项成果之一，向亚太卖数据与 AI 能力",
