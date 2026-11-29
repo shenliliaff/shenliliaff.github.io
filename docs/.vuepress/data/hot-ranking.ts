@@ -65,6 +65,58 @@ export const hotRankingUpdatedAt = "2026-11-29";
 /** 榜单数据：组件按 date 降序（最新在上）渲染，同日按 heat 降序 */
 export const hotRanking: HotItem[] = [
   {
+    id: "ttr-bytedance-jv-1129",
+    title: "字节在韩国建 AI 视频合资公司：韩方占 55%，明年初上线，用 TikTok 和剪映分发",
+    summary:
+      "2026 年 11 月 29 日，韩国 AI 公司 TTR 宣布已与字节跳动及中国内容公司「全万权」（音译，韩媒原文 Jungjeon Mankwon）于 11 月 28 日签署正式合同，共同推进 TTR 自研 AI 内容生成平台 Blue Pen Studio 的全球业务。合同覆盖三项内容：字节提供 AI 核心技术、在韩国设立全球合资公司、双方联合运营平台。合资公司由韩方 TTR 持股 55%、中方 45%，TTR 主导；另计划在中国设立一家面向国内市场的合资公司。Blue Pen Studio 将搭载字节的 Seedance 2.5 及下一代 3.0 引擎，TTR 称会把最新引擎率先应用在该平台上。分发依赖字节的渠道：TikTok、中国版抖音与视频剪辑应用剪映（CapCut），TTR 称服务上线后将通过 TikTok 做大规模全球营销。目标客户为个人创作者、广告公司、影视剧制作公司与娱乐公司，计划明年初正式上线全球服务。技术开发由 Naver 首席技术官 Kwon Hyuk-il 监督，影视制作公司代表 Jang Won-seok 出任顾问。截至抓取时，字节跳动未就该合同发布官方公告，合同金额与收入分成未披露。",
+    keyPoints: [
+      "11-29 TTR 宣布：11-28 与字节跳动签约，做自研 AI 生成平台 Blue Pen Studio 的全球业务",
+      "韩国合资公司 TTR 持股 55%、中方 45%，另计划在中国再设一家面向国内市场的合资公司",
+      "平台搭载字节 Seedance 2.5 与下一代 3.0 引擎，靠 TikTok、抖音、剪映三条渠道分发",
+      "目标客户是创作者、广告公司、影视剧与娱乐公司，明年初上线全球服务，金额未披露",
+      "口径提醒：消息源为 TTR 公告经韩媒转述，字节跳动未发官方公告，合同细节待双方确认",
+    ],
+    org: "字节跳动 / TTR",
+    category: "行业动态",
+    date: "2026-11-29",
+    heat: 62,
+    authority: "verified",
+    precision: "exact",
+    sourceName:
+      "THE 1 NEWS《TTR 与字节跳动签约，进军全球 AI 视频市场》（2026-11-29，转述 TTR 公告，非字节跳动官方公告）",
+    sourceUrl:
+      "https://www.the1news.com/public/index.php/article/ttr-a-company-specializing-in-artificial-intelligence-ai-technology-will-ent",
+    refs: [
+      {
+        name: "每日经济新闻（매일경제）2026-11-29 07:52 UTC 报道，经 WittyWires 摘录",
+        url: "https://wittywires.com/forums/topic/bytedance-and-ttr-plan-ai-video-platform-and-global-joint-venture",
+      },
+    ],
+  },
+  {
+    id: "sk-kai-alliance-100-1129",
+    title: "SK 要把韩国 AI 联盟扩到 100 家公司，合计估值 100 万亿韩元",
+    summary:
+      "2026 年 11 月 29 日，SK 集团 AI 委员会披露：11 月 27 日在首尔广津区华克山庄举行「K-AI Alliance Seoul Meetup 2026」，会上提出把 K-AI Alliance 成员扩至 100 家、成员企业合计企业价值达 100 万亿韩元的目标，并公布明年的协同任务。K-AI Alliance 由 SK 电讯于 2023 年发起，目的是活跃韩国国内 AI 生态、支持 AI 企业出海，成员从 7 家创始单位增至 54 家；本次约 50 家成员公司代表出席，包括 Rebellions、Liner、HyperAccel。SK AI 委员会委员长柳永相在主题演讲中称，当前 AI 飞轮只停留在资本与投资驱动的基础设施环节，没有延伸到应用，「未来一到两年是关键关口」，需要建立「客户价值创造—收入—基础设施再投资」的循环。SK 的方案是以 SK 海力士的 AI 半导体竞争力扩大数据中心运营，再由数据中心带动电力、能源与 AI 服务需求。明年三项协同任务为：降低 AI 使用成本、开发工业与日常场景中客户愿意付费的核心 AI 服务、建立分享增长成果的生态。联盟同时与风险投资机构 Asia Investment Capital、Sazze Partners 签署业务协议，支持成员企业进入海外市场、融资与获客。",
+    keyPoints: [
+      "SK AI 委员会 11-29 披露目标：K-AI Alliance 成员扩至 100 家，合计企业价值 100 万亿韩元",
+      "联盟 2023 年由 SK 电讯发起，创始 7 家、现 54 家，本次 11-27 首尔会议由约 50 家成员代表出席",
+      "委员长柳永相：AI 飞轮只停在资本驱动的基础设施、没延伸到应用，「未来一到两年是关键关口」",
+      "路径是用 SK 海力士的 AI 芯片竞争力扩数据中心，再带动电力、能源与 AI 服务需求",
+      "明年三件事：降 AI 使用成本、做客户愿付费的核心服务、建立分享增长成果的生态",
+    ],
+    org: "SK 集团 / K-AI Alliance",
+    category: "行业动态",
+    date: "2026-11-29",
+    heat: 56,
+    authority: "verified",
+    precision: "exact",
+    sourceName:
+      "朝鲜日报英文版《SK Aims to Build 100-Trillion-Won AI Ecosystem with 100 Companies》（2026-11-29，非官方公告，转述 SK AI 委员会披露）",
+    sourceUrl:
+      "https://www.chosun.com/english/industry-en/2026/11/29/L4SQW2TDIRBORL3HE4SNYKOHMU",
+  },
+  {
     id: "google-spacex-compute-lease-1128",
     title: "谷歌每月付 SpaceX 9.2 亿美元租约 11 万张卡，马斯克说它还想加租",
     summary:
