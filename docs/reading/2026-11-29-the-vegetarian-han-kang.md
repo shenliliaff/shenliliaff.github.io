@@ -71,7 +71,3 @@ order: -7
 [阅读原文：The Vegetarian — Publishers Weekly](https://www.publishersweekly.com/9780553448184)
 
 后两则书评针对 Deborah Smith 的英译本；涉及语言风格的评价，可与自己所读译本的感受对照。
-
-## 看过评论后，我想补充或反驳的
-
-待补充。哪些说法帮助我重新看见了书中的细节？哪些判断与我的阅读感受不同？
