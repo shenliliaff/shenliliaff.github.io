@@ -13,6 +13,11 @@ export interface BlogPost {
 /** 全部文章，按日期降序（最新在最前） */
 export const blogPosts: BlogPost[] = [
   {
+    title: "黄仁勋本周去国会，共和党先说他毫无可信度",
+    date: "2026-11-30",
+    url: "/blog/2026-11-30-huang-goes-to-congress.html",
+  },
+  {
     title: "他跟 AI 吵了一架，然后决定只接电话",
     date: "2026-11-29",
     url: "/blog/2026-11-29-hang-up-on-the-bot.html",
