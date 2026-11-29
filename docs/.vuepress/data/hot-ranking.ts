@@ -60,10 +60,45 @@ export interface HotItem {
   article?: string;
 }
 
-export const hotRankingUpdatedAt = "2026-11-29";
+export const hotRankingUpdatedAt = "2026-11-30";
 
 /** 榜单数据：组件按 date 降序（最新在上）渲染，同日按 heat 降序 */
 export const hotRanking: HotItem[] = [
+  {
+    id: "huang-congress-hearing-eve-1129",
+    title:
+      "复职 6 天后黄仁勋要上国会：白宫放话收紧芯片管制，共和党议员先说他「毫无可信度」",
+    summary:
+      "2026 年 11 月 29 日，英伟达 CEO 黄仁勋赴国会作证前的最后一个周日，美国政坛对本案集中表态。白宫国家经济会议（NEC）主席哈塞特（Kevin Hassett）在 CNN《State of the Union》称，若证实最新、最强的芯片落到「坏人」手里、或经数据中心间接流入，管制「绝对必须收紧」，并称下一代先进芯片的销售审查会更严；但他同时淡化影响，称这些芯片很快会被更好、审查更严的芯片取代，上一代外流只是「短期缩小美国优势」。同日特朗普在回白宫途中对记者称，中国「不该拿到」Blackwell 芯片。共和党方面，参议员芮基兹（Pete Ricketts，参院银行委员会成员）在 Fox News Sunday 称黄仁勋在媒体披露其疑似误导董事会后「毫无可信度」，并强调复职不免除其就国家安全问题作证的义务；众议员麦考尔（Michael McCaul）在 ABC《This Week》称特朗普施压复职造成「国家安全风险」，指黄仁勋向一家由 Alice Huang 控制的空壳公司卖出数百亿美元先进 AI 芯片，质疑 FBI 调查力度。民主党方面，众议员希姆斯（Jim Himes）在同一节目中称哈塞特的说法是「绝对胡说」，他毫不怀疑最先进芯片已在用于训练中国模型；众议员卡纳（Ro Khanna）表示将在听证中追问中国如何取得这些芯片。时间线：黄仁勋因与 Alice Huang 的婚外情曝光辞职，11 月 23 日特朗普施压董事会将其复职，同日商务部把涉嫌转运受控芯片的新加坡公司 Megaspeed 列入实体清单；商务部 11 月 16 日发布、11 月 19 日生效的规则，要求对印尼、马来西亚、新加坡、泰国、巴西的部分先进 AI 芯片出货申请许可，境外数据中心向中国总部企业提供显著算力亦需许可。彭博此前报道，两家中国公司已在上海一座与 Alice Huang 关联的数据中心安装英伟达 Blackwell 芯片。黄仁勋本周将先后接受众议院、参议院银行委员会（12 月 3 日）质询。",
+    keyPoints: [
+      "11-29 白宫 NEC 主席哈塞特：若证实最强芯片流入中国，「绝对必须收紧」出口管制，下一代审查更严",
+      "同日特朗普称中国「不该拿到」Blackwell；共和党参议员芮基兹说他「毫无可信度」，众议员麦考尔称复职是「国家安全风险」",
+      "民主党希姆斯反驳「绝对胡说」，卡纳称将在听证追问中国如何取得芯片——两党同时施压",
+      "时间线：11-23 特朗普施压董事会复职、同日 Megaspeed 入实体清单；11-19 起东南亚五国出货需许可",
+      "关键留白：白宫与英伟达均未确认 Blackwell 是否已流入中国，本周众议院与 12-03 参院银行委员会听证是下一个节点",
+    ],
+    org: "英伟达 / 美国国会 / 白宫",
+    category: "行业动态",
+    date: "2026-11-29",
+    heat: 92,
+    authority: "verified",
+    precision: "exact",
+    sourceName:
+      "彭博社《US to tighten controls if chips reached China, Trump's economic adviser Hassett says》（2026-11-29，经海峡时报转载，非官方公告）",
+    sourceUrl:
+      "https://www.straitstimes.com/world/united-states/us-to-tighten-controls-if-chips-reached-china-trumps-economic-adviser-hassett-says",
+    refs: [
+      {
+        name: "中央社《白宮國家經濟會議主席：若證實最先進晶片流入中國 美將收緊管制》（2026-11-30，引彭博社）",
+        url: "https://www.cna.com.tw/news/aopl/202611303001.aspx",
+      },
+      {
+        name: "Yahoo News《Hassett: US May Need Tighter Nvidia Chip Safeguards》（2026-11-29，含国会两院听证日程）",
+        url: "https://www.yahoo.com/news/politics/articles/hassett-us-may-tighter-nvidia-184019772.html",
+      },
+    ],
+    article: "/blog/2026-11-30-huang-goes-to-congress.html",
+  },
   {
     id: "ttr-bytedance-jv-1129",
     title: "字节在韩国建 AI 视频合资公司：韩方占 55%，明年初上线，用 TikTok 和剪映分发",
