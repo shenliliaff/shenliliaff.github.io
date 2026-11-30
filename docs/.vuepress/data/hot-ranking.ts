@@ -65,6 +65,40 @@ export const hotRankingUpdatedAt = "2026-11-30";
 /** 榜单数据：组件按 date 降序（最新在上）渲染，同日按 heat 降序 */
 export const hotRanking: HotItem[] = [
   {
+    id: "google-account-ban-false-positive-1130",
+    title:
+      "谷歌把一个真人当机器人封了号，CEO 中午出来认错：是我们判错",
+    summary:
+      "2026 年 11 月 28 日，开发者 Noah（X 账号 @itsnoahd）晒出谷歌账号被停用的截图，页面写着该账号「可能是由计算机程序或机器人创建的」，并表示自 2027 年 10 月 24 日起将考虑删除；截图浏览量超过 440 万次。因为谷歌账号同时绑着 Gmail、云端硬盘、相册与支付，大量开发者担心「用一下 AI 编程工具 Antigravity 就把主账号搭进去」。11 月 29 日账号恢复，前后约 16 小时；Noah 随后自述真实原因是该账号长期未使用、又重新激活了一份他人赠送的试用权益，两件事叠加触发谷歌反欺诈风控，与是否使用 Antigravity 无关，谷歌 DeepMind 的 Antigravity 负责人 Varun Mohan 公开确认了这一说法。11 月 30 日北京时间约 10:03，谷歌官方账号 @NewsFromGoogle 发布长文认错，称此次停用是「我们的失误」，由自动化账号安全系统误报造成，与 Gemini 或 Antigravity 的使用无关；并说明即使用户违反这两项 AI 工具的使用政策，标准做法也是先警告、再只停用对应服务，不会波及整个谷歌账号，临时锁定期间邮件、照片、文件不会被删除。同日上午约 12:06，谷歌 CEO 桑达尔·皮查伊在 X 上亲自回应，确认触发锁定的是自动化账号安全信号，并宣布开始扩大短信验证适用范围，让更多被锁用户能在数秒内自行解封、无需等待人工处理。",
+    keyPoints: [
+      "11-28 开发者 Noah 晒出账号停用截图，页面称「可能是由机器人创建」，浏览超 440 万次",
+      "11-29 账号恢复，约 16 小时；他自述是账号长期未用又激活赠送试用触发反欺诈，与 Antigravity 无关",
+      "11-30 10:03 谷歌官方 @NewsFromGoogle 认错：自动化安全系统误报，「是我们的失误」，与用不用 AI 无关",
+      "11-30 12:06 皮查伊亲自发帖确认，并宣布扩大短信验证，让被锁用户几秒内自己解封",
+      "留白：Antigravity 官方 FAQ 仍写「可能导致账号暂停或注销」，未说清是指该服务还是整个谷歌账号",
+    ],
+    org: "Google",
+    category: "行业动态",
+    date: "2026-11-30",
+    heat: 80,
+    authority: "verified",
+    precision: "homepage",
+    sourceName:
+      "Google 官方 X 账号 @NewsFromGoogle 声明（2026-11-30 北京时间约 10:03，推文无稳定归档页，经媒体逐句引述核对）",
+    sourceUrl: "https://x.com/NewsFromGoogle",
+    refs: [
+      {
+        name: "Times of India《Google makes it clear that Google account suspension 'was not the result of Antigravity or Gemini usage'》（2026-11-30，含官方声明原话引述）",
+        url: "https://timesofindia.indiatimes.com/technology/tech-news/google-makes-it-clear-that-google-account-suspension-was-not-the-result-of-antigravity-or-gemini-usage-but-admits-mistake-with-its-automated-systems-that-/articleshow/136283310.cms",
+      },
+      {
+        name: "36氪 / 新智元《真人账号被谷歌当机器人封了，谷歌承认判错，皮查伊亲自出面》（2026-11-30，含皮查伊两条推文引语与时间线）",
+        url: "https://www.36kr.com/p/4092142610971014",
+      },
+    ],
+    article: "/blog/2026-11-30-google-banned-a-human.html",
+  },
+  {
     id: "huang-congress-hearing-eve-1129",
     title:
       "复职 6 天后黄仁勋要上国会：白宫放话收紧芯片管制，共和党议员先说他「毫无可信度」",
