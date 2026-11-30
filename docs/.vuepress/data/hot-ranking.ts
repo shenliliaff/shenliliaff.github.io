@@ -60,10 +60,68 @@ export interface HotItem {
   article?: string;
 }
 
-export const hotRankingUpdatedAt = "2026-11-30";
+export const hotRankingUpdatedAt = "2026-12-01";
 
 /** 榜单数据：组件按 date 降序（最新在上）渲染，同日按 heat 降序 */
 export const hotRanking: HotItem[] = [
+  {
+    id: "anthropic-delays-pretraining-pace-frontier-1130",
+    title:
+      "刚上市十一天，Anthropic 把最强模型的训练推迟六周，股价当天涨了 16%",
+    summary:
+      "2026 年 11 月 30 日，Anthropic CEO 达里奥·阿莫代伊发布长文《我们必须把控前沿 AI 的发展节奏（第二部分）》，宣布将下一代前沿模型的预训练至少推迟六周，从原定的 11 月挪到明年 1 月，理由是把模型权重的安全防护和对齐质量提到更高标准，并强调这不是因为出了安全事故；若到 1 月仍不满意，还会继续往后推。配套动作包括：数十名强化学习、预训练、推理岗员工长期转去对齐与安全项目、还有 100 多人正在调岗；为最敏感的模型建了访问严格受限的计算集群；内部自查修复了超过 1.8 万个安全问题；每训出一个推进前沿的模型，头 14 天不拿它做提升下一代能力的研究（他给立法建议的等待期是 60 到 90 天）。文章同时提出五项立法原则，核心是给政府「叫停权」：训练或内部部署前强制风险评估、政府或持牌第三方强制测试、向企业派驻有员工权限的评估员、给递归自我改进设等待期、按能力阈值调控节奏。约五小时后，OpenAI 的奥特曼与布罗克曼联署《人必须掌握未来》，主张对超级智能相对人类的能力设置动态上限，跨过每道能力阈值前必须先证明护栏到位，并披露今年 9 月曾暂停最强模型的训练与评估。市场反应相反：Anthropic 11 月 19 日以每股 83 美元 IPO、募资 916 亿美元，11 月 30 日股价大涨约 15.86%，收在 96 美元上方。",
+    keyPoints: [
+      "11-30 阿莫代伊发文：下一代前沿模型预训练从 11 月推到明年 1 月，至少晚六周，称「不是出了安全事故，是我们主动要求更高标准」",
+      "内部同时踩三脚刹车：数十人转岗做对齐与安全、又有 100 多人待转、新模型发布暂停、修复 1.8 万个内部安全问题；新模型头 14 天不许用于提升下一代",
+      "同日约五小时后 OpenAI 跟进：奥特曼与布罗克曼主张给超级智能设「相对人类」的能力上限，并承认 9 月曾暂停最强模型训练",
+      "钱没跟着怕：11-19 才以 83 美元 IPO、募资 916 亿美元的 Anthropic，11-30 股价涨约 15.86%，收在 96 美元上方",
+      "留白：12-15 有约 3.03 亿股解禁、12-21 可能纳入纳指 100；两位创始人 IPO 时各卖出约 2.8 亿美元股票，市场把这轮上涨读成「提前对冲监管风险」",
+    ],
+    org: "Anthropic / OpenAI",
+    category: "安全对齐",
+    date: "2026-11-30",
+    heat: 93,
+    authority: "official",
+    precision: "exact",
+    sourceName: "Dario Amodei《We Must Pace the Frontier, Part 2》（2026-11-30）",
+    sourceUrl: "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
+    refs: [
+      {
+        name: "OpenAI《People must remain in control of the future》（2026-11-30，奥特曼与布罗克曼联署）",
+        url: "https://openai.com/index/people-must-remain-in-control-of-the-future/",
+      },
+      {
+        name: "财联社《美股收盘：AI概念股延续反弹势头 纳指涨逾1.4%》（2026-12-01，含 Anthropic 推迟预训练与股价）",
+        url: "https://www.cls.cn/detail/2548872",
+      },
+    ],
+    article: "/blog/2026-12-01-two-labs-hit-the-brake.html",
+  },
+  {
+    id: "apple-siri-news-publishers-1130",
+    title:
+      "苹果开始给 Siri 的答案「进货」：二十多家媒体，包括正在告 AI 公司的那些",
+    summary:
+      "2026 年 11 月 30 日，苹果在官方 Newsroom 宣布与全球二十多家新闻出版商达成商业合作，把过往报道与实时新闻接入 Siri AI 的世界知识回答。首批名单包括美联社、《大西洋月刊》、澳大利亚广播公司、Axios、BBC、《朝鲜日报》、CNN、康泰纳仕、《环球邮报》、《卫报》、赫斯特、《洛杉矶时报》、Newsmax、People Inc.、Postmedia、新西兰广播电台、《体育画报》、《每日电讯报》、《多伦多星报》、《华盛顿邮报》、USA TODAY（含《亚利桑那共和报》《底特律新闻》《印第安纳波利斯星报》《田纳西人报》等地方媒体），并称后续还会增加。用户提问时，回答里会附上所引用来源的链接，点开跳转到媒体自己的平台。苹果没有披露交易条款。这一动作的背景是：多家 AI 公司正因未经授权使用新闻内容被起诉，苹果选择先付钱、再引用。Siri AI 目前仍是 beta，支持英、法、日、韩、葡、西六种语言，需 iOS 27.2 等新系统，且因监管原因在欧盟的 iPhone、iPad、手表上不可用。",
+    keyPoints: [
+      "11-30 苹果官方宣布与二十多家新闻机构达成商业合作，报道内容进入 Siri AI 的世界知识回答",
+      "名单里有美联社、BBC、《卫报》、《华盛顿邮报》、CNN、Axios、赫斯特、康泰纳仕，还有一批地方报纸",
+      "回答会附来源链接、点开回到媒体自家平台；交易金额与分成方式苹果一个字没说",
+      "挑在这个时间点谈内容，是因为同行正因「白用新闻」被起诉——苹果选择先付钱再引用",
+      "Siri AI 仍是 beta、六种语言、要 iOS 27.2；因监管原因在欧盟的 iPhone/iPad/手表上还用不了",
+    ],
+    org: "Apple",
+    category: "产品发布",
+    date: "2026-11-30",
+    heat: 74,
+    authority: "official",
+    precision: "exact",
+    sourceName:
+      "Apple Newsroom《Apple partnerships expand access to news content in Siri AI responses》（2026-11-30）",
+    sourceUrl:
+      "https://www.apple.com/newsroom/2026/11/apple-partnerships-expand-access-to-news-content-in-siri-ai-responses/",
+    article: "/blog/2026-12-01-apple-buys-the-news.html",
+  },
   {
     id: "google-account-ban-false-positive-1130",
     title:
