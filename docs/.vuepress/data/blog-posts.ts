@@ -13,6 +13,16 @@ export interface BlogPost {
 /** 全部文章，按日期降序（最新在最前） */
 export const blogPosts: BlogPost[] = [
   {
+    title: "苹果开始给 Siri 买新闻，一次签了二十多家",
+    date: "2026-12-01",
+    url: "/blog/2026-12-01-apple-buys-the-news.html",
+  },
+  {
+    title: "刚上市十一天，他把最强模型往后推了六周",
+    date: "2026-12-01",
+    url: "/blog/2026-12-01-two-labs-hit-the-brake.html",
+  },
+  {
     title: "十一月：椅子、许可证，和一张九千亿的订单",
     date: "2026-11-30",
     url: "/blog/2026-11-monthly-review.html",
