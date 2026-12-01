@@ -13,6 +13,16 @@ export interface BlogPost {
 /** 全部文章，按日期降序（最新在最前） */
 export const blogPosts: BlogPost[] = [
   {
+    title: "从今天起，一键脱衣的 App 在欧盟算违法了",
+    date: "2026-12-02",
+    url: "/blog/2026-12-02-eu-bans-the-undress-app.html",
+  },
+  {
+    title: "去国会解释 133 亿美元，他先承认了婚外情",
+    date: "2026-12-02",
+    url: "/blog/2026-12-02-huang-admits-and-denies.html",
+  },
+  {
     title: "昨天226只涨停，今天3900只下跌，谁还在涨",
     date: "2026-12-01",
     url: "/blog/2026-12-01-limit-up-then-limit-down.html",
