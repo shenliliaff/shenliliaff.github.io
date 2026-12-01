@@ -13,6 +13,11 @@ export interface BlogPost {
 /** 全部文章，按日期降序（最新在最前） */
 export const blogPosts: BlogPost[] = [
   {
+    title: "昨天226只涨停，今天3900只下跌，谁还在涨",
+    date: "2026-12-01",
+    url: "/blog/2026-12-01-limit-up-then-limit-down.html",
+  },
+  {
     title: "苹果开始给 Siri 买新闻，一次签了二十多家",
     date: "2026-12-01",
     url: "/blog/2026-12-01-apple-buys-the-news.html",
