@@ -60,10 +60,114 @@ export interface HotItem {
   article?: string;
 }
 
-export const hotRankingUpdatedAt = "2026-12-01";
+export const hotRankingUpdatedAt = "2026-12-02";
 
 /** 榜单数据：组件按 date 降序（最新在上）渲染，同日按 heat 降序 */
 export const hotRanking: HotItem[] = [
+  {
+    id: "eu-ai-act-dec2-nudify-ban-labeling-1202",
+    title:
+      "欧盟 AI 法案今天生效两条硬规矩：禁止「一键脱衣」类系统，8 月前上线的老模型也必须给输出打机器标记",
+    summary:
+      "2026 年 12 月 2 日，欧盟《人工智能法案》两项条款同时开始适用。一是新增的禁止性条款：禁止投放、投入使用或使用生成/篡改「未经同意的私密影像」与儿童性虐待材料的 AI 系统，罚则对应法案第 99 条的最高档——3500 万欧元或全球年营业额 7%。二是第 50(2) 条标记义务的过渡期结束：凡在 2026 年 8 月 2 日之前已投放欧盟市场的生成式系统（音频、图像、视频、文本），都必须在此日之前完成合规，让输出以机器可读方式被识别为 AI 生成。这两项都写在 2026 年 7 月 24 日公布、7 月 27 日生效的 Regulation (EU) 2026/1744（Digital Omnibus on AI）里；同一部法规把高风险系统的义务整体推迟到 2027 年 12 月与 2028 年 8 月，却把这两条按原期限保留。法案同时明确：通用图像/视频生成器本身不被禁止，但若「脱下衣服」这类输出是系统可合理预见且可复现的结果、且提供方没有设置足够的技术防护，同样落入禁止范围。透明度违规的罚则另计，上限为 1500 万欧元或全球年营业额 3%。执法主要由各成员国市场监管机构承担，欧盟 AI 办公室只负责特定系统。",
+    keyPoints: [
+      "12-02 起，欧盟禁止投放或使用生成「未经同意的私密影像」与儿童性虐待材料的 AI 系统，罚则最高 3500 万欧元或全球年营业额 7%",
+      "同日起第 50(2) 条过渡期结束：2026-08-02 前上线的生成式系统（音/图/视频/文本）也必须让输出带机器可读的 AI 标记",
+      "两条都出自 Regulation (EU) 2026/1744（Digital Omnibus on AI，2026-07-24 公布、07-27 生效），高风险系统义务则被推到 2027-12 与 2028-08",
+      "通用生成器本身没被禁，但若「脱衣」输出属可合理预见且可复现、提供方又没设有效防护，同样算违规——只做「换脸不露」的编辑有豁免",
+      "透明度违规另计，上限 1500 万欧元或全球营收 3%；执法落在各成员国监管机构，欧盟 AI 办公室只管特定系统",
+    ],
+    org: "欧盟 / 欧洲议会与欧盟理事会",
+    category: "行业动态",
+    date: "2026-12-02",
+    heat: 88,
+    authority: "official",
+    precision: "exact",
+    sourceName:
+      "欧盟官方公报 Regulation (EU) 2026/1744（Digital Omnibus on AI，含第 111(4) 条 12-02 期限与第 5(1)(ba)(bb) 条禁止性规定）",
+    sourceUrl: "https://eur-lex.europa.eu/eli/reg/2026/1744/oj",
+    refs: [
+      {
+        name: "DailyAI《Two EU AI rules take effect tomorrow despite the AI Act delays》（2026-12-01）",
+        url: "https://dailyai.com/2026/12/two-eu-ai-rules-take-effect-tomorrow-despite-the-ai-act-delays",
+      },
+      {
+        name: "CEA Digital Law《Legacy generative AI: the 2 December marking deadline under the AI Act》（2026-12）",
+        url: "https://ceadigilaw.org/en/blog/generative-ai-december-marking-deadline-ai-act",
+      },
+    ],
+    article: "/blog/2026-12-02-eu-bans-the-undress-app.html",
+  },
+  {
+    id: "huang-congress-transcribed-interview-1201",
+    title:
+      "黄仁勋接受国会 7 小时闭门问询：先承认对妻子不忠，再否认 133 亿美元那批芯片流进中国",
+    summary:
+      "美国东部时间 2026 年 12 月 1 日上午 8 时 25 分，英伟达 CEO 黄仁勋抵达国会山，接受众议院外交事务委员会与美中战略竞争特别委员会（Select Committee on China）的闭门逐字记录问询（transcribed interview），由两委员会主席与首席议员出席，预计持续约 7 小时。原定参加问询的众议院情报委员会在前一天被共和党主席 Rick Crawford 撤出，民主党首席议员 Jim Himes 指责此举「可能推迟查明重大国安问题的真相」。黄仁勋在 5 页书面开场陈述里承认「我在私生活中犯下严重错误，我对妻子不忠」，称婚外情给公司带来动荡、承担全部责任；同时否认曾向黄乐（Alice Huang）提供任何敏感或机密信息，称不认为她是中国情报人员、也从未收到美方关于她的防御性情报简报，并称据他所知 Megaspeed 没有把芯片转运中国、英伟达也没有卖给任何它认为会转运中国的客户。同日路透独家披露，Megaspeed 在 2024—2025 年的 110 份内部合同审批记录涉及 133 亿美元受出口管制的英伟达 AI 硬件，其中包含向阿里巴巴新加坡子公司 Apex 的 21.2 亿美元可退定金（615 套系统）与 15.2 亿美元订单（440 套 Blackwell 系统）；Apex 与 Megaspeed 已于 11 月 23 日被列入实体清单。特朗普当天在白宫称这份声明「听起来非常真实」，并表示「如果一切没问题，我们必须让他回去工作」。12 月 2 日英伟达总法律顾问 Tim Teter 接受问询，12 月 3 日黄仁勋出席参议院银行委员会公开听证会。",
+    keyPoints: [
+      "12-01 上午黄仁勋到国会山，接受众议院外交事务委员会与美中战略竞争特别委员会闭门逐字记录问询，预计约 7 小时",
+      "他在 5 页书面陈述中承认「对妻子不忠」「不止一段婚外关系」，称为公司带来动荡并承担全部责任",
+      "他否认向黄乐提供敏感信息、称不认为她是中国情报人员，也否认 Megaspeed 曾把芯片转运中国",
+      "路透同日独家：Megaspeed 2024—2025 年 110 份内部合同涉 133 亿美元英伟达硬件，含阿里子公司 Apex 的 21.2 亿美元定金与 15.2 亿美元 Blackwell 订单",
+      "众议院情报委员会在问询前一天被撤出，民主党指其「掩盖真相」；12-03 参议院银行委员会公开听证会才是真正的高潮",
+    ],
+    org: "英伟达 / 美国国会",
+    category: "行业动态",
+    date: "2026-12-01",
+    heat: 96,
+    authority: "verified",
+    precision: "exact",
+    sourceName:
+      "中央社《黄仁勋声明：辉达遵守美出口管制 不认为黄乐是中国间谍》（2026-12-02 报道，非官方公告，引 CNBC 取得的 5 页声明）",
+    sourceUrl: "https://www.cna.com.tw/news/aopl/202612020002.aspx",
+    refs: [
+      {
+        name: "路透独家《Megaspeed records reveal $13 billion in Nvidia deals with Alibaba unit, Inspur-linked supplier》（2026-12-01）",
+        url: "https://www.reuters.com/world/china/megaspeed-records-reveal-13-billion-nvidia-deals-with-alibaba-unit-inspur-linked-2026-12-01",
+      },
+      {
+        name: "联合早报《黄仁勋：不认为黄乐是中国情报人员》（2026-12-01）",
+        url: "https://www.zaobao.com/news/world/story20261201-10088318",
+      },
+      {
+        name: "中央社《黄仁勋声明称不认为黄乐是中国间谍 川普：听起来很真实》（2026-12-02）",
+        url: "https://www.cna.com.tw/news/aopl/202612020008.aspx",
+      },
+    ],
+    article: "/blog/2026-12-02-huang-admits-and-denies.html",
+  },
+  {
+    id: "amazon-ergo-open-weights-1201",
+    title:
+      "亚马逊发布首个开放权重模型 Ergo：1.1 万亿参数、权重免费下载可商用、每百万 token 收 1 美元",
+    summary:
+      "2026 年 12 月 1 日（拉斯维加斯 AWS re:Invent 主题演讲当天），亚马逊发布开放权重模型 Amazon Ergo，定位是软件工程与智能体工作流的推理模型。架构为 MoE（每层 256 个路由专家、每 token 激活 8 个 + 1 个共享专家），总参数 1.1 万亿、每 token 激活 550 亿，上下文 100 万 token，最大输出 128K，知识截止 2026 年 6 月，采用 MXFP4 精度。权重在 Hugging Face 以 Amazon Ergo Open-Weights License 发布，可下载、自行部署、微调并商用（MXFP4 版 626 GB，MXFP8 版 1.17 TB，BF16 版 2.22 TB），同时上线 Amazon Bedrock，定价输入 1 美元/百万 token、输出 3 美元/百万 token。亚马逊自评在 7 项代码基准上均为美国开放权重模型第一，但第三方榜上 DeepSWE 74.2 仍落后 Kimi K3.1 Pro 的 77.9；Terminal-Bench Science 0.1 只有 21.3，落后 GPT-6 Astra 的 67.9 与 Opus 5.5 的 61.2。同场还发布专为推理加速的 Trainium3SR 芯片；AWS 高管称客户在监管与供应链不确定下更想要美国本土开发的开放权重模型。该模型不对中国区提供。",
+    keyPoints: [
+      "12-01 亚马逊在 re:Invent 发布首个开放权重模型 Ergo，MoE 架构总参 1.1 万亿、每 token 激活 550 亿、上下文 100 万 token",
+      "权重在 Hugging Face 免费下载、可微调可商用（MXFP4 版 626 GB），Bedrock 定价输入 1 美元/输出 3 美元每百万 token",
+      "代码基准两极分化：DeepSWE 74.2 仅次于 Kimi K3.1 Pro 的 77.9，但 Terminal-Bench Science 0.1 仅 21.3，远低于 GPT-6 Astra 的 67.9",
+      "同场发布推理芯片 Trainium3SR；AWS 称客户在监管与供应链不确定下更想要美国本土的开放权重模型，该模型不对中国区提供",
+      "这是亚马逊第一次把旗舰级模型权重放出来，官方说法是：市场缺一个有它这种品牌分量的美国企业做开放权重，它来补这个位",
+    ],
+    org: "亚马逊（Amazon / AWS）",
+    category: "模型发布",
+    date: "2026-12-01",
+    heat: 85,
+    authority: "official",
+    precision: "exact",
+    sourceName: "亚马逊官方《Introducing Amazon Ergo》（2026-12-01）",
+    sourceUrl: "https://www.aboutamazon.com/amazon-ergo",
+    refs: [
+      {
+        name: "Hugging Face 模型卡 Amazon-FMR/Ergo（发布日 December 1, 2026，含许可证与基准表）",
+        url: "https://huggingface.co/Amazon-FMR/Ergo",
+      },
+      {
+        name: "AWS What's New《Amazon Ergo open weight foundation model is now available on Amazon Bedrock》",
+        url: "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-ergo-open-weight-foundation-model-amazon-bedrock/",
+      },
+    ],
+  },
   {
     id: "huawei-compute-limitup-divergence-1201",
     title:
