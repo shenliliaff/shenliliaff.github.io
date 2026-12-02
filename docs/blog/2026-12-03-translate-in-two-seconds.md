@@ -1,7 +1,7 @@
 ---
 title: 两秒钟开口：70 种语言的同传，免费塞进手机
 date: 2026-12-03
-writtenAt: "07:09"
+writtenAt: "07:06"
 category:
   - 人工智能
 ---
