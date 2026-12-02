@@ -13,6 +13,11 @@ export interface BlogPost {
 /** 全部文章，按日期降序（最新在最前） */
 export const blogPosts: BlogPost[] = [
   {
+    title: "300亿砍一半：中国大厂开始改英伟达的账",
+    date: "2026-12-02",
+    url: "/blog/2026-12-02-half-the-budget-goes-home.html",
+  },
+  {
     title: "从今天起，一键脱衣的 App 在欧盟算违法了",
     date: "2026-12-02",
     url: "/blog/2026-12-02-eu-bans-the-undress-app.html",
