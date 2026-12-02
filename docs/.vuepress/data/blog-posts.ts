@@ -13,6 +13,16 @@ export interface BlogPost {
 /** 全部文章，按日期降序（最新在最前） */
 export const blogPosts: BlogPost[] = [
   {
+    title: "两秒钟开口：70 种语言的同传，免费塞进手机",
+    date: "2026-12-03",
+    url: "/blog/2026-12-03-translate-in-two-seconds.html",
+  },
+  {
+    title: "三星说没要裁一万人，可那本账已经算不平了",
+    date: "2026-12-03",
+    url: "/blog/2026-12-03-samsung-denies-ten-thousand.html",
+  },
+  {
     title: "300亿砍一半：中国大厂开始改英伟达的账",
     date: "2026-12-02",
     url: "/blog/2026-12-02-half-the-budget-goes-home.html",
