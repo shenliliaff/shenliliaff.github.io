@@ -13,6 +13,16 @@ export interface BlogPost {
 /** 全部文章，按日期降序（最新在最前） */
 export const blogPosts: BlogPost[] = [
   {
+    title: "AI 解了一道数学题，13 万人的仓位没了",
+    date: "2026-12-04",
+    url: "/blog/2026-12-04-bitcoin-crash-math-problem.html",
+  },
+  {
+    title: "第三天，他认了芯片被走私，只认半句",
+    date: "2026-12-04",
+    url: "/blog/2026-12-04-huang-half-admission.html",
+  },
+  {
     title: "11.6 万人跟 AI 聊天，判四年的是两个写代码的",
     date: "2026-12-03",
     url: "/blog/2026-12-03-alienchat-verdict.html",

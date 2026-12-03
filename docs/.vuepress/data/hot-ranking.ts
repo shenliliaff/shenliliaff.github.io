@@ -95,6 +95,7 @@ export const hotRanking: HotItem[] = [
         url: "https://www.cnr.cn/jingji/ycbd/20261204/t20261204_527891841.shtml",
       },
     ],
+    article: "/blog/2026-12-04-huang-half-admission.html",
   },
   {
     id: "crypto-crash-ai-cryptography-fear-1203",
@@ -126,6 +127,7 @@ export const hotRanking: HotItem[] = [
         url: "https://m.nbd.com.cn/articles/2026-12-03/4667603.html",
       },
     ],
+    article: "/blog/2026-12-04-bitcoin-crash-math-problem.html",
   },
   {
     id: "alienchat-second-instance-verdict-1203",
