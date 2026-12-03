@@ -13,6 +13,11 @@ export interface BlogPost {
 /** 全部文章，按日期降序（最新在最前） */
 export const blogPosts: BlogPost[] = [
   {
+    title: "11.6 万人跟 AI 聊天，判四年的是两个写代码的",
+    date: "2026-12-03",
+    url: "/blog/2026-12-03-alienchat-verdict.html",
+  },
+  {
     title: "两秒钟开口：70 种语言的同传，免费塞进手机",
     date: "2026-12-03",
     url: "/blog/2026-12-03-translate-in-two-seconds.html",
