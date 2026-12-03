@@ -12,6 +12,9 @@ import nvidiaXhs from "./generated/nvidia-xhs.json";
 import timelineDataRules from "./generated/timeline-data-rules-four-lines.json";
 import timelineIronClocksIn from "./generated/timeline-iron-clocks-in.json";
 import timelineApple from "./generated/timeline-openai-countersues-apple-r2.json";
+import { CongressVideo, CongressCover } from "./CongressVideo";
+import { IronVideo, IronCover } from "./IronVideo";
+import { IronVideoV2, IronCoverV2 } from "./IronVideoV2";
 
 export const RemotionRoot: React.FC = () => {
   return (
@@ -262,6 +265,54 @@ export const RemotionRoot: React.FC = () => {
           },
           quoteIdx: 11,
         }}
+      />
+      <Composition
+        id="IronVideoV2"
+        component={IronVideoV2}
+        durationInFrames={3710}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="IronCoverV2"
+        component={IronCoverV2}
+        durationInFrames={90}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="IronVideo"
+        component={IronVideo}
+        durationInFrames={3710}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="IronCover"
+        component={IronCover}
+        durationInFrames={90}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="CongressVideo"
+        component={CongressVideo}
+        durationInFrames={2425}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="CongressCover"
+        component={CongressCover}
+        durationInFrames={90}
+        fps={30}
+        width={1080}
+        height={1920}
       />
       <Composition
         id="XhsVideo"

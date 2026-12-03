@@ -26,3 +26,11 @@ docs/.vuepress/public/live2d-widget/
 _gsdata_/
 # pnpm 本地构建配置
 pnpm-workspace.yaml
+
+# WeChat 交付物：只留文本（md / html / py），图片视频不入库
+output/wechat/**/*.png
+output/wechat/**/*.jpg
+output/wechat/**/*.jpeg
+output/wechat/**/*.webp
+output/wechat/**/*.mp4
+output/wechat/**/*.mp3
