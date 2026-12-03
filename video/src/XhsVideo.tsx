@@ -1,6 +1,7 @@
 import { Audio } from "@remotion/media";
 import {
   AbsoluteFill,
+  Easing,
   OffthreadVideo,
   Sequence,
   interpolate,
@@ -9,31 +10,171 @@ import {
   useCurrentFrame,
   useVideoConfig,
 } from "remotion";
-import captions from "./generated/captions-copypaste.json";
+import captionsCopypaste from "./generated/captions-copypaste.json";
 
 const FPS = 30;
-const TOTAL_FRAMES = 1687; // 56.23s，完整音频 56.208s
-const TITLE = "医院里最贵的工种，是复制粘贴";
-const DATE = "11.17";
 
-// 4 段写实镜头，2.78x 慢放铺满全片（音频完整不切）
-const CLIPS = [
-  { src: "media/clips-real/r1-desk.mp4", frames: 421, focal: "50% 50%" },
-  { src: "media/clips-real/r2-typing.mp4", frames: 421, focal: "50% 50%" },
-  { src: "media/clips-real/r3-forms.mp4", frames: 421, focal: "50% 50%" },
-  { src: "media/clips-real/r4-dawn.mp4", frames: 424, focal: "35% 45%" },
+export type XhsTransition = "dissolve" | "push-in" | "slide-left" | "slide-up" | "dip-black";
+
+export interface XhsCaptionItem {
+  text: string;
+  startMs: number;
+  endMs: number;
+}
+
+export interface XhsClipItem {
+  src: string;
+  frames: number;
+  focal: string;
+  playbackRate?: number;
+  motion?: "push" | "pull" | "pan-left" | "pan-right" | "none";
+  cutStyle?: XhsTransition;
+  startFrom?: number;
+}
+
+export interface XhsStatCard {
+  big: string;
+  label: string;
+}
+
+export interface XhsVideoProps {
+  title?: string;
+  date?: string;
+  tag?: string;
+  audioSrc?: string;
+  bgmSrc?: string;
+  bgmVolume?: number;
+  captions?: XhsCaptionItem[];
+  clips?: XhsClipItem[];
+  statCards?: Record<number, XhsStatCard>;
+  quoteIdx?: number;
+  crossfadeFrames?: number;
+}
+
+const DEFAULT_CLIPS: XhsClipItem[] = [
+  { src: "media/clips-real/r1-desk.mp4", frames: 421, focal: "50% 50%", playbackRate: 0.36 },
+  { src: "media/clips-real/r2-typing.mp4", frames: 421, focal: "50% 50%", playbackRate: 0.36 },
+  { src: "media/clips-real/r3-forms.mp4", frames: 421, focal: "50% 50%", playbackRate: 0.36 },
+  { src: "media/clips-real/r4-dawn.mp4", frames: 424, focal: "35% 45%", playbackRate: 0.36 },
 ];
 
-// 数字高亮卡：对齐本篇真实数据，小红书观感（中等字号、暖白）
-const STAT_CARDS: Record<number, { big: string; label: string }> = {
+const DEFAULT_STAT_CARDS: Record<number, XhsStatCard> = {
   5: { big: "99%", label: "被评为临床安全" },
   6: { big: "60.7%", label: "必查项全过" },
 };
-const QUOTE_IDX = 11;
 
-export const XhsVideo: React.FC = () => {
+const FILM_GRAIN_SVG =
+  "url(\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.82' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.55'/%3E%3C/svg%3E\")";
+
+const DEFAULT_TRANSITIONS: XhsTransition[] = ["dissolve", "push-in", "slide-left", "dip-black", "push-in"];
+
+const ClipLayer: React.FC<{
+  clip: XhsClipItem;
+  index: number;
+  durationInFrames: number;
+  fadeInFrames: number;
+}> = ({ clip, index, durationInFrames, fadeInFrames }) => {
+  const localFrame = useCurrentFrame();
+  const mode =
+    clip.motion ?? (index % 3 === 0 ? "push" : index % 3 === 1 ? "pull" : "pan-left");
+  const cutStyle: XhsTransition =
+    clip.cutStyle ?? DEFAULT_TRANSITIONS[index % DEFAULT_TRANSITIONS.length];
+
+  const progress = interpolate(localFrame, [0, Math.max(1, durationInFrames)], [0, 1], {
+    extrapolateLeft: "clamp",
+    extrapolateRight: "clamp",
+    easing: Easing.inOut(Easing.sin),
+  });
+
+  let scale = 1.02;
+  let tx = 0;
+  let ty = 0;
+  if (mode === "push") {
+    scale = 1.01 + progress * 0.045;
+  } else if (mode === "pull") {
+    scale = 1.055 - progress * 0.045;
+  } else if (mode === "pan-left") {
+    scale = 1.05;
+    tx = 10 - progress * 20;
+  } else if (mode === "pan-right") {
+    scale = 1.05;
+    tx = -10 + progress * 20;
+  }
+
+  // Subtle organic handheld breathing so live-action clips never feel locked to a tripod rail
+  const driftX = Math.sin((localFrame + index * 37) * 0.036) * 2.2;
+  const driftY = Math.cos((localFrame + index * 23) * 0.028) * 1.6;
+  tx += driftX;
+  ty += driftY;
+
+  let opacity = 1;
+  let transScale = 1;
+  let transX = 0;
+  let transY = 0;
+  let dipDim = 0;
+
+  if (fadeInFrames > 0) {
+    const enter = interpolate(localFrame, [0, fadeInFrames], [0, 1], {
+      extrapolateLeft: "clamp",
+      extrapolateRight: "clamp",
+      easing: Easing.inOut(Easing.cubic),
+    });
+    opacity = enter;
+    if (cutStyle === "push-in") {
+      transScale = interpolate(enter, [0, 1], [1.055, 1]);
+    } else if (cutStyle === "slide-left") {
+      transX = interpolate(enter, [0, 1], [34, 0]);
+      transScale = 1.03;
+    } else if (cutStyle === "slide-up") {
+      transY = interpolate(enter, [0, 1], [28, 0]);
+      transScale = 1.03;
+    } else if (cutStyle === "dip-black") {
+      dipDim = Math.sin(enter * Math.PI) * 0.42;
+      transScale = interpolate(enter, [0, 1], [1.03, 1]);
+    }
+  }
+
+  const finalScale = scale * transScale;
+
+  return (
+    <AbsoluteFill style={{ opacity, overflow: "hidden" }}>
+      <OffthreadVideo
+        src={staticFile(clip.src)}
+        startFrom={clip.startFrom}
+        playbackRate={clip.playbackRate ?? 0.9}
+        muted
+        style={{
+          width: "100%",
+          height: "100%",
+          objectFit: "cover",
+          objectPosition: clip.focal,
+          filter: "contrast(1.04) saturate(0.93) brightness(0.97)",
+          transform: `scale(${finalScale.toFixed(4)}) translate3d(${(tx + transX).toFixed(2)}px, ${(ty + transY).toFixed(2)}px, 0)`,
+          transformOrigin: clip.focal,
+        }}
+      />
+      {dipDim > 0.005 && (
+        <AbsoluteFill style={{ backgroundColor: `rgba(8, 8, 10, ${dipDim.toFixed(3)})` }} />
+      )}
+    </AbsoluteFill>
+  );
+};
+
+export const XhsVideo: React.FC<XhsVideoProps> = ({
+  title = "医院里最贵的工种，是复制粘贴",
+  date = "11.17",
+  tag = "",
+  audioSrc = "media/copy-paste.mp3",
+  bgmSrc = "audio/fengskb-theme.mp3",
+  bgmVolume = 0.2,
+  captions = captionsCopypaste,
+  clips = DEFAULT_CLIPS,
+  statCards = DEFAULT_STAT_CARDS,
+  quoteIdx = 11,
+  crossfadeFrames = 16,
+}) => {
   const frame = useCurrentFrame();
-  const { fps } = useVideoConfig();
+  const { fps, durationInFrames } = useVideoConfig();
   const tMs = (frame / FPS) * 1000;
 
   const idx = captions.findIndex((c) => tMs >= c.startMs && tMs < c.endMs);
@@ -42,8 +183,8 @@ export const XhsVideo: React.FC = () => {
   const local = Math.max(0, frame - startFrame);
 
   const enter = spring({ frame: local, fps, config: { damping: 200, mass: 0.6 } });
-  const capY = interpolate(enter, [0, 1], [26, 0]);
-  const capOpacity = interpolate(local, [0, 8], [0, 1], { extrapolateRight: "clamp" });
+  const capY = interpolate(enter, [0, 1], [22, 0]);
+  const capOpacity = interpolate(local, [0, 7], [0, 1], { extrapolateRight: "clamp" });
 
   // 标题：开场 4 秒淡入淡出
   const titleOpacity = interpolate(frame, [4, 18, 96, 120], [0, 1, 1, 0], {
@@ -51,21 +192,18 @@ export const XhsVideo: React.FC = () => {
     extrapolateRight: "clamp",
   });
 
-  const card = STAT_CARDS[idx];
+  const card = statCards[idx];
   const cardEnter = spring({ frame: local - 4, fps, config: { damping: 200, mass: 0.8 } });
 
   let cursor = 0;
-  const bg = CLIPS.map((c) => {
-    const from = cursor;
+  const bg = clips.map((c, i) => {
+    const overlap = i > 0 ? Math.min(crossfadeFrames, Math.floor(c.frames / 3)) : 0;
+    const from = Math.max(0, cursor - overlap);
+    const seqFrames = c.frames + overlap;
     cursor += c.frames;
     return (
-      <Sequence key={c.src} from={from} durationInFrames={c.frames}>
-        <OffthreadVideo
-          src={staticFile(c.src)}
-          playbackRate={0.36}
-          muted
-          style={{ width: "100%", height: "100%", objectFit: "cover", objectPosition: c.focal }}
-        />
+      <Sequence key={`${c.src}-${i}`} from={from} durationInFrames={seqFrames}>
+        <ClipLayer clip={c} index={i} durationInFrames={seqFrames} fadeInFrames={overlap} />
       </Sequence>
     );
   });
@@ -76,62 +214,83 @@ export const XhsVideo: React.FC = () => {
     >
       {bg}
 
-      {/* 中性暗化：不用企业绿，保住写实画面本色 */}
+      {/* 中性暗化 + 四角柔光暗角：保持写实画面本色并稳住文字可读性 */}
       <AbsoluteFill
         style={{
           background:
-            "linear-gradient(180deg, rgba(0,0,0,.35) 0%, rgba(0,0,0,.06) 32%, rgba(0,0,0,.20) 62%, rgba(0,0,0,.72) 100%)",
+            "radial-gradient(circle at 50% 45%, rgba(0,0,0,0) 42%, rgba(0,0,0,0.34) 100%), linear-gradient(180deg, rgba(0,0,0,.42) 0%, rgba(0,0,0,.05) 30%, rgba(0,0,0,.18) 60%, rgba(0,0,0,.74) 100%)",
         }}
       />
 
-      {/* 右上角日期，极简弱化 */}
+      {/* 极轻 35mm 胶片颗粒，消除数码暗部色带 */}
+      <AbsoluteFill
+        style={{
+          backgroundImage: FILM_GRAIN_SVG,
+          backgroundRepeat: "repeat",
+          opacity: 0.035,
+          mixBlendMode: "overlay",
+          pointerEvents: "none",
+        }}
+      />
+
+      {/* 右上角日期/标签，极简弱化 */}
       <div
         style={{
           position: "absolute",
-          top: 46,
-          right: 54,
+          top: 52,
+          right: 58,
           fontSize: 22,
-          color: "rgba(255,255,255,.55)",
+          color: "rgba(255,255,255,.62)",
           letterSpacing: 1,
+          textShadow: "0 1px 8px rgba(0,0,0,.75)",
         }}
       >
-        {DATE}
+        {tag ? `${date} · ${tag}` : date}
       </div>
 
-      {/* 开场标题：居中大白字，口语化 */}
+      {/* 开场标题：居中大白字，避让主体与数字卡 */}
       <div
         style={{
           position: "absolute",
-          top: 300,
-          left: 60,
-          right: 60,
+          top: 235,
+          left: 72,
+          right: 72,
           opacity: titleOpacity,
           textAlign: "center",
-          transform: `translateY(${(1 - titleOpacity) * 18}px)`,
+          transform: `translateY(${(1 - titleOpacity) * 16}px)`,
         }}
       >
         <div
           style={{
-            fontSize: 62,
+            fontSize: 56,
             fontWeight: 700,
-            lineHeight: 1.5,
+            lineHeight: 1.44,
             color: "#fff",
-            textShadow: "0 2px 18px rgba(0,0,0,.7)",
+            textShadow: "0 2px 22px rgba(0,0,0,.78), 0 1px 4px rgba(0,0,0,.85)",
           }}
         >
-          {TITLE}
+          {title}
         </div>
-        <div style={{ width: 64, height: 4, background: "rgba(255,255,255,.85)", margin: "24px auto 0" }} />
+        <div
+          style={{
+            width: 56,
+            height: 4,
+            borderRadius: 2,
+            background: "rgba(255,255,255,.85)",
+            margin: "22px auto 0",
+            boxShadow: "0 2px 10px rgba(0,0,0,.5)",
+          }}
+        />
       </div>
 
-      {/* 数字高亮：居中偏上，暖白，不用品牌色 */}
+      {/* 数字高亮：居中偏上，暖白，带柔和暗底光晕以防亮背景吃字 */}
       {card && (
         <div
           style={{
             position: "absolute",
-            top: 610,
-            left: 0,
-            right: 0,
+            top: 575,
+            left: 72,
+            right: 88,
             opacity: cardEnter,
             transform: `scale(${0.88 + cardEnter * 0.12})`,
             textAlign: "center",
@@ -139,29 +298,46 @@ export const XhsVideo: React.FC = () => {
         >
           <div
             style={{
-              fontSize: 132,
-              fontWeight: 800,
-              lineHeight: 1,
-              color: "#FFE9B8",
-              textShadow: "0 4px 30px rgba(0,0,0,.6)",
+              display: "inline-block",
+              padding: "14px 34px 18px",
+              borderRadius: 24,
+              background: "radial-gradient(ellipse at center, rgba(0,0,0,0.42) 0%, rgba(0,0,0,0) 76%)",
             }}
           >
-            {card.big}
-          </div>
-          <div style={{ fontSize: 30, color: "#fff", marginTop: 14, textShadow: "0 2px 12px rgba(0,0,0,.8)" }}>
-            {card.label}
+            <div
+              style={{
+                fontSize: 124,
+                fontWeight: 800,
+                lineHeight: 1.02,
+                color: "#FFE9B8",
+                textShadow: "0 4px 28px rgba(0,0,0,.72), 0 2px 4px rgba(0,0,0,.85)",
+              }}
+            >
+              {card.big}
+            </div>
+            <div
+              style={{
+                fontSize: 30,
+                fontWeight: 600,
+                color: "#fff",
+                marginTop: 14,
+                textShadow: "0 2px 14px rgba(0,0,0,.88)",
+              }}
+            >
+              {card.label}
+            </div>
           </div>
         </div>
       )}
 
-      {/* 字幕：居中偏下、大白字黑描边，小红书/抖音原生观感 */}
+      {/* 字幕：居中偏下、大白字黑描边，兼顾小红书右侧互动栏安全区 */}
       {active && (
         <div
           style={{
             position: "absolute",
-            bottom: 300,
-            left: 52,
-            right: 52,
+            bottom: 305,
+            left: 72,
+            right: 92,
             opacity: capOpacity,
             transform: `translateY(${capY}px)`,
             textAlign: "center",
@@ -169,12 +345,12 @@ export const XhsVideo: React.FC = () => {
         >
           <div
             style={{
-              fontSize: idx === QUOTE_IDX ? 60 : 50,
-              lineHeight: 1.6,
-              fontWeight: idx === QUOTE_IDX ? 800 : 600,
-              color: idx === QUOTE_IDX ? "#FFE9B8" : "#fff",
+              fontSize: idx === quoteIdx ? 58 : 48,
+              lineHeight: 1.56,
+              fontWeight: idx === quoteIdx ? 800 : 600,
+              color: idx === quoteIdx ? "#FFE9B8" : "#fff",
               textShadow:
-                "0 2px 2px rgba(0,0,0,.9), 2px 0 2px rgba(0,0,0,.9), -2px 0 2px rgba(0,0,0,.9), 0 6px 24px rgba(0,0,0,.7)",
+                "0 2px 3px rgba(0,0,0,.92), 2px 0 3px rgba(0,0,0,.92), -2px 0 3px rgba(0,0,0,.92), 0 -1px 3px rgba(0,0,0,.9), 0 6px 26px rgba(0,0,0,.76)",
             }}
           >
             {active.text}
@@ -182,23 +358,39 @@ export const XhsVideo: React.FC = () => {
         </div>
       )}
 
-      {/* 底部极淡落款，不抢画面 */}
-      <div
-        style={{
-          position: "absolute",
-          bottom: 52,
-          left: 0,
-          right: 0,
-          textAlign: "center",
-          fontSize: 20,
-          color: "rgba(255,255,255,.45)",
-          letterSpacing: 2,
-        }}
-      >
-        fengsKB
-      </div>
+      {bgmSrc && bgmVolume > 0 && (
+        <Audio
+          src={staticFile(bgmSrc)}
+          loop
+          volume={(f) => {
+            const fadeIn = interpolate(f, [0, 18], [0, 1], {
+              extrapolateLeft: "clamp",
+              extrapolateRight: "clamp",
+            });
+            const fadeOut = interpolate(
+              f,
+              [Math.max(0, durationInFrames - 36), durationInFrames],
+              [1, 0],
+              { extrapolateLeft: "clamp", extrapolateRight: "clamp" },
+            );
+            // Smooth speech-aware ducking over a +/-4 frame window
+            let speechWeight = 0;
+            for (let k = -4; k <= 4; k++) {
+              const sampleMs = ((f + k) / FPS) * 1000;
+              const speaking = captions.some(
+                (c) => sampleMs >= c.startMs && sampleMs <= c.endMs - 60,
+              );
+              if (speaking) {
+                speechWeight += 1;
+              }
+            }
+            const duck = interpolate(speechWeight / 9, [0, 1], [0.78, 0.36]);
+            return bgmVolume * fadeIn * fadeOut * duck;
+          }}
+        />
+      )}
 
-      <Audio src={staticFile("media/copy-paste.mp3")} />
+      <Audio src={staticFile(audioSrc)} />
     </AbsoluteFill>
   );
 };

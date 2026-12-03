@@ -1,0 +1,97 @@
+{
+  "title": "黄仁勋回来了，货却发不出去",
+  "date": "11.27",
+  "voice": "zh-CN-XiaoyiNeural",
+  "rate": "+0%",
+  "fps": 30,
+  "audio": "media/nvidia-xhs/nvidia-ships-stopped.mp3",
+  "audioOffsetFrames": 8,
+  "audioDurationSeconds": 66.84,
+  "durationInFrames": 2028,
+  "captions": [
+    {
+      "text": "11月26日下午，一条消息把港口灯都压低了。",
+      "startMs": 350,
+      "endMs": 5000,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "英伟达通知伙伴：新加坡、马来西亚、泰国、印尼，服务器先停发。",
+      "startMs": 5000,
+      "endMs": 12050,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "不是卡没人要，而是一张美国许可证还没下来。",
+      "startMs": 12050,
+      "endMs": 16138,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "11月16日的规则，把五个国家放进了转手风险名单。",
+      "startMs": 16138,
+      "endMs": 21375,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "云服务商还得在90天内拿到许可，证明最终用户没有受限实体。",
+      "startMs": 21375,
+      "endMs": 27438,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "新加坡有多重要，一个数就够：1040亿美元。",
+      "startMs": 27438,
+      "endMs": 32250,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "2025年，这笔流水一年涨了72%，约占英伟达总营收三分之一。",
+      "startMs": 32250,
+      "endMs": 39138,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "同一周，标普把英伟达AA评级放进负面观察，90天内可能下调。",
+      "startMs": 39138,
+      "endMs": 45838,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "黄仁勋的CEO位置，也要董事会、白宫、国会三方点头。",
+      "startMs": 45838,
+      "endMs": 51612,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "卖铲子的人，最后被铲子的去向管住了。",
+      "startMs": 51612,
+      "endMs": 55362,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "技术领先可以靠十年堆，发货地图一张纸就能重画。",
+      "startMs": 55362,
+      "endMs": 60500,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "天亮了，那1040亿美元的流水还在港口等着，横杆没有抬起来。",
+      "startMs": 60500,
+      "endMs": 67025,
+      "timestampMs": null,
+      "confidence": null
+    }
+  ]
+}

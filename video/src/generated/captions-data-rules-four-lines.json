@@ -1,0 +1,93 @@
+[
+  {
+    "text": "装新App，第一屏总有个勾：同意用你的信息改进服务。",
+    "startMs": 190,
+    "endMs": 5036,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "不勾就用不了，至于改进了什么，没人问。",
+    "startMs": 5316,
+    "endMs": 8879,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "11月26号，国家数据局发了征求意见稿，共12条。",
+    "startMs": 9159,
+    "endMs": 14314,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "过去最含糊的，是企业数据和公开网页能不能直接喂AI。",
+    "startMs": 14444,
+    "endMs": 19563,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "新规划了四条线，第一条：数据得有主，合法授权才能训。",
+    "startMs": 19693,
+    "endMs": 25258,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "第二条最实在：企业在云上授权采集的数据，有权带走。",
+    "startMs": 25538,
+    "endMs": 30713,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "第三条给加工定价：专业加工的衍生数据算你的，支持付费。",
+    "startMs": 30993,
+    "endMs": 36451,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "第四条是定心丸：事后查出数据问题，依法担责后仍享模型权益。",
+    "startMs": 36731,
+    "endMs": 43042,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "但留白也很明显：企业分账很细，个人数据还在那句同意里。",
+    "startMs": 43322,
+    "endMs": 48939,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "11月26号到12月6号，征求意见窗口只有10天。",
+    "startMs": 49199,
+    "endMs": 54437,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "翻完文件我停在那句：数据来源可查验、使用过程可追溯。",
+    "startMs": 54567,
+    "endMs": 59928,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "要是真落地，以后问模型这话哪学的，它得答得出来。",
+    "startMs": 60188,
+    "endMs": 65218,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "答不出来的时候，才轮到我们说话。",
+    "startMs": 65518,
+    "endMs": 68426,
+    "timestampMs": null,
+    "confidence": null
+  }
+]

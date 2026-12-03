@@ -1,0 +1,23 @@
+{
+  "title": "门卡交了，草图呢？",
+  "date": "11.28",
+  "voice": "zh-CN-XiaoxiaoNeural",
+  "fps": 30,
+  "audio": "media/clips-openai-countersues-apple/r2/narration.mp3",
+  "captions": "generated/captions-openai-countersues-apple-r2.json",
+  "timeline": "generated/timeline-openai-countersues-apple-r2.json",
+  "sentences": [
+    { "text": "想想你离职那天，门卡交了，电脑也还了。", "rate": "-7%", "pauseAfterMs": 570 },
+    { "text": "私人邮箱里那张改了十遍的草图，怎么交？", "rate": "-7%", "pauseAfterMs": 720 },
+    "七月十号，苹果起诉，说机密工程资料被前员工带走了。",
+    "苹果说资料去了OpenAI的硬件业务。对方否认。",
+    "十一月二十七号，OpenAI等几方反过来告苹果。",
+    { "text": "这回问的不是谁拿了图纸，是哪家工厂肯接单。", "pauseAfterMs": 420 },
+    "按反诉的说法，同时给两家干活的供应商受到了苹果的压力。",
+    "你可以在桌上做出样机，可生产线的下一班，得有人给你排。",
+    "再回到那张草图。工作文件为什么会在私人账号里？",
+    "OpenAI的说法是，苹果原本就鼓励员工这么存。",
+    "这是双方在官司里的说法，不是法院已经认定的事实。",
+    { "text": "门卡上印着公司名字，邮箱上写着你的。那张草图呢？", "rate": "-7%", "pitch": "-2Hz", "pauseAfterMs": 650 }
+  ]
+}

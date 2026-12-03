@@ -1,0 +1,86 @@
+[
+  {
+    "text": "11月27日广州车展，何小鹏拍了拍自家机器人，说：小铁辛苦了。",
+    "startMs": 190,
+    "endMs": 7087,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "结果机器人理直气壮地回了一句：雷军。",
+    "startMs": 7367,
+    "endMs": 10814,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "笑完再看，今年它不当嘉宾，8台直接站上展台当导购。",
+    "startMs": 11194,
+    "endMs": 16724,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "身高1米7，体重62公斤，全身76个自由度，全流程没有遥控线。",
+    "startMs": 16854,
+    "endMs": 23540,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "走路只有52分贝，和办公室空调差不多，先做到不吵人。",
+    "startMs": 23670,
+    "endMs": 28872,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "日程表也很诚实：明年1月量产，一季度先到门店实习。",
+    "startMs": 29002,
+    "endMs": 34474,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "但冷水同样真实：量产延后一个季度，研发已砸近30亿元。",
+    "startMs": 34754,
+    "endMs": 40316,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "充电20分钟干活1.5小时，门店有插座够用，价格还没公布。",
+    "startMs": 40596,
+    "endMs": 46693,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "小鹏想靠按月订阅技能挣钱，硬件只是入场券。",
+    "startMs": 46823,
+    "endMs": 51298,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "从像不像人到能不能接班，隔的不是关节数量，是一份岗位说明书。",
+    "startMs": 51428,
+    "endMs": 57573,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "导购要背指标，卖不掉车，机器人会被调岗还是退货？",
+    "startMs": 57703,
+    "endMs": 62721,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "下次看车它迎上来问看哪款，你是跟它砍价，还是说声辛苦了？",
+    "startMs": 63121,
+    "endMs": 68837,
+    "timestampMs": null,
+    "confidence": null
+  }
+]

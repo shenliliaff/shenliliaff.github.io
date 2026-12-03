@@ -1,0 +1,38 @@
+{
+  "license": "Pixabay Content License",
+  "licenseUrl": "https://pixabay.com/service/license-summary/",
+  "clips": [
+    {
+      "file": "c1-port-night-vertical.mp4",
+      "title": "Container, terminal, night",
+      "author": "bellergy",
+      "pageUrl": "https://pixabay.com/videos/container-terminal-night-cargo-23759/",
+      "downloadUrl": "https://cdn.pixabay.com/video/2019/05/17/23759-337232393_large.mp4",
+      "aiGenerated": false
+    },
+    {
+      "file": "c2-port-logistics-vertical.mp4",
+      "title": "Container, logistics, tractor, port",
+      "author": "u_0z9uzdkpqb",
+      "pageUrl": "https://pixabay.com/videos/container-logistics-tractor-port-141056/",
+      "downloadUrl": "https://cdn.pixabay.com/video/2022/11/30/141056-776768318_large.mp4",
+      "aiGenerated": false
+    },
+    {
+      "file": "c3-files-vertical.mp4",
+      "title": "File, folder, office, business",
+      "author": "HazarMan",
+      "pageUrl": "https://pixabay.com/videos/file-folder-office-business-9772/",
+      "downloadUrl": "https://cdn.pixabay.com/video/2017/06/10/9772-221163248_large.mp4",
+      "aiGenerated": false
+    },
+    {
+      "file": "c4-office-vertical.mp4",
+      "title": "Work, office, people, working",
+      "author": "oybekostanov",
+      "pageUrl": "https://pixabay.com/videos/work-office-people-working-87593/",
+      "downloadUrl": "https://cdn.pixabay.com/video/2021/09/05/87593-602317653_large.mp4",
+      "aiGenerated": false
+    }
+  ]
+}

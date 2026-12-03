@@ -1,0 +1,95 @@
+{
+  "title": "手机里的工作文件归谁？",
+  "date": "11.28",
+  "voice": "zh-CN-XiaoxiaoNeural",
+  "fps": 30,
+  "audio": "media/clips-openai-countersues-apple/openai-countersues-apple.mp3",
+  "audioDurationSeconds": 55.406,
+  "durationInFrames": 1672,
+  "captions": [
+    {
+      "text": "离职那天，你手机里的工作文件，该跟谁走？",
+      "startMs": 190,
+      "endMs": 4341,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "放在私人账号里的设计草图，就算你自己的吗？",
+      "startMs": 4851,
+      "endMs": 8943,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "七月十号，苹果起诉，称前员工带走了机密工程资料。",
+      "startMs": 9423,
+      "endMs": 14500,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "苹果说，这些资料去了OpenAI的硬件团队。",
+      "startMs": 14630,
+      "endMs": 18652,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "OpenAI否认这个说法。",
+      "startMs": 19012,
+      "endMs": 21352,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "十一月二十七号，OpenAI等几方反过来告苹果。",
+      "startMs": 21662,
+      "endMs": 26062,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "这回争的是工厂。它说，苹果向两边都接单的供应商施压。",
+      "startMs": 26192,
+      "endMs": 31756,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "原型做出来了，也得有人给你排产。",
+      "startMs": 31886,
+      "endMs": 34894,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "还有个细节：OpenAI称，苹果鼓励员工用私人账号存文件。",
+      "startMs": 35174,
+      "endMs": 40878,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "昨天为了方便，今天却得说清草图为什么在手机里。",
+      "startMs": 41158,
+      "endMs": 45664,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "这都是双方在官司里的说法，还不是法院的结论。",
+      "startMs": 45794,
+      "endMs": 49903,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "文件存在哪儿，是一回事；文件是谁的，是另一回事。",
+      "startMs": 50263,
+      "endMs": 55088,
+      "timestampMs": null,
+      "confidence": null
+    }
+  ]
+}

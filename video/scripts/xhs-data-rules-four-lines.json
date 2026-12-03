@@ -1,0 +1,45 @@
+{
+  "title": "训练AI的数据从哪来？国家划了四条线",
+  "date": "11.27",
+  "voice": "zh-CN-XiaoxiaoNeural",
+  "fps": 30,
+  "audio": "media/clips-data-rules-four-lines/data-rules-four-lines.mp3",
+  "captions": "generated/captions-data-rules-four-lines.json",
+  "timeline": "generated/timeline-data-rules-four-lines.json",
+  "sentences": [
+    "装新App，第一屏总有个勾：同意用你的信息改进服务。",
+    {
+      "text": "不勾就用不了，至于改进了什么，没人问。",
+      "pauseAfterMs": 420
+    },
+    "11月26号，国家数据局发了征求意见稿，共12条。",
+    "过去最含糊的，是企业数据和公开网页能不能直接喂AI。",
+    "新规划了四条线，第一条：数据得有主，合法授权才能训。",
+    "第二条最实在：企业在云上授权采集的数据，有权带走。",
+    "第三条给加工定价：专业加工的衍生数据算你的，支持付费。",
+    "第四条是定心丸：事后查出数据问题，依法担责后仍享模型权益。",
+    {
+      "text": "但留白也很明显：企业分账很细，个人数据还在那句同意里。",
+      "pauseAfterMs": 400,
+      "rate": "-3%"
+    },
+    "11月26号到12月6号，征求意见窗口只有10天。",
+    {
+      "text": "翻完文件我停在那句：数据来源可查验、使用过程可追溯。",
+      "pauseAfterMs": 400,
+      "rate": "-3%"
+    },
+    {
+      "text": "要是真落地，以后问模型这话哪学的，它得答得出来。",
+      "pauseAfterMs": 440,
+      "rate": "-4%",
+      "pitch": "-2Hz"
+    },
+    {
+      "text": "答不出来的时候，才轮到我们说话。",
+      "pauseAfterMs": 360,
+      "rate": "-6%",
+      "pitch": "-3Hz"
+    }
+  ]
+}

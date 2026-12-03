@@ -1,0 +1,43 @@
+{
+  "title": "机器人第一天上班，把老板叫成了雷军",
+  "date": "11.28",
+  "voice": "zh-CN-XiaoxiaoNeural",
+  "fps": 30,
+  "audio": "media/clips-iron-clocks-in/iron-clocks-in.mp3",
+  "captions": "generated/captions-iron-clocks-in.json",
+  "timeline": "generated/timeline-iron-clocks-in.json",
+  "sentences": [
+    "11月27日广州车展，何小鹏拍了拍自家机器人，说：小铁辛苦了。",
+    {
+      "text": "结果机器人理直气壮地回了一句：雷军。",
+      "pauseAfterMs": 520,
+      "rate": "-4%",
+      "pitch": "-2Hz"
+    },
+    "笑完再看，今年它不当嘉宾，8台直接站上展台当导购。",
+    "身高1米7，体重62公斤，全身76个自由度，全流程没有遥控线。",
+    "走路只有52分贝，和办公室空调差不多，先做到不吵人。",
+    "日程表也很诚实：明年1月量产，一季度先到门店实习。",
+    {
+      "text": "但冷水同样真实：量产延后一个季度，研发已砸近30亿元。",
+      "pauseAfterMs": 420,
+      "rate": "-3%",
+      "pitch": "-2Hz"
+    },
+    "充电20分钟干活1.5小时，门店有插座够用，价格还没公布。",
+    "小鹏想靠按月订阅技能挣钱，硬件只是入场券。",
+    "从像不像人到能不能接班，隔的不是关节数量，是一份岗位说明书。",
+    {
+      "text": "导购要背指标，卖不掉车，机器人会被调岗还是退货？",
+      "pauseAfterMs": 540,
+      "rate": "-4%",
+      "pitch": "-2Hz"
+    },
+    {
+      "text": "下次看车它迎上来问看哪款，你是跟它砍价，还是说声辛苦了？",
+      "pauseAfterMs": 400,
+      "rate": "-6%",
+      "pitch": "-3Hz"
+    }
+  ]
+}

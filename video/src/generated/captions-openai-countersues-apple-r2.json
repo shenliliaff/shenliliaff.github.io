@@ -1,0 +1,86 @@
+[
+  {
+    "text": "想想你离职那天，门卡交了，电脑也还了。",
+    "startMs": 220,
+    "endMs": 4271,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "私人邮箱里那张改了十遍的草图，怎么交？",
+    "startMs": 4841,
+    "endMs": 8577,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "七月十号，苹果起诉，说机密工程资料被前员工带走了。",
+    "startMs": 9297,
+    "endMs": 14533,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "苹果说资料去了OpenAI的硬件业务。对方否认。",
+    "startMs": 14843,
+    "endMs": 19334,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "十一月二十七号，OpenAI等几方反过来告苹果。",
+    "startMs": 19644,
+    "endMs": 23924,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "这回问的不是谁拿了图纸，是哪家工厂肯接单。",
+    "startMs": 24234,
+    "endMs": 28304,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "按反诉的说法，同时给两家干活的供应商受到了苹果的压力。",
+    "startMs": 28724,
+    "endMs": 33986,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "你可以在桌上做出样机，可生产线的下一班，得有人给你排。",
+    "startMs": 34296,
+    "endMs": 39837,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "再回到那张草图。工作文件为什么会在私人账号里？",
+    "startMs": 40147,
+    "endMs": 45229,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "OpenAI的说法是，苹果原本就鼓励员工这么存。",
+    "startMs": 45539,
+    "endMs": 49906,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "这是双方在官司里的说法，不是法院已经认定的事实。",
+    "startMs": 50216,
+    "endMs": 54681,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "门卡上印着公司名字，邮箱上写着你的。那张草图呢？",
+    "startMs": 54991,
+    "endMs": 60244,
+    "timestampMs": null,
+    "confidence": null
+  }
+]

@@ -7,10 +7,262 @@ import { BloggerFull } from "./BloggerFull";
 import fullVideo from "./generated/full-video.json";
 import { TalkingVideo } from "./TalkingVideo";
 import { XhsVideo } from "./XhsVideo";
+import captionsGoogleMusk from "./generated/captions-google-musk.json";
+import nvidiaXhs from "./generated/nvidia-xhs.json";
+import timelineDataRules from "./generated/timeline-data-rules-four-lines.json";
+import timelineIronClocksIn from "./generated/timeline-iron-clocks-in.json";
+import timelineApple from "./generated/timeline-openai-countersues-apple-r2.json";
 
 export const RemotionRoot: React.FC = () => {
   return (
     <>
+      <Composition
+        id="XhsDataRulesFourLines"
+        component={XhsVideo}
+        durationInFrames={timelineDataRules.durationInFrames}
+        fps={timelineDataRules.fps}
+        width={1080}
+        height={1920}
+        defaultProps={{
+          title: timelineDataRules.title,
+          date: timelineDataRules.date,
+          tag: "人工智能",
+          audioSrc: timelineDataRules.audio,
+          captions: timelineDataRules.captions,
+          clips: [
+            {
+              src: "media/clips-data-rules-four-lines/m4915-phone.mp4",
+              frames: 276,
+              focal: "52% 52%",
+              playbackRate: 0.92,
+              motion: "push",
+              cutStyle: "dissolve",
+            },
+            {
+              src: "media/clips-data-rules-four-lines/m241-contract.mp4",
+              frames: 486,
+              focal: "52% 50%",
+              playbackRate: 0.88,
+              motion: "pan-left",
+              cutStyle: "push-in",
+            },
+            {
+              src: "media/clips-data-rules-four-lines/m24033-datacenter.mp4",
+              frames: 336,
+              focal: "42% 50%",
+              playbackRate: 0.92,
+              motion: "push",
+              cutStyle: "slide-left",
+            },
+            {
+              src: "media/clips-data-rules-four-lines/m1728-code.mp4",
+              frames: 374,
+              focal: "38% 50%",
+              playbackRate: 0.9,
+              motion: "pull",
+              cutStyle: "dip-black",
+            },
+            {
+              src: "media/clips-data-rules-four-lines/m3826-pages.mp4",
+              frames: 599,
+              focal: "50% 50%",
+              playbackRate: 0.92,
+              motion: "push",
+              cutStyle: "dissolve",
+            },
+          ],
+          statCards: {
+            2: { big: "12条", label: "国家数据局征求意见稿" },
+            4: { big: "4条线", label: "确权 · 带走 · 定价 · 担责" },
+            9: { big: "10天", label: "11月26日至12月6日征求意见" },
+          },
+          quoteIdx: timelineDataRules.captions.length - 1,
+        }}
+      />
+      <Composition
+        id="XhsOpenaiCountersuesApple"
+        component={XhsVideo}
+        durationInFrames={timelineApple.durationInFrames}
+        fps={timelineApple.fps}
+        width={1080}
+        height={1920}
+        defaultProps={{
+          title: timelineApple.title,
+          date: timelineApple.date,
+          tag: "人工智能 · 画面示意",
+          audioSrc: timelineApple.audio,
+          bgmSrc: "media/clips-openai-countersues-apple/r2/score.mp3",
+          captions: timelineApple.captions,
+          clips: [
+            { src: "media/clips-openai-countersues-apple/r2/m31218.mp4", frames: 279, focal: "52% 50%", playbackRate: 1, motion: "pull", cutStyle: "dissolve" },
+            { src: "media/clips-openai-countersues-apple/r2/m1439.mp4", frames: 310, focal: "31% 56%", playbackRate: 1, motion: "pan-right", cutStyle: "dissolve" },
+            { src: "media/clips-openai-countersues-apple/r2/m2381.mp4", frames: 395, focal: "50% 50%", playbackRate: 1, motion: "push", cutStyle: "push-in" },
+            { src: "media/clips-openai-countersues-apple/r2/m29994.mp4", frames: 422, focal: "23% 60%", playbackRate: 1, motion: "pan-left", cutStyle: "dissolve" },
+            { src: "media/clips-openai-countersues-apple/r2/m4208.mp4", frames: 432, focal: "50% 50%", playbackRate: 1, motion: "pull", cutStyle: "dissolve" },
+          ],
+          statCards: {
+            2: { big: "7月10日", label: "苹果起诉" },
+            4: { big: "11月27日", label: "OpenAI 等反诉" },
+          },
+          quoteIdx: timelineApple.captions.length - 1,
+        }}
+      />
+      <Composition
+        id="XhsIronClocksIn"
+        component={XhsVideo}
+        durationInFrames={timelineIronClocksIn.durationInFrames}
+        fps={timelineIronClocksIn.fps}
+        width={1080}
+        height={1920}
+        defaultProps={{
+          title: timelineIronClocksIn.title,
+          date: timelineIronClocksIn.date,
+          tag: "人工智能",
+          audioSrc: timelineIronClocksIn.audio,
+          captions: timelineIronClocksIn.captions,
+          clips: [
+            {
+              src: "media/clips-iron-clocks-in/m49042-humanoid.mp4",
+              frames: 420,
+              focal: "55% 45%",
+              playbackRate: 0.92,
+              motion: "push",
+              cutStyle: "dissolve",
+            },
+            {
+              src: "media/clips-iron-clocks-in/m47258-robotline.mp4",
+              frames: 410,
+              focal: "50% 50%",
+              playbackRate: 0.95,
+              motion: "pan-left",
+              cutStyle: "push-in",
+            },
+            {
+              src: "media/clips-iron-clocks-in/m23989-showroom.mp4",
+              frames: 380,
+              focal: "50% 55%",
+              playbackRate: 1,
+              motion: "pull",
+              cutStyle: "slide-left",
+            },
+            {
+              src: "media/clips-iron-clocks-in/m23125-evcharge.mp4",
+              frames: 385,
+              focal: "38% 50%",
+              playbackRate: 1,
+              motion: "push",
+              cutStyle: "dip-black",
+            },
+            {
+              src: "media/clips-iron-clocks-in/m23476-dealer.mp4",
+              frames: 490,
+              focal: "46% 45%",
+              playbackRate: 0.92,
+              motion: "pan-right",
+              cutStyle: "push-in",
+            },
+          ],
+          statCards: {
+            2: { big: "8台", label: "广州车展直接站店当导购" },
+            4: { big: "52分贝", label: "走路噪音，约等于空调声" },
+            6: { big: "30亿元", label: "小鹏机器人研发投入" },
+          },
+          quoteIdx: 11,
+        }}
+      />
+      <Composition
+        id="XhsNvidiaShipsStopped"
+        component={XhsVideo}
+        durationInFrames={nvidiaXhs.durationInFrames}
+        fps={nvidiaXhs.fps}
+        width={1080}
+        height={1920}
+        defaultProps={{
+          title: nvidiaXhs.title,
+          date: nvidiaXhs.date,
+          audioSrc: nvidiaXhs.audio,
+          captions: nvidiaXhs.captions,
+          clips: [
+            {
+              src: "media/nvidia-xhs/c1-port-night-vertical.mp4",
+              frames: 507,
+              focal: "50% 50%",
+              playbackRate: 0.36,
+            },
+            {
+              src: "media/nvidia-xhs/c2-port-logistics-vertical.mp4",
+              frames: 507,
+              focal: "50% 50%",
+              playbackRate: 0.36,
+            },
+            {
+              src: "media/nvidia-xhs/c3-files-vertical.mp4",
+              frames: 507,
+              focal: "50% 50%",
+              playbackRate: 0.36,
+            },
+            {
+              src: "media/nvidia-xhs/c4-office-vertical.mp4",
+              frames: 507,
+              focal: "50% 50%",
+              playbackRate: 0.36,
+            },
+          ],
+          statCards: {
+            4: { big: "90天", label: "许可窗口" },
+            5: { big: "1040亿", label: "美元，新加坡一年流水" },
+            6: { big: "72%", label: "一年增长" },
+            7: { big: "AA", label: "评级被列入负面观察" },
+          },
+          quoteIdx: 11,
+        }}
+      />
+      <Composition
+        id="XhsGoogleMusk"
+        component={XhsVideo}
+        durationInFrames={1744}
+        fps={30}
+        width={1080}
+        height={1920}
+        defaultProps={{
+          title: "谷歌每月给马斯克 9.2 亿美元，租 11 万张显卡",
+          date: "11.29",
+          audioSrc: "media/google-musk-rent.mp3",
+          captions: captionsGoogleMusk,
+          clips: [
+            {
+              src: "media/clips-google-musk/c1-hallway.mp4",
+              frames: 351,
+              focal: "50% 50%",
+              playbackRate: 0.9,
+            },
+            {
+              src: "media/clips-google-musk/c2-tech.mp4",
+              frames: 519,
+              focal: "55% 45%",
+              playbackRate: 1,
+            },
+            {
+              src: "media/clips-google-musk/c3-rocket.mp4",
+              frames: 426,
+              focal: "48% 50%",
+              playbackRate: 0.8,
+            },
+            {
+              src: "media/clips-google-musk/c4-power.mp4",
+              frames: 448,
+              focal: "50% 50%",
+              playbackRate: 0.95,
+            },
+          ],
+          statCards: {
+            1: { big: "$9.2亿", label: "每月租 11 万张 GPU" },
+            3: { big: "700亿+", label: "两份租约总值（美元）" },
+            7: { big: "20万颗", label: "年底前每月上架新卡" },
+          },
+          quoteIdx: 11,
+        }}
+      />
       <Composition
         id="XhsVideo"
         component={XhsVideo}
