@@ -60,10 +60,73 @@ export interface HotItem {
   article?: string;
 }
 
-export const hotRankingUpdatedAt = "2026-12-03";
+export const hotRankingUpdatedAt = "2026-12-04";
 
 /** 榜单数据：组件按 date 降序（最新在上）渲染，同日按 heat 降序 */
 export const hotRanking: HotItem[] = [
+  {
+    id: "huang-senate-public-hearing-smuggling-1203",
+    title: "他在参议院认了半句：机器出了厂，被下游走私到了中国",
+    summary:
+      "2026 年 12 月 3 日上午 10 时（美东），英伟达 CEO 黄仁勋以唯一证人身份出席美国参议院银行、住房与城市事务委员会「保护美国人工智能优势：美国出口管制监督」公开听证会，这是他首次在美国国会公开作证。听证会延续 12 月 1 日众议院外交委员会与美中战略竞争特别委员会闭门问询的线索，两党议员围绕芯片流向、Megaspeed 转运疑云、英伟达内部管控及黄仁勋与总统特朗普、Megaspeed 前高管黄乐的关系轮番质询。黄仁勋在答问中承认「令人遗憾的是，我确实相信有搭载我们芯片的计算机正被走私」，同时坚持英伟达未向任何其认为正在或将会转运芯片至中国的客户出售受限芯片。委员会主席蒂姆·斯科特与民主党首席议员伊丽莎白·沃伦分别从国家安全与「对公众和投资者撒谎」两个方向施压，斯科特会后发出书面记录保全函，要求 12 月 10 日前保全自 2023 年 1 月起的出口许可申请、内部限售决定及董事会记录。黄仁勋同时公布四项整改：新设首席合规官与全球情报副总裁、部署 Fleet Intelligence 芯片流向追踪技术、董事会下设国家安全与出口管制监督委员会。",
+    keyPoints: [
+      "12-03 上午 10 时（美东）首次国会公开作证，唯一证人，主题为「保护美国 AI 优势：出口管制监督」",
+      "关键原话「Regretfully, I do believe that computers are being smuggled with our chips in it」——认下游整机被走私，不认英伟达明知故卖",
+      "沃伦指其「对美国人民、对投资者、也许还对监管者撒谎」，并称核心不是私情而是「把国家安全置于危险中抬高公司利润」",
+      "斯科特当场发出记录保全函（非传票），要求 12-10 前保全 2023-01 起的出口许可申请、限售决定与董事会记录",
+      "整改四项：首席合规官、全球情报副总裁、Fleet Intelligence 追踪技术、董事会国安与出口管制监督委员会",
+    ],
+    org: "英伟达 / 美国参议院银行委员会",
+    category: "行业动态",
+    date: "2026-12-03",
+    heat: 96,
+    authority: "verified",
+    precision: "exact",
+    sourceName:
+      "新华社华盛顿 12 月 3 日电《黄仁勋出席美国参议院听证会》（经腾讯新闻转载，非听证会官方文字记录）",
+    sourceUrl: "https://news.qq.com/rain/a/20261204A04KW300",
+    refs: [
+      {
+        name: "中央社《参院听证会两党围剿黄仁勋 芯片流向与婚外情受瞩目》（2026-12-04，摘录路透社听证会要点）",
+        url: "https://www.cna.com.tw/news/aopl/202612040012.aspx",
+      },
+      {
+        name: "央广网《央广财经早报（12月4日）》（记录听证会后委员会要求保全文件）",
+        url: "https://www.cnr.cn/jingji/ycbd/20261204/t20261204_527891841.shtml",
+      },
+    ],
+  },
+  {
+    id: "crypto-crash-ai-cryptography-fear-1203",
+    title: "官方说「没那么严重」，比特币当天先跌了 14%",
+    summary:
+      "2026 年 12 月 3 日，加密货币市场因担忧 AI 进展动摇现有加密体系而遭猛烈抛售。CoinDesk 比特币价格指数当日最低跌至 50787 美元，较前一日收盘跌 8795 美元、跌幅 14.76%，为 2024 年 8 月以来最低；以太币、瑞波币、索拉纳币、狗狗币同步下挫。Coinglass 数据显示 24 小时内加密市场爆仓金额超过 22 亿美元，其中大部分为押注上涨的多头头寸；财联社当日早间口径为超 13 万人爆仓。触发因素是前一日（12 月 2 日）美国国家安全局单独发布声明，称前沿 AI 企业披露的研究发现对部分在用密码系统构成「重大威胁」，要求国家安全系统权属方与运营方立即加速迁移至后量子密码；同日 NSA、CISA 与白宫国家网络总监办公室的联合声明则判断相关进展「尚未构成即时且广泛的威胁」。同日亚马逊、Anthropic、苹果、Cloudflare、谷歌、微软、OpenAI 与甲骨文八家公司发表联合声明支持迁移。市场反应分化：加密概念股大跌（Strategy 跌超 15%、Coinbase 与 Circle 跌超 9%），量子计算与网络安全股大涨（IonQ 涨超 20%、Cloudflare 与 CrowdStrike 涨超 13%）。同日美国初请失业金人数降至 18.1 万、ISM 服务业指数升至 55.8，美联储 12 月 9 日加息概率约 92%，亦构成抛压。",
+    keyPoints: [
+      "12-03 比特币盘中最低 50787 美元，单日跌 8795 美元、跌幅 14.76%，创 2024 年 8 月以来新低",
+      "Coinglass：24 小时爆仓超 22 亿美元，多为多头；财联社早间口径为超 13 万人爆仓",
+      "导火索是 12-02 NSA 称 AI 研究对在用密码系统构成「重大威胁」并催迁移 PQC，同日三部门联合声明又称「尚未构成即时且广泛威胁」",
+      "同一天八家科技公司联署支持迁移；纳指反涨 0.34%，IonQ 涨超 20%、Cloudflare 与 CrowdStrike 涨超 13%",
+      "不全是 AI 的锅：当日初请失业金 18.1 万创 1960 年代以来新低、ISM 服务业 55.8，12-09 加息概率约 92%",
+    ],
+    org: "加密市场 / 美国国家安全局 / Anthropic",
+    category: "行业动态",
+    date: "2026-12-03",
+    heat: 94,
+    authority: "verified",
+    precision: "exact",
+    sourceName: "新华财经（新华社国家金融信息平台）纽约 12 月 3 日电，记者刘亚南",
+    sourceUrl: "https://www.cnfin.com/yw-lb/detail/20261204/4504290_1.html",
+    refs: [
+      {
+        name: "Anthropic 官网《Joint statement on transition to post-quantum cryptography》（2026-12-02，八家公司联署原文）",
+        url: "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
+      },
+      {
+        name: "每日经济新闻《AI安全恐慌席卷币圈，比特币盘中重挫13%》（2026-12-03）",
+        url: "https://m.nbd.com.cn/articles/2026-12-03/4667603.html",
+      },
+    ],
+  },
   {
     id: "alienchat-second-instance-verdict-1203",
     title:
