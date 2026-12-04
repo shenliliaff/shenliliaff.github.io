@@ -60,10 +60,72 @@ export interface HotItem {
   article?: string;
 }
 
-export const hotRankingUpdatedAt = "2026-12-04";
+export const hotRankingUpdatedAt = "2026-12-05";
 
 /** 榜单数据：组件按 date 降序（最新在上）渲染，同日按 heat 降序 */
 export const hotRanking: HotItem[] = [
+  {
+    id: "nvidia-nt10q-material-weakness-1204",
+    title: "英伟达 20 年来第一次交不出季报，理由写在「高层基调」四个字里",
+    summary:
+      "2026 年 12 月 4 日美东时间 16:45，英伟达向美国证券交易委员会提交 Form 12b-25（NT 10-Q），称无法按期提交截至 2026 年 10 月 25 日的第三财季 10-Q 季报。文件中披露：董事会自 11 月 8 日起对总裁兼 CEO 黄仁勋与 Megaspeed International 前高管的关系启动独立调查，由独立董事聘请外部律师主导，调查范围还包括黄仁勋与英伟达员工的关系、前全球现场运营执行副总裁 Ajay K. Puri 与超微电脑前销售主管的关系，以及是否违反出口管制规定。英伟达据此认定财务报告内部控制（ICFR）存在重大缺陷，原文理由为「NVIDIA did not design and maintain an effective control environment as senior management failed to set an appropriate tone at the top」，即高层未能确立适当基调；同时承认高管未按《行为准则》与《利益冲突政策》申报关系，Speak Up 举报热线的升级机制亦失效——涉及前高管的部分举报结果未上报至相应层级。12 月 3 日，经与董事会审计委员会讨论，公司认定 2026 财年年报中管理层对 ICFR 有效性的结论、普华永道相关报告、以及截至 2026 年 4 月 26 日与 7 月 26 日两份季报的披露控制结论，均「不应再被依赖」。文件另称，公司正在重新评估台湾地区部分受控产品出货是否符合美国法规。英伟达上一份 NT 10-Q 提交于 2006 年 9 月 11 日。当日英伟达股价收跌 7.81% 至 138.81 美元，市值约 3.3 万亿美元。",
+    keyPoints: [
+      "12-04 16:45（美东）向 SEC 递交 NT 10-Q，第三财季 10-Q 无法按期提交；上一次同类延期是 2006 年 9 月",
+      "自认 ICFR 重大缺陷，原文理由「senior management failed to set an appropriate tone at the top」——高层没定下合适的基调",
+      "触发点是董事会 11-08 启动的独立调查：黄仁勋与 Megaspeed 前高管关系、与公司员工关系、前 EVP Ajay Puri 与超微前销售主管关系、出口管制",
+      "12-03 审计委员会认定：2026 年报中管理层对内部控制的结论、普华永道相关报告、4 月与 7 月两份季报的披露控制结论均不可再依赖",
+      "另在重新评估台湾地区部分受控产品出货的合规性，可能牵出罚款；当日股价跌 7.81% 收 138.81 美元",
+    ],
+    org: "英伟达 / 美国 SEC",
+    category: "行业动态",
+    date: "2026-12-04",
+    heat: 97,
+    authority: "official",
+    precision: "exact",
+    sourceName: "英伟达向 SEC 提交的 Form 12b-25（NT 10-Q），2026-12-04 16:45 受理",
+    sourceUrl:
+      "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm",
+    refs: [
+      {
+        name: "财联社《英伟达确认推迟提交季度 10-Q 文件 称内控存在重大缺陷》（2026-12-05 05:51）",
+        url: "https://www.cls.cn/detail/2553719",
+      },
+    ],
+    article: "/blog/2026-12-05-nvidia-no-tone-at-the-top.html",
+  },
+  {
+    id: "openai-revenue-miss-ai-selloff-1204",
+    title: "一年进账 500 亿，签了 7500 亿的算力单",
+    summary:
+      "2026 年 12 月 4 日，《华尔街日报》援引知情人士报道，OpenAI 截至 11 月底的年化营收约 500 亿美元，与两个月前基本持平，比公司内部设定的第四季度目标低约 20%。报道称增长停滞的主因是最新模型 GPT-6.2 发布后反响平淡，消费者与企业客户的付费增长均低于预期，来自 Anthropic 的竞争亦构成压力。消息引发全球 AI 概念股抛售：纳指收跌 2.37% 报 24186.78 点，费城半导体指数跌超 6%，英伟达跌 7.81%、AMD 跌 8.01%、博通跌超 6%，甲骨文跌 9.4% 创三年多新低，数据中心运营商 CoreWeave、Nebius、IREN 跌超 11%，软银集团在东京跌 7%，比特币跌破 4.8 万美元。据《华尔街日报》，OpenAI 已签下延伸至本十年末、总额约 7500 亿美元的算力采购协议，三季度末账上现金及等价物超 1300 亿美元；10 月公司曾向投资者表示 2026 年底年化营收将达 700 亿美元以上，融资目标则从 300 亿美元、1.4 万亿美元估值下调至 200 亿美元、1.25 万亿美元估值。OpenAI 发言人回应称企业业务三季度年化营收翻倍、广告业务扩张迅速，ChatGPT 广告年化营收已达 30 亿美元。",
+    keyPoints: [
+      "截至 11 月底年化营收约 500 亿美元，与 9 月底基本持平，比内部四季度目标低约 20%（WSJ 引知情人士）",
+      "10 月公司还告诉投资者 2026 年底要做到 700 亿美元以上；融资目标已从 300 亿降到 200 亿，估值从 1.4 万亿降到 1.25 万亿美元",
+      "已签下到本十年末约 7500 亿美元的算力采购承诺，三季度末现金及等价物超 1300 亿美元",
+      "当日纳指跌 2.37%、费半跌超 6%，英伟达 -7.81%、AMD -8.01%、甲骨文 -9.4%，比特币跌破 4.8 万美元",
+      "官方回应：企业业务三季度年化营收翻倍、广告年化已到 30 亿美元；但 GPT-6.2 反响平淡被列为增长停滞主因",
+    ],
+    org: "OpenAI / 华尔街日报",
+    category: "行业动态",
+    date: "2026-12-04",
+    heat: 95,
+    authority: "verified",
+    precision: "exact",
+    sourceName: "彭博社《OpenAI Revenue Slowdown Report Fuels Global AI Selloff》（2026-12-04 报道，非官方公告）",
+    sourceUrl:
+      "https://www.bloomberg.com/news/articles/2026-12-04/openai-is-falling-behind-internal-revenue-target-wsj-says",
+    refs: [
+      {
+        name: "CNBC《Neocloud stocks plunge as WSJ reports OpenAI fourth-quarter revenue weakness》（2026-12-04）",
+        url: "https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html",
+      },
+      {
+        name: "Quartz《OpenAI is missing its year-end revenue target as its latest AI model disappoints》（2026-12-04）",
+        url: "https://qz.com/openai-year-end-revenue-target-gpt-6-2-120426",
+      },
+    ],
+    article: "/blog/2026-12-05-500-billion-vs-750-billion.html",
+  },
   {
     id: "volcengine-seedance-api-resale-fraud-1204",
     title: "买便宜的 AI 视频接口，有人被骗走 700 余万",
