@@ -65,6 +65,65 @@ export const hotRankingUpdatedAt = "2026-12-04";
 /** 榜单数据：组件按 date 降序（最新在上）渲染，同日按 heat 降序 */
 export const hotRanking: HotItem[] = [
   {
+    id: "volcengine-seedance-api-resale-fraud-1204",
+    title: "买便宜的 AI 视频接口，有人被骗走 700 余万",
+    summary:
+      "2026 年 12 月 4 日，火山引擎发布《Seedance API 转售事件声明》，称近期收到上海警方协查通知，有群众因购买非官方渠道的 Seedance API 被诈骗 700 余万元。声明指出，市场上以「火山 Seedance 模型接口」「Seedance 低价中转接口」「代充代调 Seedance API」等名义提供服务的主体均未获官方授权，相关售卖行为构成对火山引擎及 Seedance 的侵权。平台已对北京溪竹畔科技有限公司、绵阳星算纪科技有限公司、保定市青磊科技有限公司、青磊科技集團有限公司、厦门诸云纵横科技有限公司五家主体采取限流、封号、违规索赔、法律诉讼等措施，并称过去半年依据服务协议追责 100 余起 API 转售行为。声明强调，Seedance API 的接入与商业使用必须通过火山引擎官方渠道完成申请、签约、开通与调用，官方渠道是当前唯一合法途径。",
+    keyPoints: [
+      "12-04 官方声明：上海警方协查通知显示，有群众因购买非官方 Seedance API 被诈骗 700 余万元",
+      "点名五家主体：北京溪竹畔科技、绵阳星算纪科技、保定市青磊科技、青磊科技集團、厦门诸云纵横科技",
+      "处置手段为限流、封号、违规索赔、法律诉讼；过去半年已追责 100 余起 API 转售行为",
+      "官方口径：市场上「低价中转」「代充代调」一律未获授权，官方渠道是唯一合法接入途径",
+      "风险不止是钱：声明同时列出数据隐私、商业秘密外泄、内容安全三类连带风险",
+    ],
+    org: "火山引擎 / Seedance",
+    category: "行业动态",
+    date: "2026-12-04",
+    heat: 86,
+    authority: "verified",
+    precision: "exact",
+    sourceName: "火山引擎《【平台动态】火山引擎 Seedance API 转售事件声明》（2026-12-04）",
+    sourceUrl: "https://www.volcengine.com/notice/189/473",
+    refs: [
+      {
+        name: "每日经济新闻《火山引擎发文警示非官方 Seedance API 风险 已有用户被骗 700 余万元》（2026-12-04）",
+        url: "https://news.qq.com/rain/a/20261204A090E200",
+      },
+      {
+        name: "国际金融报《火山引擎提醒：购买非官方 Seedance API 存在诈骗风险》（2026-12-04）",
+        url: "https://www.ifnews.com/article/2026/12/04/891673.html",
+      },
+    ],
+    article: "/blog/2026-12-04-cheap-api-scam.html",
+  },
+  {
+    id: "qwen4-35b-a3b-open-weights-1204",
+    title: "阿里开源 Qwen4 第一款小模型：350 亿参数，只激活 30 亿",
+    summary:
+      "2026 年 12 月 4 日，阿里千问团队开源 Qwen4 系列首款中小尺寸模型 Qwen4-35B-A3B，权重同步上线 Hugging Face 与魔搭社区，采用 Apache 2.0 协议，允许免费下载、部署与商用。模型基于 Qwen4 新一代架构，采用混合专家（MoE）架构，总参数约 350 亿、每 token 激活约 30 亿，原生支持多模态理解（文本、图像、视频输入）与百万 token 上下文，官方称量化后可在单张显卡上运行。官方公布在 12 项核心基准中 10 项超过稠密模型 Qwen3.8-27B，并在 DeepSWE、NL2Repo、HealthBench Professional、VideoIndex 等智能体与专业场景超过千亿参数的 Qwen3.8-Flash；发布当日已支持 Transformers、vLLM、SGLang、llama.cpp、Ollama、Unsloth 与 MLX，提供 BF16、FP8、GGUF 等格式。千问 AI 平台同步上线，基于平头哥真武 M890 芯片提供推理服务。",
+    keyPoints: [
+      "12-04 开源，Apache 2.0，权重在 Hugging Face 与魔搭社区，可商用",
+      "MoE 架构：总参数约 350 亿、每 token 激活约 30 亿，原生支持文本/图像/视频输入与百万 token 上下文",
+      "官方称 12 项核心基准中 10 项超过 Qwen3.8-27B，部分智能体与专业场景超过千亿参数的 Qwen3.8-Flash",
+      "发布当日适配 Transformers、vLLM、SGLang、llama.cpp、Ollama、Unsloth、MLX，含 BF16/FP8/GGUF",
+      "量化后官方称可在单张显卡运行；千问 AI 平台同步上线，跑在平头哥真武 M890 上",
+    ],
+    org: "阿里千问（Qwen）",
+    category: "模型发布",
+    date: "2026-12-04",
+    heat: 74,
+    authority: "official",
+    precision: "exact",
+    sourceName: "Qwen 官方模型卡 Qwen/Qwen4-35B-A3B（Hugging Face）",
+    sourceUrl: "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+    refs: [
+      {
+        name: "上海证券报·中国证券网《阿里开源 Qwen4 中等尺寸模型》（2026-12-04）",
+        url: "https://www.cnstock.com/commonDetail/838347",
+      },
+    ],
+  },
+  {
     id: "huang-senate-public-hearing-smuggling-1203",
     title: "他在参议院认了半句：机器出了厂，被下游走私到了中国",
     summary:
