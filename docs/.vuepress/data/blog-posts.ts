@@ -13,6 +13,16 @@ export interface BlogPost {
 /** 全部文章，按日期降序（最新在最前） */
 export const blogPosts: BlogPost[] = [
   {
+    title: "一年进账 500 亿，签了 7500 亿的算力单",
+    date: "2026-12-05",
+    url: "/blog/2026-12-05-500-billion-vs-750-billion.html",
+  },
+  {
+    title: "英伟达交不出季报，说高层\"没定好调子",
+    date: "2026-12-05",
+    url: "/blog/2026-12-05-nvidia-no-tone-at-the-top.html",
+  },
+  {
     title: "一群做视频的人，被低价 AI 接口骗走 700 万",
     date: "2026-12-04",
     url: "/blog/2026-12-04-cheap-api-scam.html",
