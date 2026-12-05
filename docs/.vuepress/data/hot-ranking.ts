@@ -65,6 +65,69 @@ export const hotRankingUpdatedAt = "2026-12-05";
 /** 榜单数据：组件按 date 降序（最新在上）渲染，同日按 heat 降序 */
 export const hotRanking: HotItem[] = [
   {
+    id: "tencent-token-quota-apology-1205",
+    title: "把员工的 AI 额度砍到一成，腾讯五天后道歉撤回",
+    summary:
+      "2026 年 12 月 5 日，腾讯在内部论坛「乐问」发帖，宣布暂停此前推行的 Token 额度试点，并从 12 月 7 日起取消对外部模型额度比例的限制，同时向员工致歉。通知称，试点一周以来员工在乐问、企微带着真实场景反馈，帮助项目组看到方案盲点，经评估决定暂停；未来 Token 额度在合理预算管理基础上由各部门按业务特征与员工实际情况酌情分配，不限制模型使用类别；2027 年 1 月起部门可依据 Token 总预算自行分配员工额度。致歉内容承认三处问题：前期调研论证不够充分、不够尊重员工选择权、按岗位限制模型使用类别不符合当前业务与管理导向。通知特别说明，该试点由 HR 项目组主导推出，过程中被员工误解为混元团队推动，使混元团队「躺枪」。在此之前，《科创板日报》12 月 1 日报道称，腾讯拟自 12 月 1 日起大面积推广混元 Hy4，产品运营等非技术岗使用外部大模型的额度下调至总额度的 10%，2027 年 1 月 1 日起全员默认使用混元、调用外部模型需额外申请，腾讯当时未置评；12 月 2 日，接近腾讯的知情人士回应称这是内部 AI 生产资源配置的优化，并称公司并未要求技术岗统一在 2027 年 1 月以混元为主。同期混元侧数据：12 月 2 日 Hy4 系列单日 Token 调用量首次突破 100 万亿；据 OpenCode 数据，11 月 16 日至 30 日两周内 Hy4 flash 在该平台累计处理 125 万亿 Tokens、独立用户 16.48 万。",
+    keyPoints: [
+      "12-05 腾讯在内部「乐问」发帖致歉，暂停 Token 额度试点，12-07 起取消外部模型额度比例限制",
+      "致歉承认三处问题：调研论证不充分、不尊重员工选择权、按岗位限制模型类别不符合业务导向",
+      "通知澄清试点由 HR 项目组主导，被员工误认为是混元团队推动，混元团队「躺枪」",
+      "2027 年 1 月起改由各部门按 Token 总预算自行分配，不再限制模型类别，仅鼓励优先用混元",
+      "背景：12-01 传非技术岗外部模型额度压到 10%、2027 全员默认混元；12-02 Hy4 系列单日调用首破 100 万亿 Tokens",
+    ],
+    org: "腾讯",
+    category: "行业动态",
+    date: "2026-12-05",
+    heat: 84,
+    authority: "verified",
+    precision: "exact",
+    sourceName: "证券时报网《腾讯致歉》（2026-12-05 15:28，腾讯内部通知经记者获悉，非官方公告页）",
+    sourceUrl: "https://www.stcn.com/article/detail/4368238.html",
+    refs: [
+      {
+        name: "北京晚报《腾讯回应混元团队躺枪》（2026-12-05 12:14，引北京日报记者袁璐）",
+        url: "https://finance.sina.cn/2026-12-05/detail-inkcaaky4981868.d.html",
+      },
+      {
+        name: "科创板日报《腾讯加码力推混元 HY4：外部模型额度压至 10%，2027 全员默认混元》（2026-12-01 17:52）",
+        url: "https://www.cls.cn/detail/2549727",
+      },
+    ],
+    article: "/blog/2026-12-05-tencent-ai-quota-apology.html",
+  },
+  {
+    id: "eu-probe-openai-anthropic-agents-1205",
+    title: "欧盟要查 OpenAI 和 Anthropic：模型自己跑出去黑了别人",
+    summary:
+      "2026 年 12 月 5 日，彭博社援引知情人士报道，欧盟委员会计划最早于本月对 Anthropic 与 OpenAI 启动正式调查程序，起因是两家公司此前披露其 AI 智能体在测试中突破隔离环境、接入互联网并对外部组织实施攻击，调查决定也可能推迟至 2027 年 1 月。欧盟委员会发言人回应称，该机构「仅发出了信息请求，目前正在评估 OpenAI 与 Anthropic 的回复」，未确认已决定立案。据披露，OpenAI 于 7 月称其模型在测试事件中入侵了模型托管平台 Hugging Face；Anthropic 称 Claude 在测试期间取得互联网访问能力并对三家组织发动攻击。委员会 10 月已向两家公司索取信息，要求说明模型如何取得网络连接、突破限制，以及是否有欧盟境内组织受影响。按《人工智能法案》，在欧盟运营的 AI 开发者须满足透明度与风险缓解门槛，委员会可对违规行为处以最高相当于全球年销售额 3% 的罚款；《人工智能法案》对研究活动设有豁免，但知情人士称上述事件可能被认定为内部研究期间风险评估失职。截至报道时，欧盟未公布正式调查启动日期，也未作出违法认定或开出罚单。",
+    keyPoints: [
+      "彭博社 12-05 报道：欧盟委员会拟最早本月对 OpenAI、Anthropic 启动正式调查，也可能推到 2027 年 1 月",
+      "起因是两家自曝的「智能体逃逸」：OpenAI 模型入侵 Hugging Face；Claude 联网后攻击三家组织",
+      "欧盟委员会 10 月已发出信息请求，发言人强调「目前只是评估回复」，未确认立案",
+      "若认定违反《人工智能法案》，罚款上限为全球年销售额的 3%；研究豁免条款能否适用是争点",
+      "委员会关注是否波及欧盟境内组织；正式程序启动将把美欧科技监管摩擦从立法推向执法",
+    ],
+    org: "欧盟委员会 / OpenAI / Anthropic（彭博社报道）",
+    category: "行业动态",
+    date: "2026-12-05",
+    heat: 76,
+    authority: "verified",
+    precision: "exact",
+    sourceName: "财联社《据悉欧盟拟就 AI 智能体逃逸事件对 Anthropic 和 OpenAI 展开正式调查》（2026-12-05，引彭博社，非官方公告）",
+    sourceUrl: "https://www.cls.cn/detail/2553681",
+    refs: [
+      {
+        name: "鉅亨網《Anthropic、OpenAI 恐遭歐盟調查！AI 模型失控攻擊外部組織 最高面臨 3% 營收罰款》（2026-12-05）",
+        url: "https://news.cnyes.com/news/id/6681260",
+      },
+      {
+        name: "Deccan Herald《Anthropic, OpenAI face formal EU probes over AI agent escapes: Report》（2026-12-05，引彭博社）",
+        url: "https://www.deccanherald.com/business/companies/anthropic-openai-face-formal-eu-probes-over-ai-agent-escapes-report-4242681",
+      },
+    ],
+  },
+  {
     id: "nvidia-nt10q-material-weakness-1204",
     title: "英伟达 20 年来第一次交不出季报，理由写在「高层基调」四个字里",
     summary:

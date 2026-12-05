@@ -13,6 +13,11 @@ export interface BlogPost {
 /** 全部文章，按日期降序（最新在最前） */
 export const blogPosts: BlogPost[] = [
   {
+    title: "AI 额度砍到一成，腾讯五天就道歉",
+    date: "2026-12-05",
+    url: "/blog/2026-12-05-tencent-ai-quota-apology.html",
+  },
+  {
     title: "一年进账 500 亿，签了 7500 亿的算力单",
     date: "2026-12-05",
     url: "/blog/2026-12-05-500-billion-vs-750-billion.html",
