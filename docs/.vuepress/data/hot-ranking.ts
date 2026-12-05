@@ -60,10 +60,78 @@ export interface HotItem {
   article?: string;
 }
 
-export const hotRankingUpdatedAt = "2026-12-05";
+export const hotRankingUpdatedAt = "2026-12-06";
 
 /** 榜单数据：组件按 date 降序（最新在上）渲染，同日按 heat 降序 */
 export const hotRanking: HotItem[] = [
+  {
+    id: "openai-anthropic-crypto-weakness-1205",
+    title: "OpenAI 和 Anthropic 联名：模型找到了互联网加密的数学弱点",
+    summary:
+      "2026 年 12 月 5 日，OpenAI 与 Anthropic 同时发布联合声明，称两家研究人员在过去几个月测试各自尚未发布的模型时，分别独立发现了部分用于保护互联网的密码技术存在弱点。声明强调，弱点位于底层数学原理且一直存在，不影响 NIST 已发布的后量子密码标准，也不构成对公众的即时威胁。两家称已第一时间向美国政府报告，并就「披露什么、何时披露」与官方密切沟通，美国政府 12 月 2 日关于加快后量子密码迁移的声明所指的即为这批发现；同日 NSA、CISA 与白宫国家网络总监办公室发布联合声明。两家宣布把自家系统的后量子密码迁移时间从「数年后」提前到 2027 年上半年，关键系统更早完成迁移，并表示已限制相关发现的访问权限、加强最强模型的安全防护，不公开研究方法与确切的发现时间。声明还说明，此次发现与 Anthropic 11 月底发表的格密码论文无关。边界同样明确：声明未说明涉及哪种密码算法、攻击路径与严重程度，外部无法独立核实；「两家实验室同时确认」不等于 RSA、ECC 等已部署体系已被攻破。",
+    keyPoints: [
+      "12-05 OpenAI 与 Anthropic 同时发联合声明：测试未发布模型时各自独立发现互联网加密的数学弱点",
+      "声明称弱点一直存在于底层数学，不影响 NIST 后量子标准，目前不构成对公众的即时威胁",
+      "两家已向美国政府报告，官方 12-02 呼吁立即迁移后量子密码的那份声明指的就是这批发现",
+      "自家系统后量子迁移从「数年后」提前到 2027 年上半年，关键系统更早完成",
+      "留白：未说明涉及哪种算法、怎么攻、严重到什么程度，外部无法核实，也不等于 RSA/ECC 已被破",
+    ],
+    org: "OpenAI / Anthropic",
+    category: "安全对齐",
+    date: "2026-12-05",
+    heat: 93,
+    authority: "official",
+    precision: "exact",
+    sourceName: "OpenAI 官网《Joint statement from OpenAI and Anthropic on recent advances in cryptography》（2026-12-05）",
+    sourceUrl: "https://openai.com/index/joint-statement-recent-advances-cryptography/",
+    refs: [
+      {
+        name: "Anthropic 官网同名联合声明（2026-12-05）",
+        url: "https://www.anthropic.com/news/joint-statement-cryptography",
+      },
+      {
+        name: "美国国家安全局《NSA advises immediate transition to post-quantum cryptography》（2026-12-02，联合声明中引用）",
+        url: "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
+      },
+      {
+        name: "财联社《AI 模型加速破解加密技术！Anthropic 与 OpenAI 将后量子密码迁移提前至 2027 年上半年》（2026-12-06，引联合声明）",
+        url: "https://news.qq.com/rain/a/20261206A02W7F00",
+      },
+    ],
+    article: "/blog/2026-12-06-crypto-joint-statement.html",
+  },
+  {
+    id: "zhongnanshan-ai-clone-endorsement-1205",
+    title: "钟南山：我的声音、样子被 AI 复制去卖药，我事先不知道",
+    summary:
+      "2026 年 12 月 5 日，在 2026 大湾区（官洲）医学人工智能大会暨金域医学大数据与人工智能生态大会上，中国工程院院士、广州国家实验室主任钟南山表示，自己已经受到 AI 伪造的困扰：老同学转给他一段视频，视频里的「他」在推销所谓「黑指甲」（灰指甲类）产品，还被冠以「钟南山原创」、号称一涂就好，另有一些内容冒用「钟南山原创励志奖」的名义。他当场说：「我的声音、样子、表情、口气都被复制下来了，但不是我做的，我事先完全不知道。」他表示，这还只是个人层面的危害，AI 若过度发展，对人类的潜在风险需要警惕，治理工作正在推进。同场他还给出医疗 AI 落地的三个判断标准——临床到底需不需要、相关人员能不能用好、成果是否经得起循证验证，并明确不认同「医生会失业」：医生看的是病人不是病，患者有情绪、顾虑与期待，人文沟通和建立信任这部分 AI 无法完成，AI 只是辅助工具，好医生应该学会用好 AI。此前 11 月 23 日，他在广州另一场医疗健康生态大会上亦表达过相近观点：医疗健康领域必须有专业的医学 AI，AI 不是医生的替代者，最后决策者永远是医生。",
+    keyPoints: [
+      "12-05 钟南山在广州医学 AI 大会上说：老同学转来的视频里「他」在推销灰指甲药，他本人事先完全不知道",
+      "被冒用的不只是脸和声音，还有「钟南山原创」「钟南山原创励志奖」这类名义，号称一涂就好",
+      "他给出的医疗 AI 三条标准：临床需不需要、人能不能用好、成果经不经得起循证验证",
+      "明确反驳「医生会失业」：看的是病人不是病，人文沟通与信任建立 AI 做不了",
+      "连院士都要亲自澄清「那不是我」，说明伪造内容的辨识成本已完全转移到观众一侧",
+    ],
+    org: "钟南山 / 2026 大湾区（官洲）医学人工智能大会",
+    category: "安全对齐",
+    date: "2026-12-05",
+    heat: 88,
+    authority: "verified",
+    precision: "exact",
+    sourceName: "科技日报《院士被 AI「克隆」去卖药，钟南山：我事先完全不知道》（2026-12-05 22:08，会议现场报道，非官方公告）",
+    sourceUrl: "https://www.stdaily.com/web/gdxw/2026-12/05/content_625173.html",
+    refs: [
+      {
+        name: "南方日报 / 第一财经（2026-12-05 报道）《钟南山：我的声音、样子被 AI 复制，这些内容并非我制作》",
+        url: "https://news.qq.com/rain/a/20261205A09F5600",
+      },
+      {
+        name: "封面新闻（2026-12-05）《钟南山最新发声：我的声音、样子、表情被 AI 伪造去带货了》",
+        url: "https://mp.weixin.qq.com/s?__biz=Mzg5MDEzNTQyNA==&mid=2248340373&idx=1&sn=61aa8edd0ad35e4a30a836424d7d8825",
+      },
+    ],
+    article: "/blog/2026-12-06-zhongnanshan-ai-clone.html",
+  },
   {
     id: "tencent-token-quota-apology-1205",
     title: "把员工的 AI 额度砍到一成，腾讯五天后道歉撤回",
