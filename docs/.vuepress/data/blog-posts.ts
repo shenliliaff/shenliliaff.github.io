@@ -13,6 +13,16 @@ export interface BlogPost {
 /** 全部文章，按日期降序（最新在最前） */
 export const blogPosts: BlogPost[] = [
   {
+    title: "钟南山被 AI 克隆去卖药，他自己不知道",
+    date: "2026-12-06",
+    url: "/blog/2026-12-06-zhongnanshan-ai-clone.html",
+  },
+  {
+    title: "两家死对头联名：AI 找到了互联网的裂缝",
+    date: "2026-12-06",
+    url: "/blog/2026-12-06-crypto-joint-statement.html",
+  },
+  {
     title: "AI 额度砍到一成，腾讯五天就道歉",
     date: "2026-12-05",
     url: "/blog/2026-12-05-tencent-ai-quota-apology.html",
