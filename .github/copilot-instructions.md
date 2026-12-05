@@ -8,7 +8,7 @@
 - 不绕过终端防护、删除拦截、TLS/SSH 校验或公司策略；不读取凭据库、浏览器登录态或环境变量全集。秘密由用户在获准的凭据机制中配置。
 - frontmatter 使用 title、date、writtenAt、category；writtenAt 为带引号的 HH:MM。不得添加 time 或 order，不按文件 mtime 排序，不改历史文章 frontmatter。
 - 内容先核查后写作。关键数字必须有实际访问的来源支持；无法访问、无法核实和未执行的步骤必须如实说明，不编造来源或成功结果。
-- 新封面只引用 WebP；没有可用且获准的图片工具时报告阻塞，不假装生成，不自行安装服务。
+- 博客新封面只引用 WebP；没有可用且获准的图片工具时报告阻塞，不假装生成，不自行安装服务。公众号 PNG 封面单独按 [wechat-editor](skills/wechat-editor/SKILL.md) 选择生成方式。
 - 不手改生成的文章索引。构建会修改生成物，不属于只读检查。禁止以 docs:clean-dev 替代完整准备流程。
 - 自动任务不代表无人值守权限；项目指令不是安全沙箱，不更改全局工具审批、不启用全部自动允许。
 - 小红书竖屏视频生成遵循 `.github/skills/xhs-video-generator/SKILL.md`：成片命名统一为 `video/out/yyyy-mm-dd-xhs-<slug>.mp4`（取材料源日期），收集与使用的素材/验收图片**最多 10 张**（不多提供、不多使用），**所有素材与成片必须无水印**（发现水印/角标直接淘汰替换），大体积音视频由 `video/.gitignore` 排除不推送。

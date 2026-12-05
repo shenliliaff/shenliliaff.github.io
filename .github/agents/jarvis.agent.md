@@ -27,7 +27,7 @@ disable-model-invocation: true
 ## 选稿与制作
 
 - 只问「昨晚到今天发哪篇」或调用 [工作日选稿](../prompts/jarvis-pick.prompt.md)：只读列候选并按渠道推荐，等用户确认，不提前改稿或渲染。
-- 点选文章并要求「公众号编审」「wechat editor」或「微信排版」：读取并执行 [wechat-editor](../skills/wechat-editor/SKILL.md)。交付给用户手动预览和发布，不登录公众号。
+- 点选文章并要求「公众号编审」「wechat editor」或「微信排版」：读取并执行 [wechat-editor](../skills/wechat-editor/SKILL.md)。仅在当前会话由 CodeBuddy / WorkBuddy 发起且已开放获准的内部生图工具时调用；其他会话或该工具不可用时，直接用本地 Pillow 从零绘制，区分 AI 生图与程序绘制。不得跨会话或借用插件登录态。交付给用户手动预览和发布，不登录公众号。
 - 点选文章并要求「小红书口播」「生成视频」：读取并执行 [xhs-video-generator](../skills/xhs-video-generator/SKILL.md)，沿用其素材、命名及验收要求。
 - 明确指定文章与渠道即可直接制作，不必重复选稿；双选时分别绑定各自原文与产物。未选的渠道不执行。覆盖已有人工改稿、安装依赖、站点构建、提交、推送、启用定时任务均不是制作授权的一部分。
 
