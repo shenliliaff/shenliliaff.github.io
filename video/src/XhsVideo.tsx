@@ -162,8 +162,6 @@ const ClipLayer: React.FC<{
 
 export const XhsVideo: React.FC<XhsVideoProps> = ({
   title = "医院里最贵的工种，是复制粘贴",
-  date = "11.17",
-  tag = "",
   audioSrc = "media/copy-paste.mp3",
   bgmSrc = "audio/fengskb-theme.mp3",
   bgmVolume = 0.2,
@@ -232,21 +230,6 @@ export const XhsVideo: React.FC<XhsVideoProps> = ({
           pointerEvents: "none",
         }}
       />
-
-      {/* 右上角日期/标签，极简弱化 */}
-      <div
-        style={{
-          position: "absolute",
-          top: 52,
-          right: 58,
-          fontSize: 22,
-          color: "rgba(255,255,255,.62)",
-          letterSpacing: 1,
-          textShadow: "0 1px 8px rgba(0,0,0,.75)",
-        }}
-      >
-        {tag ? `${date} · ${tag}` : date}
-      </div>
 
       {/* 开场标题：居中大白字，避让主体与数字卡 */}
       <div

@@ -1,0 +1,102 @@
+{
+  "title": "六折 AI 接口，骗走 700 万",
+  "date": "12.04",
+  "voice": "zh-CN-XiaoxiaoNeural",
+  "fps": 30,
+  "audio": "media/clips-cheap-api-scam/r1/narration.mp3",
+  "audioDurationSeconds": 63.739,
+  "durationInFrames": 1922,
+  "captions": [
+    {
+      "text": "深夜的剪辑室，桌上摊着一张账单。",
+      "startMs": 190,
+      "endMs": 3455,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "三百条片子，每条三十秒，光接口费就要两万七。",
+      "startMs": 3735,
+      "endMs": 8509,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "这时有人发来消息：Seedance 六折，秒出，不用签约。",
+      "startMs": 8639,
+      "endMs": 13771,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "12月4日，火山引擎发声明，有人被假接口骗走七百余万。",
+      "startMs": 14131,
+      "endMs": 19898,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "不是七百块，是七百余万。",
+      "startMs": 20028,
+      "endMs": 22485,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "声明直接点了五家公司的名，半年追责一百余起。",
+      "startMs": 22865,
+      "endMs": 27250,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "官方只留一句话：官方渠道是唯一合法途径。",
+      "startMs": 27380,
+      "endMs": 31569,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "视频接口为什么特别肥？贵、黑箱，还有门槛。",
+      "startMs": 31849,
+      "endMs": 36954,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "前面几单一定是真的，等你充了大额，人就失联。",
+      "startMs": 37234,
+      "endMs": 41858,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "更麻烦的是，他卖的很可能根本不是官方的量。",
+      "startMs": 41988,
+      "endMs": 45889,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "六折这件事，算术上不成立：一秒六毛，还得贴钱。",
+      "startMs": 46019,
+      "endMs": 50975,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "先问三个问题：公司查得到吗，额度对得上吗，出事找谁。",
+      "startMs": 51295,
+      "endMs": 56674,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "年底了，账要结，这时有人告诉你打六折——你先想想，他图什么。",
+      "startMs": 57034,
+      "endMs": 63400,
+      "timestampMs": null,
+      "confidence": null
+    }
+  ]
+}

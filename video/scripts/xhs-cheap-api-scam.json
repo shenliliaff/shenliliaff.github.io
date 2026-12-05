@@ -1,0 +1,40 @@
+{
+  "title": "六折 AI 接口，骗走 700 万",
+  "date": "12.04",
+  "voice": "zh-CN-XiaoxiaoNeural",
+  "fps": 30,
+  "audio": "media/clips-cheap-api-scam/r1/narration.mp3",
+  "captions": "generated/captions-cheap-api-scam-r1.json",
+  "timeline": "generated/timeline-cheap-api-scam-r1.json",
+  "sentences": [
+    "深夜的剪辑室，桌上摊着一张账单。",
+    "三百条片子，每条三十秒，光接口费就要两万七。",
+    {
+      "text": "这时有人发来消息：Seedance 六折，秒出，不用签约。",
+      "pauseAfterMs": 500
+    },
+    "12月4日，火山引擎发声明，有人被假接口骗走七百余万。",
+    {
+      "text": "不是七百块，是七百余万。",
+      "pauseAfterMs": 520,
+      "rate": "-4%",
+      "pitch": "-2Hz"
+    },
+    "声明直接点了五家公司的名，半年追责一百余起。",
+    "官方只留一句话：官方渠道是唯一合法途径。",
+    "视频接口为什么特别肥？贵、黑箱，还有门槛。",
+    "前面几单一定是真的，等你充了大额，人就失联。",
+    "更麻烦的是，他卖的很可能根本不是官方的量。",
+    {
+      "text": "六折这件事，算术上不成立：一秒六毛，还得贴钱。",
+      "pauseAfterMs": 460
+    },
+    "先问三个问题：公司查得到吗，额度对得上吗，出事找谁。",
+    {
+      "text": "年底了，账要结，这时有人告诉你打六折——你先想想，他图什么。",
+      "pauseAfterMs": 420,
+      "rate": "-5%",
+      "pitch": "-2Hz"
+    }
+  ]
+}

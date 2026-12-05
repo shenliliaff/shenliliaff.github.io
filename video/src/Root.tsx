@@ -12,6 +12,7 @@ import nvidiaXhs from "./generated/nvidia-xhs.json";
 import timelineDataRules from "./generated/timeline-data-rules-four-lines.json";
 import timelineIronClocksIn from "./generated/timeline-iron-clocks-in.json";
 import timelineApple from "./generated/timeline-openai-countersues-apple-r2.json";
+import timelineCheapApiScam from "./generated/timeline-cheap-api-scam-r1.json";
 import { CongressVideo, CongressCover } from "./CongressVideo";
 import { IronVideo, IronCover } from "./IronVideo";
 import { IronVideoV2, IronCoverV2 } from "./IronVideoV2";
@@ -19,6 +20,70 @@ import { IronVideoV2, IronCoverV2 } from "./IronVideoV2";
 export const RemotionRoot: React.FC = () => {
   return (
     <>
+      <Composition
+        id="XhsCheapApiScam"
+        component={XhsVideo}
+        durationInFrames={timelineCheapApiScam.durationInFrames}
+        fps={timelineCheapApiScam.fps}
+        width={1080}
+        height={1920}
+        defaultProps={{
+          title: timelineCheapApiScam.title,
+          date: timelineCheapApiScam.date,
+          tag: "人工智能 · 画面示意",
+          audioSrc: timelineCheapApiScam.audio,
+          bgmSrc: "media/clips-cheap-api-scam/r1/score.mp3",
+          captions: timelineCheapApiScam.captions,
+          clips: [
+            {
+              src: "media/clips-cheap-api-scam/r1/c1-editing.mp4",
+              frames: 562,
+              focal: "56% 50%",
+              playbackRate: 1,
+              motion: "push",
+              cutStyle: "dissolve",
+            },
+            {
+              src: "media/clips-cheap-api-scam/r1/c2-phone.mp4",
+              frames: 420,
+              focal: "50% 50%",
+              playbackRate: 1,
+              motion: "pull",
+              cutStyle: "push-in",
+            },
+            {
+              src: "media/clips-cheap-api-scam/r1/c3-money.mp4",
+              frames: 270,
+              focal: "50% 50%",
+              playbackRate: 1,
+              motion: "pan-left",
+              cutStyle: "slide-left",
+            },
+            {
+              src: "media/clips-cheap-api-scam/r1/c4-server.mp4",
+              frames: 400,
+              focal: "50% 50%",
+              playbackRate: 1,
+              motion: "push",
+              cutStyle: "dip-black",
+            },
+            {
+              src: "media/clips-cheap-api-scam/r1/c5-papers.mp4",
+              frames: 270,
+              focal: "50% 50%",
+              playbackRate: 1,
+              motion: "pull",
+              cutStyle: "dissolve",
+            },
+          ],
+          statCards: {
+            3: { big: "700余万", label: "买非官方接口被骗" },
+            5: { big: "5家", label: "声明点名 · 半年追责100余起" },
+            10: { big: "9毛9", label: "720p 官方价一秒 · 六折后仍贴钱" },
+          },
+          quoteIdx: 12,
+        }}
+      />
       <Composition
         id="XhsDataRulesFourLines"
         component={XhsVideo}

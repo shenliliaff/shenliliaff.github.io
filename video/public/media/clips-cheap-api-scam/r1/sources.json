@@ -1,0 +1,56 @@
+{
+  "license": "Mixkit Free License",
+  "licenseUrl": "https://mixkit.co/license/",
+  "clips": [
+    {
+      "file": "c1-editing.mp4",
+      "pageUrl": "https://mixkit.co/free-stock-video/boy-editing-a-video-on-a-computer-44071/",
+      "downloadUrl": "https://assets.mixkit.co/videos/44071/44071-1080.mp4",
+      "sha256": "8a2fcbdabb99df06d7547730dd7b77bcebd09df24df30a412d9d47bc6c75109c",
+      "width": 1920,
+      "height": 1080,
+      "fps": "24000/1001",
+      "durationSeconds": 22.77275
+    },
+    {
+      "file": "c2-phone.mp4",
+      "pageUrl": "https://mixkit.co/free-stock-video/hands-shown-texting-on-a-smartphone-144/",
+      "downloadUrl": "https://assets.mixkit.co/videos/144/144-1080.mp4",
+      "sha256": "702d16002519853cebbd705267de2b7e3cdae20554c7afc99deb86cf4a788602",
+      "width": 1920,
+      "height": 1080,
+      "fps": "24000/1001",
+      "durationSeconds": 16.307958
+    },
+    {
+      "file": "c3-money.mp4",
+      "pageUrl": "https://mixkit.co/free-stock-video/man-counting-a-wad-of-bills-seen-very-closely-18296/",
+      "downloadUrl": "https://assets.mixkit.co/videos/18296/18296-1080.mp4",
+      "sha256": "7e4410bd600af61910bc65f30c305b969778136b8643650f3471345ae2040667",
+      "width": 1920,
+      "height": 1080,
+      "fps": "24/1",
+      "durationSeconds": 10.333333
+    },
+    {
+      "file": "c4-server.mp4",
+      "pageUrl": "https://mixkit.co/free-stock-video/bluish-data-center-hallway-23282/",
+      "downloadUrl": "https://assets.mixkit.co/videos/23282/23282-720.mp4",
+      "sha256": "d5f23aa32af8b41c8cf23d580e9643286555b504906afe1242a335e2c0bed2e9",
+      "width": 1280,
+      "height": 720,
+      "fps": "25/1",
+      "durationSeconds": 14.32
+    },
+    {
+      "file": "c5-papers.mp4",
+      "pageUrl": "https://mixkit.co/free-stock-video/close-up-of-a-tall-stack-of-papers-on-a-45923/",
+      "downloadUrl": "https://assets.mixkit.co/videos/45923/45923-720.mp4",
+      "sha256": "cd3dbba4bb97da855aa3bbf5bf2046924c2f2c4f12bb95b22b19f33e32b1fde1",
+      "width": 1280,
+      "height": 720,
+      "fps": "25/1",
+      "durationSeconds": 9.72
+    }
+  ]
+}
