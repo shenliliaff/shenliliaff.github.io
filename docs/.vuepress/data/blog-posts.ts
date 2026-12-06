@@ -13,6 +13,16 @@ export interface BlogPost {
 /** 全部文章，按日期降序（最新在最前） */
 export const blogPosts: BlogPost[] = [
   {
+    title: "加州立法：转人工，15 分钟内必须有人",
+    date: "2026-12-07",
+    url: "/blog/2026-12-07-fifteen-minutes-to-a-human.html",
+  },
+  {
+    title: "AI 开始替你花钱，没人管它出事谁赔",
+    date: "2026-12-07",
+    url: "/blog/2026-12-07-ai-pays-your-bill.html",
+  },
+  {
     title: "出事就说「用的是大模型」，这招公安部不认了",
     date: "2026-12-06",
     url: "/blog/2026-12-06-blame-the-model.html",
