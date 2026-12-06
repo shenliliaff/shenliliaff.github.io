@@ -1,0 +1,53 @@
+{
+  "title": "院士的脸被AI复制去卖药，他事先不知情",
+  "date": "12.06",
+  "voice": "zh-CN-XiaoxiaoNeural",
+  "fps": 30,
+  "audio": "media/clips-zhongnanshan-ai-clone/r1/narration.mp3",
+  "captions": "generated/captions-zhongnanshan-ai-clone-r1.json",
+  "timeline": "generated/timeline-zhongnanshan-ai-clone-r1.json",
+  "sentences": [
+    "据报道，12月5日的广州，一位院士在台上讲起一件事。",
+    "老同学转来一段视频：他的脸、他的声音，在卖一款灰指甲药。",
+    {
+      "text": "他看完，只回了一句：这不是我。",
+      "pauseAfterMs": 520,
+      "rate": "-5%",
+      "pitch": "-2Hz"
+    },
+    "他说，声音、样子、表情都被复制了。",
+    {
+      "text": "但他事先，完全不知道。",
+      "pauseAfterMs": 500,
+      "rate": "-5%",
+      "pitch": "-2Hz"
+    },
+    "陌生链接你会怀疑，老同学发的你不会。",
+    "同场他还讲了：医疗AI该怎么落地。",
+    "临床到底需不需要？人能不能用好？",
+    "还有，经不经得起循证验证。",
+    "他说，医生不会被AI替代。",
+    "我们看的是病人，不是病。",
+    "AI是辅助工具，最后拍板的，还是医生。",
+    "造假门槛很低，澄清的代价却很高。",
+    "与其分辨真假，不如把「信」放慢半拍。",
+    "看到熟脸在卖东西，先问：在哪儿拍的。",
+    "家里人之间约定一件小事，只有彼此知道，对不上就是假的。",
+    {
+      "text": "明天，家里人转来一段视频，",
+      "pauseAfterMs": 180
+    },
+    {
+      "text": "熟脸在推荐一款药——",
+      "pauseAfterMs": 320,
+      "rate": "-4%",
+      "pitch": "-2Hz"
+    },
+    {
+      "text": "你会先信，还是先打个电话？",
+      "pauseAfterMs": 420,
+      "rate": "-6%",
+      "pitch": "-3Hz"
+    }
+  ]
+}

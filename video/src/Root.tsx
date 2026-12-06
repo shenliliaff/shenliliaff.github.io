@@ -13,6 +13,7 @@ import timelineDataRules from "./generated/timeline-data-rules-four-lines.json";
 import timelineIronClocksIn from "./generated/timeline-iron-clocks-in.json";
 import timelineApple from "./generated/timeline-openai-countersues-apple-r2.json";
 import timelineCheapApiScam from "./generated/timeline-cheap-api-scam-r1.json";
+import timelineZhongnanshanAiClone from "./generated/timeline-zhongnanshan-ai-clone-r1.json";
 import { CongressVideo, CongressCover } from "./CongressVideo";
 import { IronVideo, IronCover } from "./IronVideo";
 import { IronVideoV2, IronCoverV2 } from "./IronVideoV2";
@@ -20,6 +21,78 @@ import { IronVideoV2, IronCoverV2 } from "./IronVideoV2";
 export const RemotionRoot: React.FC = () => {
   return (
     <>
+      <Composition
+        id="XhsZhongnanshanAiClone"
+        component={XhsVideo}
+        durationInFrames={timelineZhongnanshanAiClone.durationInFrames}
+        fps={timelineZhongnanshanAiClone.fps}
+        width={1080}
+        height={1920}
+        defaultProps={{
+          title: "院士的脸被AI复制去卖药，\n他事先不知情",
+          date: timelineZhongnanshanAiClone.date,
+          tag: "人工智能 · 画面示意",
+          audioSrc: timelineZhongnanshanAiClone.audio,
+          bgmSrc: "media/clips-zhongnanshan-ai-clone/r1/score.mp3",
+          captions: timelineZhongnanshanAiClone.captions,
+          clips: [
+            {
+              src: "media/clips-zhongnanshan-ai-clone/r1/c1-stage.mp4",
+              frames: 169,
+              focal: "48% 46%",
+              playbackRate: 1,
+              motion: "push",
+              cutStyle: "dissolve",
+            },
+            {
+              src: "media/clips-zhongnanshan-ai-clone/r1/c2-phone-night.mp4",
+              frames: 288,
+              focal: "86% 55%",
+              playbackRate: 1,
+              motion: "pull",
+              cutStyle: "dissolve",
+            },
+            {
+              src: "media/clips-zhongnanshan-ai-clone/r1/c3-call-laugh.mp4",
+              frames: 323,
+              focal: "50% 50%",
+              playbackRate: 1,
+              motion: "pan-left",
+              cutStyle: "push-in",
+            },
+            {
+              src: "media/clips-zhongnanshan-ai-clone/r1/c4-doctor.mp4",
+              frames: 610,
+              focal: "35% 45%",
+              playbackRate: 0.9,
+              motion: "push",
+              cutStyle: "dip-black",
+            },
+            {
+              src: "media/clips-zhongnanshan-ai-clone/r1/c5-family-call.mp4",
+              frames: 340,
+              focal: "40% 45%",
+              playbackRate: 1,
+              motion: "pan-left",
+              cutStyle: "slide-left",
+            },
+            {
+              src: "media/clips-zhongnanshan-ai-clone/r1/c6-call-think.mp4",
+              frames: 402,
+              focal: "48% 50%",
+              playbackRate: 0.92,
+              motion: "pull",
+              cutStyle: "push-in",
+            },
+          ],
+          statCards: {
+            0: { big: "12.05", label: "广州 · 一场医学AI大会" },
+            7: { big: "3条", label: "医疗AI落地前的三条标准" },
+            14: { big: "在哪儿拍的", label: "看到熟脸在卖东西，先问这一句" },
+          },
+          quoteIdx: timelineZhongnanshanAiClone.captions.length - 1,
+        }}
+      />
       <Composition
         id="XhsCheapApiScam"
         component={XhsVideo}

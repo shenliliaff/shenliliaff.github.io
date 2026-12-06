@@ -49,6 +49,8 @@ export interface XhsVideoProps {
   statCards?: Record<number, XhsStatCard>;
   quoteIdx?: number;
   crossfadeFrames?: number;
+  /** Small compliance kicker shown above the captions (e.g. "画面示意"). */
+  notice?: string;
 }
 
 const DEFAULT_CLIPS: XhsClipItem[] = [
@@ -170,6 +172,7 @@ export const XhsVideo: React.FC<XhsVideoProps> = ({
   statCards = DEFAULT_STAT_CARDS,
   quoteIdx = 11,
   crossfadeFrames = 16,
+  notice,
 }) => {
   const frame = useCurrentFrame();
   const { fps, durationInFrames } = useVideoConfig();
@@ -248,6 +251,7 @@ export const XhsVideo: React.FC<XhsVideoProps> = ({
             fontSize: 56,
             fontWeight: 700,
             lineHeight: 1.44,
+            whiteSpace: "pre-line",
             color: "#fff",
             textShadow: "0 2px 22px rgba(0,0,0,.78), 0 1px 4px rgba(0,0,0,.85)",
           }}
@@ -314,30 +318,54 @@ export const XhsVideo: React.FC<XhsVideoProps> = ({
       )}
 
       {/* 字幕：居中偏下、大白字黑描边，兼顾小红书右侧互动栏安全区 */}
-      {active && (
+      {(active || notice) && (
         <div
           style={{
             position: "absolute",
             bottom: 305,
             left: 72,
             right: 92,
-            opacity: capOpacity,
-            transform: `translateY(${capY}px)`,
+            minHeight: notice ? 150 : undefined,
+            display: "flex",
+            flexDirection: "column",
+            justifyContent: "flex-end",
             textAlign: "center",
           }}
         >
-          <div
-            style={{
-              fontSize: idx === quoteIdx ? 58 : 48,
-              lineHeight: 1.56,
-              fontWeight: idx === quoteIdx ? 800 : 600,
-              color: idx === quoteIdx ? "#FFE9B8" : "#fff",
-              textShadow:
-                "0 2px 3px rgba(0,0,0,.92), 2px 0 3px rgba(0,0,0,.92), -2px 0 3px rgba(0,0,0,.92), 0 -1px 3px rgba(0,0,0,.9), 0 6px 26px rgba(0,0,0,.76)",
-            }}
-          >
-            {active.text}
-          </div>
+          {notice && (
+            <div
+              style={{
+                position: "absolute",
+                bottom: "100%",
+                left: 0,
+                right: 0,
+                marginBottom: 22,
+                fontSize: 24,
+                fontWeight: 500,
+                letterSpacing: 2,
+                color: "rgba(255,255,255,.74)",
+                textShadow: "0 1px 10px rgba(0,0,0,.9)",
+              }}
+            >
+              {notice}
+            </div>
+          )}
+          {active && (
+            <div
+              style={{
+                opacity: capOpacity,
+                transform: `translateY(${capY}px)`,
+                fontSize: idx === quoteIdx ? 58 : 48,
+                lineHeight: 1.56,
+                fontWeight: idx === quoteIdx ? 800 : 600,
+                color: idx === quoteIdx ? "#FFE9B8" : "#fff",
+                textShadow:
+                  "0 2px 3px rgba(0,0,0,.92), 2px 0 3px rgba(0,0,0,.92), -2px 0 3px rgba(0,0,0,.92), 0 -1px 3px rgba(0,0,0,.9), 0 6px 26px rgba(0,0,0,.76)",
+              }}
+            >
+              {active.text}
+            </div>
+          )}
         </div>
       )}
 

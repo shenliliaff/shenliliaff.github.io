@@ -1,0 +1,161 @@
+{
+  "batch": "r1",
+  "sourceArticle": "docs/blog/2026-12-06-zhongnanshan-ai-clone.md",
+  "license": "Mixkit Free License",
+  "licenseUrl": "https://mixkit.co/license/",
+  "clips": [
+    {
+      "file": "c1-stage.mp4",
+      "id": 23292,
+      "pageTitle": "Woman giving a talk in front of an audience - Free Stock Video",
+      "pageUrl": "https://mixkit.co/free-stock-video/woman-giving-a-talk-in-front-of-an-audience-23292/",
+      "downloadUrl": "https://assets.mixkit.co/videos/23292/23292-720.mp4",
+      "sha256": "42a60f725e99e9da71d52e4a9671b6d5683ae61d7f2d0e4d222baf09c1ec422a",
+      "bytes": 7256732,
+      "width": 1280,
+      "height": 720,
+      "fps": "25/1",
+      "durationSeconds": 23.4,
+      "aiGenerated": false,
+      "usage": "illustrative footage, labelled on screen"
+    },
+    {
+      "file": "c2-phone-night.mp4",
+      "id": 14669,
+      "pageTitle": "Hands texting on a mobile phone at night - Free Stock Video",
+      "pageUrl": "https://mixkit.co/free-stock-video/hands-texting-on-a-mobile-phone-at-night-14669/",
+      "downloadUrl": "https://assets.mixkit.co/videos/14669/14669-720.mp4",
+      "sha256": "99fa3169df5f3c4b085764cf7260ca14fc03625fa5dbbd1306184c4b0fd55afb",
+      "bytes": 3768194,
+      "width": 1280,
+      "height": 720,
+      "fps": "25/1",
+      "durationSeconds": 10.44,
+      "aiGenerated": false,
+      "usage": "illustrative footage, labelled on screen"
+    },
+    {
+      "file": "c4-doctor.mp4",
+      "id": 5959,
+      "pageTitle": "Doctor talking with a sick man - Free Stock Video",
+      "pageUrl": "https://mixkit.co/free-stock-video/doctor-talking-with-a-sick-man-5959/",
+      "downloadUrl": "https://assets.mixkit.co/videos/5959/5959-720.mp4",
+      "sha256": "3d9ba255501aaa3022bb26c0cc55dbb70031ab2931379c8358257f4a43e87d05",
+      "bytes": 5924463,
+      "width": 1280,
+      "height": 720,
+      "fps": "30000/1001",
+      "durationSeconds": 19.253,
+      "aiGenerated": false,
+      "usage": "illustrative footage, labelled on screen"
+    },
+    {
+      "file": "c5-family-call.mp4",
+      "id": 4523,
+      "pageTitle": "Family making a video call on smartphone - Free Stock Video",
+      "pageUrl": "https://mixkit.co/free-stock-video/family-making-a-video-call-on-smartphone-4523/",
+      "downloadUrl": "https://assets.mixkit.co/videos/4523/4523-1080.mp4",
+      "sha256": "6c0b42f8414c675b64b92d073928618519fbd75516ea605dec0e2689881c1d57",
+      "bytes": 38290494,
+      "width": 1920,
+      "height": 1080,
+      "fps": "30000/1001",
+      "durationSeconds": 13.013,
+      "aiGenerated": false,
+      "usage": "illustrative footage, labelled on screen"
+    },
+    {
+      "file": "c6-call-think.mp4",
+      "id": 39803,
+      "pageTitle": "Man in his apartment during a phone call - Free Stock Video",
+      "pageUrl": "https://mixkit.co/free-stock-video/man-in-his-apartment-during-a-phone-call-39803/",
+      "downloadUrl": "https://assets.mixkit.co/videos/39803/39803-1080.mp4",
+      "sha256": "6281ae44714250bb66cbdc9051a24487e4d253af11fcef3acd5c1b2309cd5f93",
+      "bytes": 51128978,
+      "width": 1920,
+      "height": 1080,
+      "fps": "24000/1001",
+      "durationSeconds": 14.014,
+      "aiGenerated": false,
+      "usage": "illustrative footage, labelled on screen"
+    },
+    {
+      "file": "c3-call-laugh.mp4",
+      "id": 39791,
+      "pageTitle": "Young happy woman laughing during a phone call - Free Stock Video",
+      "pageUrl": "https://mixkit.co/free-stock-video/young-happy-woman-laughing-during-a-phone-call-39791/",
+      "downloadUrl": "https://assets.mixkit.co/videos/39791/39791-1080.mp4",
+      "sha256": "6fca1ce317905e1c34702da6e572cb11318281f757a32c918b6148e67846e9a0",
+      "bytes": 45574867,
+      "width": 1080,
+      "height": 1920,
+      "fps": "24/1",
+      "durationSeconds": 14.542,
+      "aiGenerated": false,
+      "usage": "illustrative footage, labelled on screen"
+    }
+  ],
+  "rejectedCandidates": [
+    {
+      "candidateFile": "k01-conference-audience.mp4",
+      "id": 24214,
+      "pageUrl": "https://mixkit.co/free-stock-video/listening-and-applauding-in-the-conference-24214/",
+      "sha256": "f6d850afbe70e9e82bf85ffb5cac7b4140802db49242765934ecdf54b656aa7d",
+      "reason": "multi-flag diplomatic press-conference setting, unsuitable"
+    },
+    {
+      "candidateFile": "k04-phone-texting.mp4",
+      "id": 41174,
+      "pageUrl": "https://mixkit.co/free-stock-video/happy-man-texting-on-his-smartphone-41174/",
+      "sha256": "0a962d9a23abad5e08c8ac29afb424380b26fca736acdc778ecffdf18c7e7bf2",
+      "reason": "too short (7.26s)"
+    },
+    {
+      "candidateFile": "k06-doctor-heartbeat.mp4",
+      "id": 6562,
+      "pageUrl": "https://mixkit.co/free-stock-video/doctor-listening-to-a-heartbeat-at-hospital-6562/",
+      "sha256": "1fa7a2b57943ccc1961152ef65100f686cb95bdaaefc845610eef131bb1fbb22",
+      "reason": "not needed"
+    },
+    {
+      "candidateFile": "k08-mother-daughter-call.mp4",
+      "id": 40429,
+      "pageUrl": "https://mixkit.co/free-stock-video/mother-and-daughter-having-a-video-call-40429/",
+      "sha256": "033945c1b9f24176522f3fdc9d23f4091ffc6d2f13dc4ffe7bc44cf05f433db4",
+      "reason": "too short (7.05s)"
+    },
+    {
+      "candidateFile": "k11-grandparents-letter.mp4",
+      "id": 21674,
+      "pageUrl": "https://mixkit.co/free-stock-video/grandparents-reading-a-letter-from-their-family-21674/",
+      "sha256": "a26740e30697e87bc25ade046f53959da583b0cb6832d121aa65c8a11981cdba",
+      "reason": "not needed"
+    },
+    {
+      "candidateFile": "k12-old-couple-tv.mp4",
+      "id": 21638,
+      "reason": "no downloadable asset; discarded"
+    }
+  ],
+  "narration": {
+    "file": "narration.mp3",
+    "sha256": "0060ae54d24c209228d9692f76cd338a2d070ed72fb0ddd3d6ed8c3b9224da37",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "tool": "edge-tts via video/scripts/voice-xhs.py",
+    "script": "video/scripts/xhs-zhongnanshan-ai-clone.json"
+  },
+  "score": {
+    "file": "score.mp3",
+    "sha256": "f218af6bef1bbc7e5872318f2b4b4072b058db72a815fde18fa3caa5916f6a6c",
+    "tool": "local synthesis, video/scripts/generate-bgm-zhongnanshan-ai-clone.py",
+    "seed": 20261206,
+    "bpm": 70,
+    "key": "E minor"
+  },
+  "render": {
+    "composition": "XhsZhongnanshanAiClone",
+    "output": "video/out/2026-12-06-xhs-zhongnanshan-ai-clone.mp4",
+    "frames": 2132,
+    "fps": 30
+  }
+}
