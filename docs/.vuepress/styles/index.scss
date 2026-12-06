@@ -69,6 +69,11 @@
 	}
 }
 
+// 侧边栏三级子菜单（如课程合集下的各讲、博客月/周下的文章）增加清晰左缩进，避免与带图标/序号的父标题齐平
+.vp-sidebar-group .vp-sidebar-group > .vp-sidebar-links {
+	padding-inline-start: 0.65rem;
+}
+
 // Waline 主题变量映射。
 // 自定义评论区（components/WalineCommentService.ts）替换了插件默认组件，
 // 这层 .waline-wrapper 原本由插件自带样式提供，这里补回来，否则评论区会退回

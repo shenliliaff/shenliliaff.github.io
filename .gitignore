@@ -34,3 +34,7 @@ output/wechat/**/*.jpeg
 output/wechat/**/*.webp
 output/wechat/**/*.mp4
 output/wechat/**/*.mp3
+
+# 课程：线上仅公开前 3 讲免费引流课，第 4 讲起留本地不推送远端
+docs/course/*/0[4-9]-*.md
+docs/course/*/[1-9][0-9]-*.md

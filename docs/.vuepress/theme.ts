@@ -82,6 +82,8 @@ export default hopeTheme(
     // 隐藏打印按钮
     // print: false,
 
+    // 注：/course/ 线上定位为免费引流课程（仅公开前三讲，第 4 讲起由 .gitignore 排除不推远端），不设站点加密
+
     markdown: {
       mermaid: true,
       align: true, // 启用自定义对齐

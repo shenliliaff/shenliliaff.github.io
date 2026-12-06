@@ -126,5 +126,49 @@ export default sidebar({
       collapsible: true,
       children: "structure",
     },
+    {
+      text: "课程",
+      icon: "fa6-solid:graduation-cap",
+      link: "/course/",
+      collapsible: true,
+      children: [
+        {
+          text: "01 · AI 氪金避坑与平替账本",
+          link: "/course/01-ai-spending-guide/",
+          prefix: "/course/01-ai-spending-guide/",
+          collapsible: true,
+          expanded: true,
+          children: [
+            { text: "第 1 讲 · 20 美元/月会员值不值", link: "01-worth-20-dollars.md" },
+            { text: "第 2 讲 · 低价 API 与中转站黑幕", link: "02-cheap-api-scam-and-safe-calls.md" },
+            { text: "第 3 讲 · 官方免费工具清单", link: "03-free-official-tools-on-phone.md" },
+          ],
+        },
+        {
+          text: "02 · 一个人的 AI 编辑部",
+          link: "/course/02-solo-ai-newsroom/",
+          prefix: "/course/02-solo-ai-newsroom/",
+          collapsible: true,
+          expanded: true,
+          children: [
+            { text: "第 1 讲 · 搭建全球一手信源雷达", link: "01-first-hand-source-radar.md" },
+            { text: "第 2 讲 · 四级信源核查指令模板", link: "02-four-tier-fact-checking.md" },
+            { text: "第 3 讲 · 洗掉 AI 报告腔改写规范", link: "03-anti-ai-tone-writing.md" },
+          ],
+        },
+        {
+          text: "03 · 自动化短视频流水线",
+          link: "/course/03-automated-video-pipeline/",
+          prefix: "/course/03-automated-video-pipeline/",
+          collapsible: true,
+          expanded: true,
+          children: [
+            { text: "第 1 讲 · 为什么改用代码渲染", link: "01-why-code-renders-video.md" },
+            { text: "第 2 讲 · 呼吸停顿与暖声母带配音", link: "02-humanized-tts-and-warm-mastering.md" },
+            { text: "第 3 讲 · 毫秒对轨与字幕时间轴", link: "03-millisecond-caption-sync-and-srt.md" },
+          ],
+        },
+      ],
+    },
   ],
 });
