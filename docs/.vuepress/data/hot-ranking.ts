@@ -60,10 +60,42 @@ export interface HotItem {
   article?: string;
 }
 
-export const hotRankingUpdatedAt = "2026-12-07";
+export const hotRankingUpdatedAt = "2026-12-08";
 
 /** 榜单数据：组件按 date 降序（最新在上）渲染，同日按 heat 降序 */
 export const hotRanking: HotItem[] = [
+  {
+    id: "tesla-spacex-merger-talks-terminated-1207",
+    title: "特斯拉与 SpaceX 终止合并谈判：两家万亿美元公司，卡在估值",
+    summary:
+      "2026 年 12 月 7 日，特斯拉向美国证券交易委员会提交 8-K 文件，宣布终止与 SpaceX 有关潜在业务合并的谈判。文件披露：特斯拉董事会此前成立特别委员会，探索通过业务合并等方式深化与 SpaceX 的关系；两家公司各自的特别委员会就潜在合并条款磋商，但未能就包括估值在内的多项条款达成一致，因此终止讨论、特斯拉特别委员会解散、其聘请的顾问服务一并终止。马斯克 10 月 20 日在 SpaceX 第三季度财报电话会上确认两家公司独董已分别成立特别委员会，并表示合并是「好主意」但因利益冲突不直接参与谈判。新华社报道称两家市值均超万亿美元，若合并将创企业合并规模纪录。消息公布后特斯拉 12 月 7 日收跌 10.36% 至 368.12 美元（盘中一度跌超 12%），SpaceX 收跌 2.89% 至 128.20 美元。分析人士认为合并预期此前支撑了特斯拉部分估值，计划搁浅后其需证明自动驾驶出租车与人形机器人业务的商业化能力。",
+    keyPoints: [
+      "特斯拉 12-07 提交 8-K：与 SpaceX 的潜在业务合并谈判终止，特别委员会解散、顾问聘用终止",
+      "分歧点写得很直白：未能就「包括估值在内的条款」达成一致，两家都是万亿美元级公司",
+      "从 10-20 马斯克确认双方独董成立特别委员会，到谈崩只用了 7 周；他曾称合并是「好主意」但不直接参与谈判",
+      "12-07 特斯拉收跌 10.36%（盘中一度跌超 12%），SpaceX 收跌 2.89%；合并预期此前撑起特斯拉约 14% 的涨幅",
+      "合并告吹后，特斯拉要靠 Robotaxi 与 Optimus 自己证明估值；同日英伟达拖累纳指跌 1.49%",
+    ],
+    org: "Tesla / SpaceX",
+    category: "行业动态",
+    date: "2026-12-07",
+    heat: 94,
+    authority: "official",
+    precision: "exact",
+    sourceName: "Tesla 8-K（SEC EDGAR，报告日期 2026-12-07）",
+    sourceUrl: "https://www.sec.gov/Archives/edgar/data/1318605/000162828026077532/tsla-20261207.htm",
+    refs: [
+      {
+        name: "中国新闻网《特斯拉与SpaceX宣布终止合并谈判》（2026-12-08，引两家公司 SEC 文件与《华尔街日报》）",
+        url: "https://www.chinanews.com.cn/gj/2026/12-08/10744600.shtml",
+      },
+      {
+        name: "新华财经《合并谈判终止 特斯拉股价跌超12%》（2026-12-08）",
+        url: "https://www.cnfin.com/hs-lb/detail/20261208/4505776_1.html",
+      },
+    ],
+    article: "/blog/2026-12-08-tesla-spacex-breakup.html",
+  },
   {
     id: "deepseek-funding-31-shareholders-1207",
     title: "DeepSeek 的一千亿：31 家股东，A 股公司隔着三层基金递钱",
@@ -95,6 +127,38 @@ export const hotRanking: HotItem[] = [
       },
     ],
     article: "/blog/2026-12-07-one-name-thousand-billion.html",
+  },
+  {
+    id: "agent-interop-consortium-nvidia-msft-openai-1207",
+    title: "英伟达、微软、OpenAI 组联盟：让各家 AI 助手互相递数据",
+    summary:
+      "2026 年 12 月 7 日（周一），英伟达、微软、OpenAI 与生产力工具公司 Notion 联合在倡议官网发布公开信，宣布组建新联盟，承诺扩大对新旧标准的支持，使数据与上下文能在不同厂商的 AI 智能体之间共享，并邀请其他企业加入；不加入的软件厂商也可通过接口提升兼容性。彭博社 12-07 率先报道，路透社同日跟进。公开信同时划了边界：用户的对话历史、记忆与个性化信息可以合理保留在特定智能体或平台内部，以保护隐私。Notion 创始人赵伊称，上个月 Notion 上由智能体产生的数据量已超过人类产生的数据量，预计微软可能在本十年末到达同一节点；微软执行副总裁 Charles Lamanna、英伟达企业生成式 AI 软件副总裁 Kari Briski 均表示互操作必须靠共享、开放的做法。此举出现在 Anthropic 的 MCP、谷歌的 A2A 等协议并行之后，被视为对「智能体数据各自锁在应用里」的一次集体回应。",
+    keyPoints: [
+      "12-07 周一公开信：英伟达、微软、OpenAI 与 Notion 组建联盟，承诺让数据与上下文跨智能体共享",
+      "Notion 创始人赵伊给出的数字：上个月 Notion 上智能体产生的数据量首次超过人类产生的数据量",
+      "公开信划了隐私边界——对话历史、记忆与个性化信息可以继续留在单个平台内",
+      "背景是协议割裂：Anthropic 的 MCP 与谷歌的 A2A 已各走一套，企业无处安放智能体跑几个月攒下的数据",
+      "哪怕不加入联盟，厂商也能靠接口做兼容；这封邀请信目前没有约束力，只有署名",
+    ],
+    org: "NVIDIA / Microsoft / OpenAI / Notion",
+    category: "行业动态",
+    date: "2026-12-07",
+    heat: 78,
+    authority: "verified",
+    precision: "exact",
+    sourceName: "彭博社 2026-12-07 报道（公开信发布于倡议官网，非单一官方公告页）",
+    sourceUrl: "https://www.bloomberg.com/news/articles/2026-12-07/nvidia-openai-microsoft-unite-to-make-ai-agents-more-useful",
+    refs: [
+      {
+        name: "中央社《輝達微軟OpenAI結盟 推動AI代理資料互通》（2026-12-08，含 Notion 赵伊、微软 Lamanna、英伟达 Briski 表态）",
+        url: "https://www.cna.com.tw/news/ait/202612083001.aspx",
+      },
+      {
+        name: "凤凰网科技/路透《英伟达、OpenAI、微软联手组建联盟》（2026-12-08）",
+        url: "https://news.qq.com/rain/a/20261208A04JQE00",
+      },
+    ],
+    article: "/blog/2026-12-08-agents-pass-notes.html",
   },
   {
     id: "minimax-hscei-inclusion-effective-1207",
