@@ -13,6 +13,11 @@ export interface BlogPost {
 /** 全部文章，按日期降序（最新在最前） */
 export const blogPosts: BlogPost[] = [
   {
+    title: "一千亿，31 个股东，DeepSeek 只要一个名字",
+    date: "2026-12-07",
+    url: "/blog/2026-12-07-one-name-thousand-billion.html",
+  },
+  {
     title: "加州立法：转人工，15 分钟内必须有人",
     date: "2026-12-07",
     url: "/blog/2026-12-07-fifteen-minutes-to-a-human.html",
