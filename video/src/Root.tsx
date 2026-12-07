@@ -14,6 +14,7 @@ import timelineIronClocksIn from "./generated/timeline-iron-clocks-in.json";
 import timelineApple from "./generated/timeline-openai-countersues-apple-r2.json";
 import timelineCheapApiScam from "./generated/timeline-cheap-api-scam-r1.json";
 import timelineZhongnanshanAiClone from "./generated/timeline-zhongnanshan-ai-clone-r1.json";
+import timelineTencentQuota from "./generated/timeline-tencent-ai-quota-apology-r1.json";
 import { CongressVideo, CongressCover } from "./CongressVideo";
 import { IronVideo, IronCover } from "./IronVideo";
 import { IronVideoV2, IronCoverV2 } from "./IronVideoV2";
@@ -21,6 +22,70 @@ import { IronVideoV2, IronCoverV2 } from "./IronVideoV2";
 export const RemotionRoot: React.FC = () => {
   return (
     <>
+      <Composition
+        id="XhsTencentAiQuotaApology"
+        component={XhsVideo}
+        durationInFrames={timelineTencentQuota.durationInFrames}
+        fps={timelineTencentQuota.fps}
+        width={1080}
+        height={1920}
+        defaultProps={{
+          title: "AI额度砍到一成，\n腾讯五天就道歉",
+          date: timelineTencentQuota.date,
+          tag: "人工智能 · 画面示意",
+          audioSrc: timelineTencentQuota.audio,
+          bgmSrc: "media/clips-tencent-ai-quota-apology/r1/score.mp3",
+          captions: timelineTencentQuota.captions,
+          clips: [
+            {
+              src: "media/clips-tencent-ai-quota-apology/r1/c1-screen-glasses.mp4",
+              frames: 300,
+              focal: "30% 50%",
+              playbackRate: 1,
+              motion: "push",
+              cutStyle: "dissolve",
+            },
+            {
+              src: "media/clips-tencent-ai-quota-apology/r1/c2-highrise-silhouette.mp4",
+              frames: 300,
+              focal: "50% 50%",
+              playbackRate: 1,
+              motion: "pull",
+              cutStyle: "push-in",
+            },
+            {
+              src: "media/clips-tencent-ai-quota-apology/r1/c3-fiber-optics.mp4",
+              frames: 242,
+              focal: "50% 50%",
+              playbackRate: 1,
+              motion: "pan-left",
+              cutStyle: "slide-left",
+            },
+            {
+              src: "media/clips-tencent-ai-quota-apology/r1/c4-hands-devices.mp4",
+              frames: 398,
+              focal: "95% 50%",
+              playbackRate: 1,
+              motion: "push",
+              cutStyle: "dip-black",
+            },
+            {
+              src: "media/clips-tencent-ai-quota-apology/r1/c5-coworkers-meeting.mp4",
+              frames: 661,
+              focal: "73% 50%",
+              playbackRate: 1,
+              motion: "pull",
+              cutStyle: "dissolve",
+            },
+          ],
+          statCards: {
+            0: { big: "10%", label: "12月1日 · 外部模型额度只剩一成" },
+            4: { big: "5天", label: "12月1日通知 → 12月5日道歉" },
+            5: { big: "100万亿", label: "混元 Hy4 系列单日 Token 调用量" },
+          },
+          quoteIdx: timelineTencentQuota.captions.length - 1,
+        }}
+      />
       <Composition
         id="XhsZhongnanshanAiClone"
         component={XhsVideo}

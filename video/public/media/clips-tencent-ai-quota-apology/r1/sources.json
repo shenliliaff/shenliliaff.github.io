@@ -1,0 +1,209 @@
+{
+  "batch": "r1",
+  "sourceArticle": "docs/blog/2026-12-05-tencent-ai-quota-apology.md",
+  "license": "Mixkit Free License",
+  "licenseUrl": "https://mixkit.co/license/",
+  "clips": [
+    {
+      "file": "c1-screen-glasses.mp4",
+      "candidateFile": "k03-screen-in-glasses.mp4",
+      "id": 221,
+      "pageTitle": "Reflection of a screen in glasses - Free Stock Video",
+      "pageUrl": "https://mixkit.co/free-stock-video/reflection-of-a-screen-in-glasses-221/",
+      "downloadUrl": "https://assets.mixkit.co/videos/221/221-1080.mp4",
+      "sha256": "17828e682efb933a7658d7e4c96ad34ffea2e5b74fc528a6dbe635ae3cb91c66",
+      "bytes": 65341605,
+      "width": 1920,
+      "height": 1080,
+      "fps": "24000/1001",
+      "durationSeconds": 20.103,
+      "aiGenerated": false,
+      "usage": "illustrative footage, labelled on screen; opening: 打开后台，额度只剩一成"
+    },
+    {
+      "file": "c2-highrise-silhouette.mp4",
+      "candidateFile": "k19-highrise-silhouette.mp4",
+      "id": 13218,
+      "pageTitle": "Silhouette of business people talking by highrise window - Free Stock Video",
+      "pageUrl": "https://mixkit.co/free-stock-video/silhouette-of-business-people-talking-by-highrise-window-13218/",
+      "downloadUrl": "https://assets.mixkit.co/videos/13218/13218-720.mp4",
+      "sha256": "b64e8caf4aaa9f58b10640802ab42b64d683a5c0de25de1ceae0e30b011f96e0",
+      "bytes": 4654261,
+      "width": 1280,
+      "height": 720,
+      "fps": "24000/1001",
+      "durationSeconds": 15.557,
+      "aiGenerated": false,
+      "usage": "illustrative footage, labelled on screen; 12月5日内部论坛道歉信 / 试点暂停"
+    },
+    {
+      "file": "c3-fiber-optics.mp4",
+      "candidateFile": "k15-fiber-optics.mp4",
+      "id": 47050,
+      "pageTitle": "Close up of fiber optics in a server room - Free Stock Video",
+      "pageUrl": "https://mixkit.co/free-stock-video/close-up-of-fiber-optics-in-a-server-room-47050/",
+      "downloadUrl": "https://assets.mixkit.co/videos/47050/47050-720.mp4",
+      "sha256": "37ff3f5bb8f4a863e53ee42658ee40f5fce36fe3eed24cccaafaafcdcb809cd6",
+      "bytes": 7603494,
+      "width": 1280,
+      "height": 720,
+      "fps": "30000/1001",
+      "durationSeconds": 20.687,
+      "aiGenerated": false,
+      "usage": "illustrative footage, labelled on screen; 混元 Hy4 单日 100 万亿 Tokens"
+    },
+    {
+      "file": "c4-hands-devices.mp4",
+      "candidateFile": "k21-office-typing-devices.mp4",
+      "id": 4835,
+      "pageTitle": "Office workers hands typing on their devices - Free Stock Video",
+      "pageUrl": "https://mixkit.co/free-stock-video/office-workers-hands-typing-on-their-devices-4835/",
+      "downloadUrl": "https://assets.mixkit.co/videos/4835/4835-1080.mp4",
+      "sha256": "643e7eb0d412e304e70bba7d36d428dc30511aabae31e16062b8dbd5ec04df3e",
+      "bytes": 45099779,
+      "width": 1920,
+      "height": 1080,
+      "fps": "30000/1001",
+      "durationSeconds": 15.015,
+      "aiGenerated": false,
+      "usage": "illustrative footage, labelled on screen; 运营一天的活：反馈、竞品页面、会议纪要"
+    },
+    {
+      "file": "c5-coworkers-meeting.mp4",
+      "candidateFile": "k12-coworkers-project.mp4",
+      "id": 33407,
+      "pageTitle": "Coworkers working in a project in a meeting - Free Stock Video",
+      "pageUrl": "https://mixkit.co/free-stock-video/coworkers-working-in-a-project-in-a-meeting-33407/",
+      "downloadUrl": "https://assets.mixkit.co/videos/33407/33407-720.mp4",
+      "sha256": "a4aff3d842a6b98d61f691a9d636d2e19e7709625d0bdd90c6448495a74e95f1",
+      "bytes": 8498805,
+      "width": 1280,
+      "height": 720,
+      "fps": "25/1",
+      "durationSeconds": 27.12,
+      "aiGenerated": false,
+      "usage": "illustrative footage, labelled on screen; 道歉信三层意思与结尾金句"
+    }
+  ],
+  "rejectedCandidates": [
+    {
+      "candidateFile": "rejected-4801-desk-phone.mp4",
+      "id": 4801,
+      "pageUrl": "https://mixkit.co/free-stock-video/young-man-sitting-scrolling-on-his-cell-phone-4801/",
+      "sha256": "310d8d4469bba64196b15c576c527c2af56ad433eb410138158f398a805c78b6",
+      "reason": "Mixkit 4801 已在 2026-11-30 openai-countersues-apple 批次使用过，按新批次规则弃用"
+    },
+    {
+      "candidateFile": "k04-desk-phone.mp4",
+      "id": 41638,
+      "pageUrl": "https://mixkit.co/free-stock-video/programmer-using-his-cell-phone-while-working-at-his-desk-41638/",
+      "sha256": "4b0b571c3ff79a09e810f1a871eae9e393a7357bf5938682d9214696437f252a",
+      "reason": "Mixkit 41638 已在 2026-11-30 openai-countersues-apple 批次使用过，按新批次规则弃用"
+    },
+    {
+      "candidateFile": "k02-woman-office.mp4",
+      "id": 42664,
+      "pageUrl": "https://mixkit.co/free-stock-video/professional-woman-working-in-an-office-42664/",
+      "sha256": "99a3a23ecf2f0f0555aab1f8956000f080907baa953b44723d5781bc5a53cabc",
+      "reason": "仅 9.18 秒，不足以覆盖单段镜头"
+    },
+    {
+      "candidateFile": "k05-woman-typing-phone.mp4",
+      "id": 43270,
+      "pageUrl": "https://mixkit.co/free-stock-video/woman-typing-on-her-cell-phone-43270/",
+      "sha256": "3eb2fd9cafaa5ad58c15ad775916013e1393a89cfa65ba9060ab025b24cafd20",
+      "reason": "仅 7.59 秒，不足以覆盖单段镜头"
+    },
+    {
+      "candidateFile": "k06-server-racks-lights.mp4",
+      "id": 23215,
+      "pageUrl": "https://mixkit.co/free-stock-video/close-up-of-server-racks-lights-23215/",
+      "sha256": "d118820cc6ad5910ac058a4a5b46a1f2bda7e8034ff91fc72d74ff09ec71e2d4",
+      "reason": "仅 11.92 秒，且与机房主题重复"
+    },
+    {
+      "candidateFile": "k07-large-servers.mp4",
+      "id": 20822,
+      "pageUrl": "https://mixkit.co/free-stock-video/large-servers-in-a-datacenter-20822/",
+      "sha256": "c3e7d1cc57c40d0756e0ced3cc3ad7bff251f75ecec84e8cd787a93f9628a0a2",
+      "reason": "仅 5.04 秒"
+    },
+    {
+      "candidateFile": "k08-brainstorm-table.mp4",
+      "id": 46680,
+      "pageUrl": "https://mixkit.co/free-stock-video/brainstorming-over-the-meeting-table-46680/",
+      "sha256": "1aa16d19a1262892896ce8c3fc1f2f0fd6de0d24ca601fc8ebeabdd23ca2b91a",
+      "reason": "构图与已选会议镜头重复，未采用"
+    },
+    {
+      "candidateFile": "k09-work-meeting-table.mp4",
+      "id": 4547,
+      "pageUrl": "https://mixkit.co/free-stock-video/people-having-a-work-meeting-around-a-table-4547/",
+      "sha256": "67455cada6591e3b92a9db73fdfdc73c943d6f841a077c82b4bee4f40205b028",
+      "reason": "与 c5 会议镜头重复，未采用"
+    },
+    {
+      "candidateFile": "k10-overtime-office.mp4",
+      "id": 39854,
+      "pageUrl": "https://mixkit.co/free-stock-video/exhausted-man-working-in-an-office-overtime-39854/",
+      "sha256": "f30f4a6234fc16562034a730b8b6d5e797f37cb2139781f33056533af62f3445",
+      "reason": "仅 12.01 秒，不足以覆盖单段镜头"
+    },
+    {
+      "candidateFile": "k13-server-room-slow.mp4",
+      "id": 7892,
+      "pageUrl": "https://mixkit.co/free-stock-video/slow-shot-of-a-server-room-7892/",
+      "sha256": "114f0f0c3a7c405907e6bde6c5712cf81d96452da6a1fa7685c6990d7ade336d",
+      "reason": "画面过暗，主体不可辨"
+    },
+    {
+      "candidateFile": "k14-rack-hallway.mp4",
+      "id": 23216,
+      "pageUrl": "https://mixkit.co/free-stock-video/long-server-rack-hallway-23216/",
+      "sha256": "f29c7bf7154ce5259932e84b25cb0f38c6b91460c92c4d1aa2957cf60a3e2de2",
+      "reason": "与 c3 机房主题重复，未采用"
+    },
+    {
+      "candidateFile": "k17-typing-laptop.mp4",
+      "id": 242,
+      "pageUrl": "https://mixkit.co/free-stock-video/typing-on-a-laptop-242/",
+      "sha256": "ede04165e33c597cdec6988703e7d81218ef15ade3c819902180a0f287877a1b",
+      "reason": "仅 9.05 秒"
+    },
+    {
+      "candidateFile": "k18-late-evening-office.mp4",
+      "id": 15858,
+      "pageUrl": "https://mixkit.co/free-stock-video/lawyers-talk-with-client-in-late-evening-office-15858/",
+      "sha256": "1e0802f27c15b1b94a29950335a2002d8b6c001f1fd9113e1ceb1e4fe22de445",
+      "reason": "仅 7.88 秒"
+    },
+    {
+      "candidateFile": "k20-girl-computer.mp4",
+      "id": 4938,
+      "pageUrl": "https://mixkit.co/free-stock-video/hands-of-a-girl-working-on-a-computer-4938/",
+      "sha256": "a9d86c17a21d8c77153f5b9cddb3b018c5caebb3eac7b230f8458fbd33a04743",
+      "reason": "仅 10.22 秒"
+    }
+  ],
+  "narration": {
+    "file": "narration.mp3",
+    "sha256": "d8dccf2fd252751c1f25821ec11854eded9557041b6dd065d2310319ed30dc8f",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "tool": "edge-tts via video/scripts/voice-xhs.py",
+    "script": "video/scripts/xhs-tencent-ai-quota-apology.json"
+  },
+  "score": {
+    "file": "score.mp3",
+    "sha256": "37cd8a17f364be38c639f70d0022630535cb5e7a866116b4459e0ba4e3045862",
+    "tool": "local synthesis, video/scripts/generate-bgm-tencent-ai-quota-apology.py",
+    "seed": 20261205,
+    "bpm": 78,
+    "key": "D minor"
+  },
+  "render": {
+    "composition": "XhsTencentAiQuotaApology",
+    "output": "video/out/2026-12-05-xhs-tencent-ai-quota-apology.mp4",
+    "frames": 1901,
+    "fps": 30
+  }
+}

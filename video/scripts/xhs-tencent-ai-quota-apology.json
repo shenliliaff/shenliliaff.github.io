@@ -1,0 +1,44 @@
+{
+  "title": "AI额度砍到一成，腾讯五天就道歉",
+  "date": "12.05",
+  "voice": "zh-CN-XiaoxiaoNeural",
+  "fps": 30,
+  "audio": "media/clips-tencent-ai-quota-apology/r1/narration.mp3",
+  "captions": "generated/captions-tencent-ai-quota-apology-r1.json",
+  "timeline": "generated/timeline-tencent-ai-quota-apology-r1.json",
+  "sentences": [
+    "12月1号早上，腾讯一位运营打开后台，AI额度只剩一成。",
+    "剩下九成，得换成公司自研的混元。",
+    "12月5号下午，他在内部论坛看到一封道歉信。",
+    "试点暂停，12月7号起，取消外部模型额度的比例限制。",
+    {
+      "text": "从头到尾，只用了五天。",
+      "pauseAfterMs": 460,
+      "rate": "-5%",
+      "pitch": "-2Hz"
+    },
+    "账其实算得对：混元单日调用量，刚破了100万亿Tokens。",
+    "可运营一天的活：三十份反馈，三个竞品页面，一场会议录音。",
+    "砍到一成，不是少用一点，是这些活得排队。",
+    "道歉信认得很具体：调研不够充分，不够尊重员工的选择权。",
+    "还专门说明：这事是HR项目组推的，让混元团队躺了枪。",
+    {
+      "text": "有人在论坛上说：额度是工具，不是福利。",
+      "pauseAfterMs": 480,
+      "rate": "-4%",
+      "pitch": "-2Hz"
+    },
+    {
+      "text": "下次发这种通知前，那个项目组会不会先自己试一周——",
+      "pauseAfterMs": 260,
+      "rate": "-4%",
+      "pitch": "-2Hz"
+    },
+    {
+      "text": "只剩一成额度，一天能干完多少活。",
+      "pauseAfterMs": 420,
+      "rate": "-6%",
+      "pitch": "-3Hz"
+    }
+  ]
+}
