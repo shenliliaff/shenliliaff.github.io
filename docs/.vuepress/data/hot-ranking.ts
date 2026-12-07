@@ -60,10 +60,111 @@ export interface HotItem {
   article?: string;
 }
 
-export const hotRankingUpdatedAt = "2026-12-06";
+export const hotRankingUpdatedAt = "2026-12-07";
 
 /** 榜单数据：组件按 date 降序（最新在上）渲染，同日按 heat 降序 */
 export const hotRanking: HotItem[] = [
+  {
+    id: "meta-muse-uk-banks-block-ai-agents-1206",
+    title: "Meta 的 AI 助手刚上英国，五大银行先把账户门锁了",
+    summary:
+      "2026 年 12 月 6 日，彭博社（原文 12-05）报道 Meta 的个人 AI 助手 Muse 在英国引发的金融业反弹。Muse 于 11 月 24 日在英国上线，可管理收件箱、预订旅行、购物比价、填表与催退款，付款经 Stripe 的 Link 与 Shop Pay 结算，上线时 14 个本地合作伙伴中没有一家英国银行。汇丰、Nationwide、NatWest、巴克莱、劳埃德五家银行已在代理发起支付之前封禁 AI 代理访问客户账户。英国金融业协会（UK Finance）CEO David Postings 公开要求平台分担法律责任与成本，原话为「如果诈骗始于某个技术平台，而它的 AI 帮着促成了这笔交易，凭什么银行承担全部责任」。英国 2025 年授权推送支付（APP）诈骗损失超过 10 亿英镑，按现行规则主要由银行赔付。Meta 曾在发布前拒绝 FCA 提出的监管沙盒测试；上线数小时后 FCA 发表声明，提示考虑在英国推出智能体产品的技术提供方先与监管沟通。Muse 英国版目前尚不能访问用户的银行余额、投资持仓与房贷信息，Meta 称将在取得必要牌照后再接入英国银行业务。美国方面，花旗、美国银行、富国、摩根大通已封禁 AI 代理，嘉信理财称每周拦下 10 至 20 名客户。",
+    keyPoints: [
+      "11-24 Meta 的 AI 助手 Muse 在英国上线，14 个本地伙伴里没有一家英国银行；付款走 Stripe 的 Link 和 Shop Pay",
+      "汇丰、Nationwide、NatWest、巴克莱、劳埃德五家银行抢先封禁 AI 代理访问客户账户，而 Muse 英国版目前连余额、持仓、房贷都看不到",
+      "UK Finance CEO Postings：诈骗始于平台、AI 又帮着成交，凭什么银行负全责；英国 2025 年 APP 诈骗损失超 10 亿英镑，这笔账现在压在银行头上",
+      "Meta 拒绝 FCA 上线前的沙盒测试；FCA 在 Muse 上线数小时后发声明，要求考虑在英国做智能体产品的技术方先与监管沟通",
+      "留白：英国尚无专门针对代理支付的授权与责任规则，Meta 称拿到牌照后才接银行；美国花旗、美银、富国、摩根大通已封禁，嘉信每周拦 10 至 20 人",
+    ],
+    org: "Meta / UK Finance",
+    category: "行业动态",
+    date: "2026-12-06",
+    heat: 90,
+    authority: "verified",
+    precision: "exact",
+    sourceName:
+      "彭博社《Meta's Muse Puts Britain's Banks on the Offensive Over AI Agents》（2026-12-05，付费墙）；AI Weekly 摘要（2026-12-06 10:59 UTC）与腾讯新闻/智通财经中文报道（2026-12-06）",
+    sourceUrl:
+      "https://www.bloomberg.com/news/articles/2026-12-05/meta-s-muse-puts-britain-s-banks-on-the-offensive-over-ai-agents",
+    refs: [
+      {
+        name: "AI Weekly《Meta launches Muse in UK as banks push AI fraud liability》（2026-12-06 10:59 UTC）",
+        url: "https://aiweekly.co/alerts/meta-launches-muse-in-uk-as-banks-push-ai-fraud-liability",
+      },
+      {
+        name: "腾讯新闻/智通财经《Meta 个人 AI 助理 Muse 登陆英国惹恼金融业：银行要求科技公司共担 AI 欺诈责任》（2026-12-06）",
+        url: "https://news.qq.com/rain/a/20261206A05KPD00",
+      },
+    ],
+    article: "/blog/2026-12-07-ai-pays-your-bill.html",
+  },
+  {
+    id: "california-ab1609-chatbot-human-1206",
+    title: "加州立法：转人工，15 分钟内必须有人",
+    summary:
+      "2026 年 12 月 5 日（美国太平洋时间 13:19），KTLA 报道加州 AB 1609《客户服务聊天机器人法案》将于 2027 年 1 月 1 日生效，中文媒体 12 月 6 日跟进。法案由州长纽森于 2026 年 9 月 28 日签署，适用于在加州经营、年营收超过 5 亿美元的私营企业，要求企业显著告知用户正在与 AI 对话、禁止把聊天机器人伪装成真人，并提供清晰的转人工入口；用户提出转人工后须善意努力在 15 分钟内接通，或在一个工作日内给出具体咨询时间；单次等待不超过 15 分钟，等待与排队总时长不超过 1 小时。首次违规民事罚款最高 5000 美元，此后每次最高 1 万美元，由公共检察机构提起执行诉讼，未授予消费者个人直接起诉权。加州 2019 年起已要求披露自动程序身份，但只管「说不说」，不管能否找到真人。同一批生效的还有 AB 1979（医疗机构使用 AI 聊天机器人须告知患者并提供联系真人的方式）、SB 574（律师使用生成式 AI 的限制与核实义务）、SB 1119「Adam 法」（2027 年 7 月起，要求聊天机器人核验年龄、向表达自伤念头的未成年人提供危机资源并通知关联家长）。租车公司、银行与加州商会曾反对该法案并要求否决。",
+    keyPoints: [
+      "AB 1609 由纽森 2026-09-28 签署，2027-01-01 生效，只管年营收超 5 亿美元的企业，小商家不在其列",
+      "两条硬要求：显著告知对面是 AI（禁止伪装真人）；用户要转人工，15 分钟内接通，或一个工作日内给出预约时间",
+      "违规成本：首次最高 5000 美元，此后每次最高 1 万美元，由检察官执法；消费者本人不能直接起诉",
+      "与 2019 年旧规的区别：旧规只要求「说清自己是机器人」，新法把「找到活人」变成一项可执行的权利",
+      "留白：同批生效的还有诊所、律师、未成年人三条 AI 规定；租车公司、银行与加州商会曾要求否决，坐席成本是核心争点",
+    ],
+    org: "加州州议会 / KTLA",
+    category: "行业动态",
+    date: "2026-12-06",
+    heat: 84,
+    authority: "verified",
+    precision: "exact",
+    sourceName:
+      "KTLA 5《New California law targets AI chatbots in customer service, requires access to humans》（2026-12-05 13:19 PST，作者 Lily Dallow，引旧金山纪事报，非官方公告）",
+    sourceUrl:
+      "https://ktla.com/news/california/new-california-law-targets-ai-chatbots-in-customer-service-requires-access-to-humans/",
+    refs: [
+      {
+        name: "Chosun Biz《California to require human agent access for AI chatbot users》（2026-12-06 02:20 UTC）",
+        url: "https://biz.chosun.com/en/en-international/2026/12/06/WVZJSSDZX5EJRBFFQQXHZMKDFM/",
+      },
+    ],
+    article: "/blog/2026-12-07-fifteen-minutes-to-a-human.html",
+  },
+  {
+    id: "mps-app-layer-ai-compliance-1206",
+    title: "公安部网安局：底层模型备了案，不等于你的 AI 应用就合规",
+    summary:
+      "2026 年 12 月 6 日，公安部网安局通过官方微信公众号发布《「底层模型已备案」不是应用层的免责牌》，通报今年组织各地公安网安部门对已备案登记的人工智能大模型、服务开展监督检查的情况，依据为《公安机关网络空间安全监督检查办法》（公安部令第 176 号）。通报称多数运营主体的防护资源仍集中在「让模型少说错话」，对模型输出内容、数据流转与使用缺乏可验证的管控能力。具体发现：超六成受检企业在训练数据来源、标注、使用环节存在问题，其中某头部大模型厂商将外包标注人员的资质审核与培训完全交由供应商自行管理，厂商「完全不清楚、不管理」；200 余款人工智能服务未落实网络安全等级保护制度，无等保测评、定级与备案证明；部分企业隐私协议与实际不符、未明确告知信息采集范围、未单独取得用户授权同意、协议更新用户无感。针对「底层已备案所以责任在模型厂商」的普遍理解，通报明确：调用模型后向公众提供服务时自身即为服务提供者，须独立履行登记义务，「底层模型已备案」不是应用层的免责牌；备案是准入程序，不是安全证明。通报另列三点建议：厘清备案与安全边界、杜绝「设备空转、制度空转」、把治理关口前移到输入校验与输出隔离。文末判断生成式人工智能治理正从「内容合规」单轮驱动转向「系统安全」多轮驱动，但仍未公布受检企业总数、具体名单与处置结果。",
+    keyPoints: [
+      "12-06 公安部网安局官方微信发文：《「底层模型已备案」不是应用层的免责牌》，依据公安部令第 176 号开展检查",
+      "超六成受检企业训练数据来源、标注、使用环节有问题；某头部厂商把标注外包出去，人员资质与培训全交给供应商，自己不清楚也不管理",
+      "200 余款 AI 服务未落实网络安全等级保护制度，没有等保测评、定级、备案证明；另有隐私协议与实际不符、未告知采集范围、未单独取得授权",
+      "官方定性：调用模型向公众提供服务，自身即为服务提供者，须独立登记与安全评估；备案是准入程序，不是安全证明",
+      "留白：未公布受检企业总数、被点名厂商与后续处置结果，也未说明是否已立案或处罚",
+    ],
+    org: "公安部网安局",
+    category: "安全对齐",
+    date: "2026-12-06",
+    heat: 80,
+    authority: "verified",
+    precision: "exact",
+    sourceName:
+      "中新经纬《公安部网安局：「底层模型已备案」不是应用层的免责牌》（2026-12-06 12:22，全文转载公安部网安局微信公众号当日发文，非官网公告页）",
+    sourceUrl: "https://www.jwview.com/jingwei/html/12-06/699679.shtml",
+    refs: [
+      {
+        name: "联合早报《中国公安部网安局：逾六成受检企业 AI 训练数据存在合规问题》（2026-12-06 16:23）",
+        url: "https://www.zaobao.com/news/china/story20261206-10113079",
+      },
+      {
+        name: "财联社《公安部网安局：生成式人工智能安全 需要我们共同维护》（2026-12-06 12:15）",
+        url: "https://www.chinastarmarket.cn/detail/2553993",
+      },
+      {
+        name: "每日经济新闻《公安部网安局：生成式人工智能安全，需要我们共同维护》（2026-12-06）",
+        url: "https://www.nbd.com.cn/articles/2026-12-06/4671073.html",
+      },
+    ],
+    article: "/blog/2026-12-06-blame-the-model.html",
+  },
   {
     id: "openai-anthropic-crypto-weakness-1205",
     title: "OpenAI 和 Anthropic 联名：模型找到了互联网加密的数学弱点",
