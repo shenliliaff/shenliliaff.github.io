@@ -13,6 +13,11 @@ export interface BlogPost {
 /** 全部文章，按日期降序（最新在最前） */
 export const blogPosts: BlogPost[] = [
   {
+    title: "45 秒一条，54 块钱：阿里开始按秒卖视频",
+    date: "2026-12-08",
+    url: "/blog/2026-12-08-happywan-price-per-second.html",
+  },
+  {
     title: "三个 AI 巨头签了字：你的助手要开始互相递纸条",
     date: "2026-12-08",
     url: "/blog/2026-12-08-agents-pass-notes.html",
