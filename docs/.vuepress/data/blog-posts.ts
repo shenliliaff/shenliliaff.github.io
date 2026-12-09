@@ -13,6 +13,16 @@ export interface BlogPost {
 /** 全部文章，按日期降序（最新在最前） */
 export const blogPosts: BlogPost[] = [
   {
+    title: "他说 AI 解了八道数学难题，一份证明都没给",
+    date: "2026-12-09",
+    url: "/blog/2026-12-09-41-files-no-proof.html",
+  },
+  {
+    title: "剪映里多了个阿里模型，比字节自家的便宜三倍",
+    date: "2026-12-09",
+    url: "/blog/2026-12-09-jianying-alibaba-model.html",
+  },
+  {
     title: "45 秒一条，54 块钱：阿里开始按秒卖视频",
     date: "2026-12-08",
     url: "/blog/2026-12-08-happywan-price-per-second.html",
