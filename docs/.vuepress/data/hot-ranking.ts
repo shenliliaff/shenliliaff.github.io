@@ -60,10 +60,180 @@ export interface HotItem {
   article?: string;
 }
 
-export const hotRankingUpdatedAt = "2026-12-08";
+export const hotRankingUpdatedAt = "2026-12-09";
 
 /** 榜单数据：组件按 date 降序（最新在上）渲染，同日按 heat 降序 */
 export const hotRanking: HotItem[] = [
+  {
+    id: "nvidia-10q-directors-hesitate-1208",
+    title: "英伟达 10-Q 到期日：财务团队赶工，部分董事想再拖",
+    summary:
+      "2026 年 12 月 8 日，多家媒体援引知情人士报道英伟达补交 10-Q 的进展：Semafor 称财务团队仍在加紧编制，预计美东时间 12-09（周三）敲定递交；路透社称部分董事会成员不愿赶在监管截止日前仓促提交，希望多花时间把财务报告与内部控制的问题解决清楚；彭博社旗下智通财经称变更范围尚不明确，可能包括扩大风险因素与内控披露、重新分类与 Megaspeed 相关的收入。英伟达已于 12-04 递交 NT 10-Q（Form 12b-25），依 SEC 规则可获 5 天延期，截止日即为 12-09，系 2006 年 9 月以来首次逾期；若逾期未交，公司在融资与股份回购上可能受限，其 9 月宣布的 1500 亿美元新增回购授权首当其冲。市场方面，英伟达 12-07 收 130.87 美元、跌 5.72%，四个交易日市值蒸发逾 6200 亿美元（约 4.17 万亿元人民币），12-08 收跌不足 1%、为五连跌；黄仁勋定于 12-10 出席美国众议院情报委员会涉密听证会。",
+    keyPoints: [
+      "12-04 已递交 NT 10-Q，依 Form 12b-25 获 5 天延期，补交截止日为美东 12-09，系 2006-09 以来首次逾期",
+      "Semafor 引述知情人士称财务团队预计 12-09 敲定提交；路透社称部分董事不愿赶工，主张先解决财报与内控问题",
+      "变更范围可能含扩大风险因素与内控披露、重新分类与 Megaspeed 相关的收入",
+      "若逾期，融资与股份回购可能受限，9 月宣布的 1500 亿美元新增回购授权直接受影响",
+      "12-07 收 130.87 美元跌 5.72%，四日市值蒸发逾 6200 亿美元；12-08 收跌不足 1%、五连跌；黄仁勋 12-10 出席众院情报委员会涉密听证",
+    ],
+    org: "英伟达",
+    category: "行业动态",
+    date: "2026-12-08",
+    heat: 92,
+    authority: "verified",
+    precision: "exact",
+    sourceName: "财联社《当美联储决议撞上英伟达冲刺10-Q》（2026-12-08，引述 Semafor 与公开披露）",
+    sourceUrl: "https://www.cls.cn/detail/2556000",
+    refs: [
+      {
+        name: "智通财经／腾讯新闻《10-Q 文件拟周三提交但部分董事持谨慎态度》（2026-12-08）",
+        url: "https://news.qq.com/rain/a/20261208A0D5R000",
+      },
+      {
+        name: "中国新闻网《英伟达股东就黄仁勋复职起诉董事会，市值4天蒸发超4万亿人民币》（2026-12-08）",
+        url: "https://www.chinanews.com.cn/gj/2026/12-08/10744752.shtml",
+      },
+    ],
+  },
+  {
+    id: "claude-abc-conjecture-claim-1208",
+    title: "Anthropic 数学家称用 Claude 一次攻下 abc 等八类数论难题，只放出 41 份「只有题目」的文件",
+    summary:
+      "2026 年 12 月 8 日北京时间早间，Anthropic 数学家 Levent Alpöge 在 X 发帖称，他与一位暂时匿名的同事「极其重度地」使用 Claude，一次性取得八类数论结果，排头的是困扰数学界四十余年的 abc 猜想（数域上的一致版与一阶最优版，以及 Szpiro 猜想）。清单还包括有效版 Roth 定理、有效版 Mordell 猜想、Vojta 与 Bombieri–Lang 猜想、混合志村簇上的有效 Zilber–Pink 猜想、「绝对 shtuki」的一个候选定义、扩展黎曼猜想与 Artin、Dedekind 猜想的新证明，以及 Skolem 问题可判定性等推论。但他公开的只有一个压缩包：41 个 Lean 文件、共 7424 行，全部只写定理陈述，证明位置一律是 sorry 占位符（Lean 中表示证明缺失），核心的「那个正确的定义」没有公开。Alpöge 称完整证明很快公布，并承认包里还混着一些垃圾代码。外界之所以认真对待，是因为他 11-20 公布的黎曼猜想与广义黎曼猜想形式化约 1700 万行，次日经 Lean FRO 与 Mathlib 社区联合声明确认可编译并通过内核检验。截至抓取，这批新结果仍属未经同行评议与独立验证的个人声明。",
+    keyPoints: [
+      "12-08 北京时间早间 Alpöge 在 X 公布：与一位匿名同事重度使用 Claude，一次做出八类数论结果，排头是 abc 猜想",
+      "清单含数域上一致版与一阶最优版 abc、Szpiro、有效版 Roth 与 Mordell、Vojta、有效 Zilber–Pink、ERH/Artin/Dedekind 新证明",
+      "公开材料仅 41 个 Lean 文件、7424 行，全是定理陈述，证明位置一律 sorry 占位，核心新定义未公开",
+      "他 11-20 的黎曼猜想形式化约 1700 万行，次日经 Lean FRO 与 Mathlib 社区联合声明确认通过编译与内核检验",
+      "仍是未经同行评议的个人声明：雷丁大学 Chris Daw 称「若正确将是数论史上最非凡的发展之一」，格拉斯哥 Alex Bartel 则说这给的是信息不是知识",
+    ],
+    org: "Anthropic（Levent Alpöge）",
+    category: "学术公益",
+    date: "2026-12-08",
+    heat: 90,
+    authority: "verified",
+    precision: "exact",
+    sourceName: "智东西／新浪财经《Claude再封神！攻破19个数学500大未解难题》（2026-12-08，附原始文件包与推文链接）",
+    sourceUrl: "https://finance.sina.com.cn/roll/2026-12-08/doc-inkcmqtk6022345.shtml",
+    refs: [
+      {
+        name: "Alpöge 公开的定理陈述包（仅陈述、无证明）",
+        url: "http://alpo.ge/statements_only.tar.gz",
+      },
+      {
+        name: "New Scientist 报道（经 ScienceX 转载，含 Chris Daw、Alexei Skorobogatov、Alex Bartel 评价）",
+        url: "https://news.sciencex.in/mathematician-reports-eight-career-defining-ai-assisted-solutions",
+      },
+    ],
+    article: "/blog/2026-12-09-41-files-no-proof.html",
+  },
+  {
+    id: "byte-inc-org-restructure-1208",
+    title: "字节调整组织架构：梁汝波兼任大模型部门负责人",
+    summary:
+      "2026 年 12 月 8 日，界面新闻获悉字节跳动完成新一轮组织架构调整，主线是「产品与技术职能化」：信息平台业务方面，把抖音、TikTok、头条、番茄小说、红果短剧等平台的产品战略、研发、算法团队整合到一起，分别由支颖、梁宇明、刘作涛负责；AI 业务方面，由公司 CEO 梁汝波兼任大模型部门负责人，「创造力服务平台」负责人谭待向梁汝波汇报。梁汝波在全员邮件中称，职能化是字节一贯的组织模式，过去几年因业务扩张与应对复杂外部挑战在组织上做过折中，部分业务线偏事业部制运营；随着新一代技术浪潮到来，需要重新加强产品技术的职能化，以「提升计算换智能的效率」。字节未就此次调整对外发布公告。此前 12-02 已有报道称剪映系完成整体调整：剪映、CapCut、即梦、Dreamina、醒图交由支颖负责，支持即梦的模型算法团队改向 Seedance 负责人曾妍汇报，原剪映负责人张楠转任内部顾问。",
+    keyPoints: [
+      "12-08 界面新闻获悉，字节完成新一轮组织架构调整，主线是「产品与技术职能化」",
+      "抖音、TikTok、头条、番茄小说、红果短剧的产品战略、研发、算法团队整合，分别由支颖、梁宇明、刘作涛负责",
+      "AI 业务由 CEO 梁汝波亲自兼任大模型部门负责人，「创造力服务平台」负责人谭待向梁汝波汇报",
+      "梁汝波在全员邮件称职能化是字节一贯的组织模式，过去几年因业务扩张与外部挑战做过折中，部分业务线偏事业部制",
+      "此前 12-02 已报道剪映系整体交由支颖负责、支持即梦的模型算法团队改向曾妍汇报；字节未就此轮调整发公告",
+    ],
+    org: "字节跳动",
+    category: "行业动态",
+    date: "2026-12-08",
+    heat: 88,
+    authority: "verified",
+    precision: "exact",
+    sourceName: "界面新闻《字节跳动组织架构调整》（2026-12-08，引述全员邮件内容）",
+    sourceUrl: "https://www.jiemian.com/article/15424066.html",
+    refs: [
+      {
+        name: "每日经济新闻早参《梁汝波亲自挂帅大模型！字节跳动，组织架构调整》（2026-12-09）",
+        url: "https://www.nbd.com.cn/articles/2026-12-09/4673314.html",
+      },
+      {
+        name: "新华财经早报（2026-12-09，同期确认调整内容）",
+        url: "https://finance.sina.com.cn/jjxw/2026-12-09/doc-inkcnsey2501270.shtml",
+      },
+    ],
+  },
+  {
+    id: "anthropic-bans-cryptanalysis-1208",
+    title: "Anthropic 改使用政策：即日起禁止用 Claude 开发破解加密的方法",
+    summary:
+      "美东时间 2026 年 12 月 8 日，Anthropic 在官网更新使用政策与网络防护措施：即日起禁止使用 Claude 开发新的或改进现有的、破解广泛部署加密系统的方法，也禁止用它求解这些加密安全性所依赖的数学问题。新护栏已在 Claude Opus 5.5、Fable 5.2 与 Mythos 5.2 上线，官方预计影响不到 Opus 会话的 0.006%。覆盖范围包括针对现行标准算法、其后量子替代方案以及安全通信协议设计的攻击研究，适用于所有客户，含能接触未公开前沿模型的 Cyber Verification Program。官方同时承认会误伤：设计新密码学、以及与密码学交叉的数学研究（如数论、计算复杂性理论）可能被拦或误判，可通过 Claude Code 的 /feedback 上报。官方强调不限制给应用加密、开发非密码学量子算法、修密码代码漏洞、更换过时加密套件等防御性工作。首席架构师 Sam McCandlish 称，AI 在数学与密码学上的能力提升很快，防护措施必须同步进步。",
+    keyPoints: [
+      "12-08（美东）更新使用政策：禁止用 Claude 开发新的或改进现有的破解广泛使用加密的方法，及求解其安全所依赖的数学问题",
+      "护栏已在 Opus 5.5、Fable 5.2、Mythos 5.2 上线，官方预计影响不到 Opus 会话的 0.006%",
+      "覆盖现行标准算法、其后量子替代方案与安全通信协议设计，适用所有客户，含 Cyber Verification Program",
+      "官方承认会误伤：设计新密码学、交叉的数论与计算复杂性研究可能被拦，误判可用 /feedback 上报",
+      "不限制给应用加密、开发非密码学量子算法、修密码代码漏洞与更换过时加密套件；首席架构师 McCandlish 称护栏必须随能力同步进步",
+    ],
+    org: "Anthropic",
+    category: "安全对齐",
+    date: "2026-12-08",
+    heat: 86,
+    authority: "official",
+    precision: "exact",
+    sourceName: "Claude 官方更新日志《Updates to our Usage Policy and cyber safeguards for cryptanalysis》",
+    sourceUrl: "https://claude.com/changelog/cyber-safeguards-cryptanalysis",
+    refs: [
+      {
+        name: "财联社《Anthropic官宣：即日起禁止所有用户使用Claude破解加密技术》（2026-12-09）",
+        url: "https://news.qq.com/rain/a/20261209A054C800",
+      },
+    ],
+  },
+  {
+    id: "bytedance-apps-add-alibaba-happywan-1208",
+    title: "剪映、即梦、CapCut 同步上架阿里 HappyWan，1080P 价比 Seedance 2.5 便宜约三分之二",
+    summary:
+      "2026 年 12 月 8 日，字节旗下即梦的画布上多了一个模型选项 HappyWan；同一时间，剪映、CapCut、Dreamina AI 等字节系创作工具也同步上架了这款阿里当日凌晨发布的新视频模型。价格是直接原因：HappyWan 1080P 的 API 报价为每秒 1.2 元，火山引擎公开价目示例中 Seedance 2.5 的 1080P 为每秒 3.74 元，相差三倍多。这一动作的伏笔在 12-02：字节把剪映系整体调整，模型算法团队改向 Seedance 负责人曾妍汇报，应用连同剪映、CapCut 交给 TikTok 负责人支颖，即梦不再自研模型、只做工具与调度，「用谁的模型由效果决定，不由血缘决定」。压力来自两头：一头是 LibTV 这类没有自研模型、靠低价采购抢用户的平台（Seedance 2.0 时期曾推出 3.9 折会员、折后低至 0.35 元/秒），另一头是 12-01 广电总局部署微短剧专项治理后上新量收缩、制作方第一个压的就是模型采购成本。Seedance 仍握有国内短剧漫剧的主要份额，也是火山引擎 MaaS 的收入主力。",
+    keyPoints: [
+      "12-08，即梦、剪映、CapCut、Dreamina AI 同步上架阿里当日凌晨发布的 HappyWan",
+      "HappyWan 1080P API 每秒 1.2 元，火山引擎价目示例中 Seedance 2.5 1080P 为每秒 3.74 元，相差三倍多",
+      "伏笔在 12-02 的剪映系调整：应用与模型分家，即梦不再自研、只做工具与调度，「用谁的模型由效果决定」",
+      "Seedance 仍是国内短剧漫剧主要供给（DataEye 估 2026 上半年占 AI 剧大模型预估年收入 69%），也是火山引擎 MaaS 收入主力、2026 年目标 150 亿元",
+      "社交平台流传火山引擎要求部分客户不首发、不宣发 HappyWan，否则影响 Seedance 3.0 首发权；该说法出自自媒体，火山引擎未回应",
+    ],
+    org: "字节跳动 / 阿里巴巴",
+    category: "行业动态",
+    date: "2026-12-08",
+    heat: 84,
+    authority: "verified",
+    precision: "exact",
+    sourceName: "虎嗅／大橘财经《字节系应用集体上线阿里新模型，价格战卷到「每秒3毛」》（2026-12-08 22:58）",
+    sourceUrl: "https://www.huxiu.com/article/4911964.html",
+    article: "/blog/2026-12-09-jianying-alibaba-model.html",
+  },
+  {
+    id: "google-nano-banana-3-1208",
+    title: "谷歌发布 Nano Banana 3：能拆图层、按色号改色、一键抠成透明背景",
+    summary:
+      "2026 年 12 月 8 日，谷歌发布新一代图像模型 Nano Banana 3，称其为「最精确的图像模型」，并同步重做了 Gemini 里的整套图像创作与编辑体验。核心变化是把「整张重画」变成「只改一处」：模型能识别画面中的独立对象及其空间关系，用户点选、涂抹或用文字指定后，只编辑目标对象，画面其余部分保持不变；也能把一张平面图拆成背景、主体、文字等独立图层，并自动补全被遮挡的区域。其他新增包括按十六进制色号精确改色、按字体名替换文字样式、直接生成透明背景的贴纸与图标、导出可编辑的矢量 SVG、用蒙版做像素级编辑，以及最高放大至 8K。它已在 Gemini 应用、Google 搜索与 Gemini Notebook 上线，18 岁以上 Gemini 用户均可用，张数上限按订阅档位不同；产出带 SynthID 隐形水印与 C2PA 内容凭证。官方未公布跑分，这一轮的卖点是控制力，不是价格。",
+    keyPoints: [
+      "12-08 谷歌发布 Nano Banana 3，称其为「最精确的图像模型」，已上线 Gemini 应用、Google 搜索与 Gemini Notebook",
+      "能识别画面中的独立对象与空间关系，点选或涂抹后只改目标对象，其余部分保持不变",
+      "可把平面图拆成背景、主体、文字等独立图层，自动补全被遮挡区域；支持透明背景、矢量 SVG 与蒙版像素级编辑",
+      "新增按十六进制色号改色、按字体名替换文字、自定义风格标签（@风格名）跨图复用，最高放大至 8K",
+      "18 岁以上 Gemini 用户均可用、张数上限按订阅档位；产出带 SynthID 隐形水印与 C2PA 内容凭证，官方未公布跑分",
+    ],
+    org: "Google",
+    category: "模型发布",
+    date: "2026-12-08",
+    heat: 76,
+    authority: "official",
+    precision: "exact",
+    sourceName: "Google 官方博客《Nano Banana 3 brings precise creative control to your images》",
+    sourceUrl: "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+    refs: [
+      {
+        name: "Google 官方博客《Introducing Nano Banana 3 and a fresh new image experience in Gemini》",
+        url: "https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app/",
+      },
+    ],
+  },
   {
     id: "alibaba-happywan-video-model-1208",
     title: "阿里发布 HappyWan：45 秒一条直出，API 按秒卖 0.3 至 1.2 元",
