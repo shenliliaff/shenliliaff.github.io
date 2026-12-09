@@ -65,6 +65,38 @@ export const hotRankingUpdatedAt = "2026-12-09";
 /** 榜单数据：组件按 date 降序（最新在上）渲染，同日按 heat 降序 */
 export const hotRanking: HotItem[] = [
   {
+    id: "luchen-tech-b-plus-71yi-1209",
+    title: "潞晨科技完成 B+ 轮融资，投后估值 71 亿元，OPPO 入局",
+    summary:
+      "2026 年 12 月 9 日，北京 AI 基础设施公司潞晨科技（HPC-AI Tech）宣布完成 B+ 轮融资，投后估值 71 亿元，本轮共 11 家机构参与，产业投资方包括 OPPO、光环新网、中文在线。潞晨成立于 2021 年，是开源分布式训练框架 Colossal-AI 与视频生成模型 Open-Sora 的开发主体，业务围绕大模型的训练、微调、部署展开，并提供推理加速、私有化部署与运维服务；融资后将重点建设基于国产芯片的 AI 基础设施，公司自述定位为「模型工厂 + Token 工厂」。创始人尤洋表示，国产芯片的潜力需要系统软件来释放，潞晨将专注让国产算力高效、稳定地生产 Token，并帮助客户构建私有模型。其潞晨云平台已接入智谱 GLM、Kimi、DeepSeek、阿里 Qwen 等模型，兼容 OpenAI 与 Anthropic 接口标准，热门新模型最快可在发布后 24 小时内上线 API。据公司此前披露，单日 Token 产量最高已接近万亿。此轮融资被业内视为「国产算力 + AI 基础设施」赛道升温的信号，OPPO 等终端厂商入局上游算力供应，意在产业链卡位。",
+    keyPoints: [
+      "12-09 潞晨科技宣布完成 B+ 轮融资，投后估值 71 亿元，共 11 家机构参与",
+      "产业投资方包括 OPPO、光环新网、中文在线；融资后重点建设基于国产芯片的 AI 基础设施",
+      "潞晨是开源训练框架 Colossal-AI 与视频生成模型 Open-Sora 的开发主体，定位「模型工厂 + Token 工厂」",
+      "创始人尤洋称国产芯片潜力需靠系统软件释放，此前披露单日 Token 产量最高接近万亿",
+      "潞晨云已接入智谱、Kimi、DeepSeek、Qwen 等模型，兼容 OpenAI 与 Anthropic 接口标准",
+    ],
+    org: "潞晨科技",
+    category: "行业动态",
+    date: "2026-12-09",
+    heat: 78,
+    authority: "verified",
+    precision: "exact",
+    sourceName: "动点科技《大模型基础设施公司潞晨科技完成融资，估值71亿元》（2026-12-09 11:55）",
+    sourceUrl: "https://cn.technode.com/post/2026-12-09/hpc-ai-tech-funding-valuation-seven-billion-yuan",
+    refs: [
+      {
+        name: "新浪财经《潞晨科技完成新一轮融资，估值超70亿元》（2026-12-09）",
+        url: "https://finance.sina.com.cn/tech/roll/2026-12-09/doc-inkcnwnw2479449.shtml",
+      },
+      {
+        name: "大河财立方《潞晨科技完成新一轮融资 投后估值71亿元》（2026-12-09）",
+        url: "https://www.dahecube.com/article/295283.html",
+      },
+    ],
+    article: "/blog/2026-12-09-luchen-71yi-valuation.html",
+  },
+  {
     id: "nvidia-10q-directors-hesitate-1208",
     title: "英伟达 10-Q 到期日：财务团队赶工，部分董事想再拖",
     summary:
