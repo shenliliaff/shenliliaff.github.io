@@ -13,6 +13,11 @@ export interface BlogPost {
 /** 全部文章，按日期降序（最新在最前） */
 export const blogPosts: BlogPost[] = [
   {
+    title: "小米2799元的眼镜，一直睁着眼",
+    date: "2026-12-10",
+    url: "/blog/2026-12-10-ai-glasses-always-watching.html",
+  },
+  {
     title: "卖算力的公司值 71 亿，OPPO 也来凑了一脚",
     date: "2026-12-09",
     url: "/blog/2026-12-09-luchen-71yi-valuation.html",

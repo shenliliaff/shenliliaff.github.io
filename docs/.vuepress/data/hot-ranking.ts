@@ -98,6 +98,7 @@ export const hotRanking: HotItem[] = [
         url: "https://news.qq.com/rain/a/20261210A06V6X00",
       },
     ],
+    article: "/blog/2026-12-10-ai-glasses-always-watching.html",
   },
   {
     id: "deepseek-ipo-250-billion-1210",
