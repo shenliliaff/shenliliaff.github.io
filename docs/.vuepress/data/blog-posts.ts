@@ -13,6 +13,11 @@ export interface BlogPost {
 /** 全部文章，按日期降序（最新在最前） */
 export const blogPosts: BlogPost[] = [
   {
+    title: "MiniMax把最强的AI锁起来，只给信得过的人用",
+    date: "2026-12-11",
+    url: "/blog/2026-12-11-mim-locked-away.html",
+  },
+  {
     title: "骗子用AI装局长，警察就用AI装了同一个局长",
     date: "2026-12-11",
     url: "/blog/2026-12-11-ai-cloned-the-police.html",
