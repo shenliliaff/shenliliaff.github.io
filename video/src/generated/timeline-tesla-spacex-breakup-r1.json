@@ -1,0 +1,95 @@
+{
+  "title": "马斯克两家公司谈崩了\n特斯拉一天跌一成",
+  "date": "12.08",
+  "voice": "zh-CN-XiaoxiaoNeural",
+  "fps": 30,
+  "audio": "media/clips-tesla-spacex-breakup/r1/narration.mp3",
+  "audioDurationSeconds": 47.909,
+  "durationInFrames": 1447,
+  "captions": [
+    {
+      "text": "马斯克的两家公司，合并谈崩了。",
+      "startMs": 190,
+      "endMs": 3163,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "特斯拉，一天就跌掉一成。",
+      "startMs": 3443,
+      "endMs": 5885,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "一个同时管两家的人，让两个委员会，替自己跟自己谈价。",
+      "startMs": 6165,
+      "endMs": 11237,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "卡住的就一句话：谁更值钱，没谈拢。",
+      "startMs": 11367,
+      "endMs": 14992,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "消息一出来，特斯拉盘中一度跌了十二个点。",
+      "startMs": 15312,
+      "endMs": 19070,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "过去七个礼拜涨上去的那部分，是马老板帝国的想象。",
+      "startMs": 19200,
+      "endMs": 23553,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "想象一抽走，价格就跟着掉。",
+      "startMs": 23683,
+      "endMs": 26394,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "对车主来说，车还是那台车，充电桩还是那些桩。",
+      "startMs": 26674,
+      "endMs": 31565,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "真正变的是，以后的钱往哪花。",
+      "startMs": 31865,
+      "endMs": 34656,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "继续降价卖车，还是砸钱造机器人，决定你五年后那台车。",
+      "startMs": 34936,
+      "endMs": 40223,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "一个说过好主意的人，最后选了不。",
+      "startMs": 40353,
+      "endMs": 43382,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "你觉得，特斯拉和太空公司，谁更值钱。",
+      "startMs": 43662,
+      "endMs": 47650,
+      "timestampMs": null,
+      "confidence": null
+    }
+  ]
+}

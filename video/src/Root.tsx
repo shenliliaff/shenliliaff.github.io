@@ -15,6 +15,12 @@ import timelineApple from "./generated/timeline-openai-countersues-apple-r2.json
 import timelineCheapApiScam from "./generated/timeline-cheap-api-scam-r1.json";
 import timelineZhongnanshanAiClone from "./generated/timeline-zhongnanshan-ai-clone-r1.json";
 import timelineTencentQuota from "./generated/timeline-tencent-ai-quota-apology-r1.json";
+import timelineFifteenMinutes from "./generated/timeline-fifteen-minutes-to-a-human-r1.json";
+import timelineTeslaSpacexBreakup from "./generated/timeline-tesla-spacex-breakup-r1.json";
+import timelineJianyingAlibabaModel from "./generated/timeline-jianying-alibaba-model-r1.json";
+import timelineHappywanPricePerSecond from "./generated/timeline-happywan-price-per-second-r1.json";
+import timelineLuchen71yiValuation from "./generated/timeline-luchen-71yi-valuation-r1.json";
+import timelineAiClonedThePolice from "./generated/timeline-ai-cloned-the-police-r1.json";
 import { CongressVideo, CongressCover } from "./CongressVideo";
 import { IronVideo, IronCover } from "./IronVideo";
 import { IronVideoV2, IronCoverV2 } from "./IronVideoV2";
@@ -22,6 +28,366 @@ import { IronVideoV2, IronCoverV2 } from "./IronVideoV2";
 export const RemotionRoot: React.FC = () => {
   return (
     <>
+      <Composition
+        id="XhsAiClonedThePolice"
+        component={XhsVideo}
+        durationInFrames={timelineAiClonedThePolice.durationInFrames}
+        fps={timelineAiClonedThePolice.fps}
+        width={1080}
+        height={1920}
+        defaultProps={{
+          title: timelineAiClonedThePolice.title,
+          date: timelineAiClonedThePolice.date,
+          tag: "反诈 · 画面示意",
+          audioSrc: timelineAiClonedThePolice.audio,
+          bgmSrc: "media/clips-ai-cloned-the-police/r1/score.mp3",
+          captions: timelineAiClonedThePolice.captions,
+          clips: [
+            {
+              src: "media/clips-ai-cloned-the-police/r1/c1-confused-elderly.mp4",
+              frames: 400,
+              startFrom: 0,
+              focal: "50% 45%",
+              playbackRate: 1,
+              motion: "push",
+              cutStyle: "dissolve",
+            },
+            {
+              src: "media/clips-ai-cloned-the-police/r1/c2-apartment-phone.mp4",
+              frames: 320,
+              startFrom: 0,
+              focal: "50% 50%",
+              playbackRate: 1,
+              motion: "pull",
+              cutStyle: "push-in",
+            },
+            {
+              src: "media/clips-ai-cloned-the-police/r1/c3-police-call.mp4",
+              frames: 300,
+              startFrom: 0,
+              focal: "50% 45%",
+              playbackRate: 1,
+              motion: "pan-left",
+              cutStyle: "slide-left",
+            },
+            {
+              src: "media/clips-ai-cloned-the-police/r1/c4-parcel.mp4",
+              frames: 249,
+              startFrom: 10,
+              focal: "50% 50%",
+              playbackRate: 1,
+              motion: "push",
+              cutStyle: "dip-black",
+            },
+          ],
+          statCards: {
+            2: { big: "200元", label: "先交的订金" },
+            7: { big: "2万多", label: "快递员拦下的到付件" },
+            8: { big: "4.7万条", label: "清理的冒用名人AI内容" },
+          },
+          quoteIdx: timelineAiClonedThePolice.captions.length - 1,
+        }}
+      />
+      <Composition
+        id="XhsLuchen71yiValuation"
+        component={XhsVideo}
+        durationInFrames={timelineLuchen71yiValuation.durationInFrames}
+        fps={timelineLuchen71yiValuation.fps}
+        width={1080}
+        height={1920}
+        defaultProps={{
+          title: timelineLuchen71yiValuation.title,
+          date: timelineLuchen71yiValuation.date,
+          tag: "人工智能 · 画面示意",
+          audioSrc: timelineLuchen71yiValuation.audio,
+          bgmSrc: "media/clips-luchen-71yi-valuation/r1/score.mp3",
+          captions: timelineLuchen71yiValuation.captions,
+          clips: [
+            {
+              src: "media/clips-luchen-71yi-valuation/r1/merged-30.mp4",
+              frames: 341,
+              startFrom: 0,
+              focal: "50% 50%",
+              playbackRate: 1,
+              motion: "push",
+              cutStyle: "dissolve",
+            },
+            {
+              src: "media/clips-luchen-71yi-valuation/r1/merged-30.mp4",
+              frames: 341,
+              startFrom: 421,
+              focal: "50% 50%",
+              playbackRate: 1,
+              motion: "pull",
+              cutStyle: "push-in",
+            },
+            {
+              src: "media/clips-luchen-71yi-valuation/r1/merged-30.mp4",
+              frames: 341,
+              startFrom: 842,
+              focal: "50% 50%",
+              playbackRate: 1,
+              motion: "pan-left",
+              cutStyle: "slide-left",
+            },
+            {
+              src: "media/clips-luchen-71yi-valuation/r1/merged-30.mp4",
+              frames: 341,
+              startFrom: 1263,
+              focal: "50% 50%",
+              playbackRate: 1,
+              motion: "push",
+              cutStyle: "dissolve",
+            },
+            {
+              src: "media/clips-luchen-71yi-valuation/r1/merged-30.mp4",
+              frames: 341,
+              startFrom: 1684,
+              focal: "50% 50%",
+              playbackRate: 1,
+              motion: "pull",
+              cutStyle: "dip-black",
+            },
+          ],
+          statCards: {
+            0: { big: "71亿", label: "潞晨科技 · 投后估值" },
+            3: { big: "11家", label: "B+ 轮融资 · 机构" },
+            9: { big: "万亿", label: "单日最高 Token 产出" },
+          },
+          quoteIdx: timelineLuchen71yiValuation.captions.length - 1,
+        }}
+      />
+      <Composition
+        id="XhsJianyingAlibabaModel"
+        component={XhsVideo}
+        durationInFrames={timelineJianyingAlibabaModel.durationInFrames}
+        fps={timelineJianyingAlibabaModel.fps}
+        width={1080}
+        height={1920}
+        defaultProps={{
+          title: timelineJianyingAlibabaModel.title,
+          date: timelineJianyingAlibabaModel.date,
+          tag: "科技 · 画面示意",
+          audioSrc: timelineJianyingAlibabaModel.audio,
+          bgmSrc: "media/clips-jianying-alibaba-model/r1/score.mp3",
+          captions: timelineJianyingAlibabaModel.captions,
+          clips: [
+            {
+              src: "media/clips-jianying-alibaba-model/r1/k04-editing-workstation.mp4",
+              frames: 555,
+              focal: "50% 50%",
+              playbackRate: 0.9,
+              motion: "push",
+              cutStyle: "dissolve",
+            },
+            {
+              src: "media/clips-jianying-alibaba-model/r1/k05-female-editor.mp4",
+              frames: 440,
+              focal: "50% 50%",
+              playbackRate: 0.9,
+              motion: "pan-left",
+              cutStyle: "slide-left",
+            },
+            {
+              src: "media/clips-jianying-alibaba-model/r1/k01-cursor-editing.mp4",
+              frames: 280,
+              focal: "50% 50%",
+              playbackRate: 0.9,
+              motion: "pull",
+              cutStyle: "push-in",
+            },
+            {
+              src: "media/clips-jianying-alibaba-model/r1/k03-color-correction.mp4",
+              frames: 115,
+              focal: "50% 50%",
+              playbackRate: 0.9,
+              motion: "push",
+              cutStyle: "dip-black",
+            },
+          ],
+          statCards: {
+            1: { big: "3.74", label: "字节自家 元/秒" },
+            3: { big: "54", label: "阿里 元/45秒" },
+            8: { big: "3倍", label: "价格差" },
+          },
+          quoteIdx: timelineJianyingAlibabaModel.captions.length - 1,
+        }}
+      />
+      <Composition
+        id="XhsHappywanPricePerSecond"
+        component={XhsVideo}
+        durationInFrames={timelineHappywanPricePerSecond.durationInFrames}
+        fps={timelineHappywanPricePerSecond.fps}
+        width={1080}
+        height={1920}
+        defaultProps={{
+          title: timelineHappywanPricePerSecond.title,
+          date: timelineHappywanPricePerSecond.date,
+          tag: "人工智能 · 画面示意",
+          audioSrc: timelineHappywanPricePerSecond.audio,
+          bgmSrc: "media/clips-happywan-price-per-second/r1/score.mp3",
+          captions: timelineHappywanPricePerSecond.captions,
+          clips: [
+            {
+              src: "media/clips-happywan-price-per-second/r1/k01-clapperboard.mp4",
+              frames: 400,
+              focal: "50% 50%",
+              playbackRate: 0.9,
+              motion: "push",
+              cutStyle: "dissolve",
+            },
+            {
+              src: "media/clips-happywan-price-per-second/r1/k02-money-machine.mp4",
+              frames: 360,
+              focal: "50% 50%",
+              playbackRate: 0.9,
+              motion: "pan-left",
+              cutStyle: "slide-left",
+            },
+            {
+              src: "media/clips-happywan-price-per-second/r1/k03-camera-talk.mp4",
+              frames: 380,
+              focal: "50% 50%",
+              playbackRate: 1,
+              motion: "pull",
+              cutStyle: "push-in",
+            },
+            {
+              src: "media/clips-happywan-price-per-second/r1/k04-camera-lens.mp4",
+              frames: 290,
+              focal: "50% 50%",
+              playbackRate: 0.9,
+              motion: "push",
+              cutStyle: "dissolve",
+            },
+            {
+              src: "media/clips-happywan-price-per-second/r1/k05-vlogger.mp4",
+              frames: 285,
+              focal: "50% 50%",
+              playbackRate: 0.9,
+              motion: "pan-right",
+              cutStyle: "dip-black",
+            },
+          ],
+          statCards: {
+            0: { big: "54", label: "元 · 一条45秒1080P视频" },
+            2: { big: "1.2", label: "元/秒 · 1080P 官方价" },
+            5: { big: "70组", label: "参考素材 · 图50 视频10 音频10" },
+            9: { big: "10条", label: "先出十条，再挑一条" },
+          },
+          quoteIdx: timelineHappywanPricePerSecond.captions.length - 1,
+        }}
+      />
+      <Composition
+        id="XhsTeslaSpacexBreakup"
+        component={XhsVideo}
+        durationInFrames={timelineTeslaSpacexBreakup.durationInFrames}
+        fps={timelineTeslaSpacexBreakup.fps}
+        width={1080}
+        height={1920}
+        defaultProps={{
+          title: timelineTeslaSpacexBreakup.title,
+          date: timelineTeslaSpacexBreakup.date,
+          tag: "商业 · 画面示意",
+          audioSrc: timelineTeslaSpacexBreakup.audio,
+          bgmSrc: "media/clips-tesla-spacex-breakup/r1/score.mp3",
+          captions: timelineTeslaSpacexBreakup.captions,
+          clips: [
+            {
+              src: "media/clips-tesla-spacex-breakup/r1/k01-electric-charging.mp4",
+              frames: 400,
+              focal: "50% 50%",
+              playbackRate: 1,
+              motion: "push",
+              cutStyle: "dissolve",
+            },
+            {
+              src: "media/clips-tesla-spacex-breakup/r1/k02-rocket-plume.mp4",
+              frames: 330,
+              focal: "50% 50%",
+              playbackRate: 1,
+              motion: "pull",
+              cutStyle: "push-in",
+            },
+            {
+              src: "media/clips-tesla-spacex-breakup/r1/k04-exec-meeting.mp4",
+              frames: 350,
+              focal: "50% 50%",
+              playbackRate: 1,
+              motion: "pan-left",
+              cutStyle: "slide-left",
+            },
+            {
+              src: "media/clips-tesla-spacex-breakup/r1/k03-stock-trend.mp4",
+              frames: 367,
+              focal: "50% 50%",
+              playbackRate: 1,
+              motion: "push",
+              cutStyle: "dip-black",
+            },
+          ],
+          statCards: {
+            1: { big: "10%", label: "特斯拉单日跌幅" },
+            4: { big: "12%", label: "盘中最大跌幅" },
+          },
+          quoteIdx: timelineTeslaSpacexBreakup.captions.length - 1,
+        }}
+      />
+      <Composition
+        id="XhsFifteenMinutes"
+        component={XhsVideo}
+        durationInFrames={timelineFifteenMinutes.durationInFrames}
+        fps={timelineFifteenMinutes.fps}
+        width={1080}
+        height={1920}
+        defaultProps={{
+          title: timelineFifteenMinutes.title,
+          date: timelineFifteenMinutes.date,
+          tag: "人工智能 · 画面示意",
+          audioSrc: timelineFifteenMinutes.audio,
+          bgmSrc: "media/clips-fifteen-minutes-to-a-human/r1/score.mp3",
+          captions: timelineFifteenMinutes.captions,
+          clips: [
+            {
+              src: "media/clips-fifteen-minutes-to-a-human/r1/k01-phone-call.mp4",
+              frames: 380,
+              focal: "50% 50%",
+              playbackRate: 1,
+              motion: "push",
+              cutStyle: "dissolve",
+            },
+            {
+              src: "media/clips-fifteen-minutes-to-a-human/r1/k02-call-center.mp4",
+              frames: 330,
+              focal: "50% 50%",
+              playbackRate: 1,
+              motion: "pull",
+              cutStyle: "push-in",
+            },
+            {
+              src: "media/clips-fifteen-minutes-to-a-human/r1/k05-typing-phone.mp4",
+              frames: 220,
+              focal: "50% 50%",
+              playbackRate: 1,
+              motion: "pan-left",
+              cutStyle: "slide-left",
+            },
+            {
+              src: "media/clips-fifteen-minutes-to-a-human/r1/k06-scrolling-phone.mp4",
+              frames: 561,
+              focal: "50% 50%",
+              playbackRate: 1,
+              motion: "push",
+              cutStyle: "dip-black",
+            },
+          ],
+          statCards: {
+            3: { big: "15分钟", label: "转人工后必须接通的时间" },
+            7: { big: "5000$", label: "首次违规最高罚款" },
+          },
+          quoteIdx: timelineFifteenMinutes.captions.length - 1,
+        }}
+      />
       <Composition
         id="XhsTencentAiQuotaApology"
         component={XhsVideo}

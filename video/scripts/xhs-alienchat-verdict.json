@@ -1,0 +1,41 @@
+{
+  "title": "11.6万人跟AI聊天，判了四年",
+  "date": "12.03",
+  "voice": "zh-CN-XiaoxiaoNeural",
+  "fps": 30,
+  "audio": "media/clips-alienchat-verdict/r1/narration.mp3",
+  "captions": "generated/captions-alienchat-verdict-r1.json",
+  "timeline": "generated/timeline-alienchat-verdict-r1.json",
+  "sentences": [
+    "12月3日上午，上海一中院二审宣判。",
+    "全国第一起AI陪聊案，落槌了。",
+    "这个App叫Alien Chat，11.6万人注册。",
+    "2.4万人充过钱，聊出400多万段对话。",
+    {
+      "text": "结果：制作、传播淫秽物品牟利，四年和一年半。",
+      "pauseAfterMs": 480,
+      "rate": "-4%",
+      "pitch": "-2Hz"
+    },
+    "跟一审比，刑期一天没减，罪名多了两个字。",
+    "一审认定制作的钥匙，是改提示词。",
+    "写一段话让模型突破限制，内容就算你做的。",
+    {
+      "text": "可那些对话，是用户和模型一句句聊出来的。",
+      "pauseAfterMs": 420,
+      "rate": "-3%"
+    },
+    "所以二审加了传播：开门收钱，让11.6万人进来。",
+    "立案到终审，这案子的罪名换了六次。",
+    {
+      "text": "每次换名，都在回答同一个问题：机器说的话算谁的？",
+      "rate": "-3%"
+    },
+    {
+      "text": "线画在那行prompt上，还是画在那台机器上？",
+      "pauseAfterMs": 400,
+      "rate": "-5%",
+      "pitch": "-3Hz"
+    }
+  ]
+}

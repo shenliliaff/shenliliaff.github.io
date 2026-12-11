@@ -1,0 +1,80 @@
+{
+  "batch": "r1",
+  "clips": [
+    {
+      "file": "k01-clapperboard.mp4",
+      "slug": "using-a-clapperboard-to-start-filming-a-shot",
+      "mixkitId": 46353,
+      "pageUrl": "https://mixkit.co/free-stock-video/using-a-clapperboard-to-start-filming-a-shot-46353/",
+      "downloadUrl": "https://assets.mixkit.co/videos/46353/46353-720.mp4",
+      "title": "Using a clapperboard to start filming a shot - Free Stock Video",
+      "license": "Mixkit Free License",
+      "bytes": 6210261,
+      "sha256": "f0c150abc72acb7e0c21a726f6c6f4148fda8881030053d4151377944c77c1fa",
+      "width": 1280,
+      "height": 720,
+      "fps": "30000/1001",
+      "durationSeconds": 18.252
+    },
+    {
+      "file": "k02-money-machine.mp4",
+      "slug": "close-up-to-a-counting-money-machine",
+      "mixkitId": 46980,
+      "pageUrl": "https://mixkit.co/free-stock-video/close-up-to-a-counting-money-machine-46980/",
+      "downloadUrl": "https://assets.mixkit.co/videos/46980/46980-720.mp4",
+      "title": "Close up to a counting money machine - Free Stock Video",
+      "license": "Mixkit Free License",
+      "bytes": 6540578,
+      "sha256": "01a1bf50214ac10181d217df82abb9c208e6a06679de1bd449d770bbff545bd9",
+      "width": 1280,
+      "height": 720,
+      "fps": "25/1",
+      "durationSeconds": 18.28
+    },
+    {
+      "file": "k03-camera-talk.mp4",
+      "slug": "professional-video-camera-on-a-tripod-recording-a-talk",
+      "mixkitId": 1512,
+      "pageUrl": "https://mixkit.co/free-stock-video/professional-video-camera-on-a-tripod-recording-a-talk-1512/",
+      "downloadUrl": "https://assets.mixkit.co/videos/1512/1512-1080.mp4",
+      "title": "Professional video camera on a tripod recording a talk - Free Stock Video",
+      "license": "Mixkit Free License",
+      "bytes": 100077247,
+      "sha256": "01acc63db67551f2db44b2e7b6fd9757adec51b690a4f0f827877d705a17cf00",
+      "width": 1920,
+      "height": 1080,
+      "fps": "24000/1001",
+      "durationSeconds": 31.615
+    },
+    {
+      "file": "k04-camera-lens.mp4",
+      "slug": "close-up-of-a-professional-camera-lens",
+      "mixkitId": 46351,
+      "pageUrl": "https://mixkit.co/free-stock-video/close-up-of-a-professional-camera-lens-46351/",
+      "downloadUrl": "https://assets.mixkit.co/videos/46351/46351-720.mp4",
+      "title": "Close up of a professional camera lens - Free Stock Video",
+      "license": "Mixkit Free License",
+      "bytes": 6492171,
+      "sha256": "62d2ff2e51a6e7f71405b596819c833315160571be2a10c1890c12bc671f7bc7",
+      "width": 1280,
+      "height": 720,
+      "fps": "50/1",
+      "durationSeconds": 16.7
+    },
+    {
+      "file": "k05-vlogger.mp4",
+      "slug": "youtuber-vlogging-in-his-studio",
+      "mixkitId": 41272,
+      "pageUrl": "https://mixkit.co/free-stock-video/youtuber-vlogging-in-his-studio-41272/",
+      "downloadUrl": "https://assets.mixkit.co/videos/41272/41272-1080.mp4",
+      "title": "Youtuber vlogging in his studio - Free Stock Video",
+      "license": "Mixkit Free License",
+      "bytes": 50964646,
+      "sha256": "29aafbe551de85f4e80bdb2deece86788f03fde1fc42b5244d8acee781335a8b",
+      "width": 1920,
+      "height": 1080,
+      "fps": "24000/1001",
+      "durationSeconds": 14.264
+    }
+  ]
+}

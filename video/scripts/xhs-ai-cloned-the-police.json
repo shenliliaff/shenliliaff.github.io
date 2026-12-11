@@ -1,0 +1,34 @@
+{
+  "title": "AI假局长\n一招被戳穿",
+  "date": "12.11",
+  "voice": "zh-CN-XiaoxiaoNeural",
+  "fps": 30,
+  "audio": "media/clips-ai-cloned-the-police/r1/narration.mp3",
+  "captions": "generated/captions-ai-cloned-the-police-r1.json",
+  "timeline": "generated/timeline-ai-cloned-the-police-r1.json",
+  "sentences": [
+    {
+      "text": "接到“领导”语音让你先交钱？别急，那声音可能是拼的。",
+      "pauseAfterMs": 420,
+      "rate": "-3%"
+    },
+    "浙江一位大爷信了，拉着儿子去派出所要警察作证。",
+    "对方说交两百块订金，后面全返还。",
+    "民警一听就说：这是合成声音，不是真人。",
+    "可大爷不懂，讲一百遍他也摇头。",
+    {
+      "text": "民警干脆用AI复刻那段声音，放给他听。",
+      "pauseAfterMs": 380,
+      "rate": "-3%"
+    },
+    "连听三四遍，大爷自己删掉了对方。",
+    "另一位快递员，拦下两万多的到付包裹。",
+    "平台一次清理四点七万条冒用名人的AI内容。",
+    {
+      "text": "老人接到“熟人”要钱，先挂断再回拨本人。",
+      "pauseAfterMs": 420,
+      "rate": "-4%",
+      "pitch": "-2Hz"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "batch": "alienchat-verdict/r1",
+  "sourceArticle": "docs/blog/2026-12-03-alienchat-verdict.md",
+  "materialSourceDate": "2026-12-03",
+  "createdAt": "2026-12-04",
+  "generation": {
+    "tool": "buddy-cloud.py video (Kling v2.6, LogoAdd=0, Duration=5s)",
+    "note": "本地原创生成，未下载任何平台素材；所有生成画面在成片中标注『生成画面示意』"
+  },
+  "postProcess": {
+    "script": "gen/make-palindrome.ps1",
+    "command": "ffmpeg -i raw/<src>.mp4 gen/<dst>-rev.mp4(抽帧倒放重编) + concat [forward, reversed, forward]",
+    "rationale": "单次生成时长 5.04s，为满足『单段≥14s、playbackRate 0.85~1.0、无尾部定格』硬规范，对每段原片做正放-倒放-正放回文延展（接缝逐帧连续）",
+    "outputDurationSec": 15.125
+  },
+  "rawClips": [
+    { "role": "A 手机微光人物特写（用户/陪伴）", "file": "raw/a1-phone-glow.mp4", "sha256_source": "见任务 1520454980812554240", "jobId": "1520454980812554240", "spec": "1920x1080@24fps 5.042s" },
+    { "role": "B 法院风格建筑（宣判）", "file": "raw/b1-courthouse.mp4", "jobId": "1520448827957460992", "spec": "1920x1080@24fps 5.042s", "note": "画面顶部有旗帜，竖屏裁切 focal 50% 完全避开" },
+    { "role": "C 数据中心走廊（平台/模型）", "file": "raw/c1-datacenter.mp4", "jobId": "1520451927187431424", "spec": "1920x1080@24fps 5.042s" },
+    { "role": "D 深夜书桌代码屏幕（提示词/开发）", "file": "raw/d1-desk-code.mp4", "jobId": "1520454987414544384", "spec": "1920x1080@24fps 5.042s" },
+    { "role": "E 夜晚街头人流（11.6万用户/传播）", "file": "raw/e1-street-crowd.mp4", "jobId": "1520456396889440256", "spec": "1920x1080@24fps 5.042s" },
+    { "role": "F 法槌特写（宣判落槌，最终采用为第一镜）", "file": "raw/f1-gavel.mp4", "jobId": "1520475756731351040", "spec": "1920x1080@24fps 5.042s" },
+    { "role": "A 初版（输入审核未通过，已废弃未下载）", "jobId": "1520448821829607424", "status": "FAIL FailedOperation.ModerationFailed" },
+    { "role": "B 法院建筑（画面出现他国国旗，穿帮弃用）", "file": "raw/b1-courthouse.mp4", "jobId": "1520448827957460992", "status": "REJECTED-flag-anachronism" },
+    { "role": "B2 法院建筑重生成（仍出现他国国旗，弃用）", "file": "raw/b2-courthouse-2.mp4", "jobId": "1520474277412913152", "status": "REJECTED-flag-anachronism" }
+  ],
+  "finalClips": [
+    { "role": "分镜1 法槌特写（宣判落槌）", "file": "c6-gavel.mp4", "sha256": "7423c91458cb547fadf3062413cbc8630edc6c619ac573199145b77b5040f780", "from": "raw/f1-gavel.mp4 (raw sha256 5d69ec3341635f78c8ee88775ed5b911c115dcf75d89fb2c2486010923087630)", "spec": "1920x1080@24fps 15.125s" },
+    { "role": "分镜2 手机微光特写", "file": "c1-phone-glow.mp4", "sha256": "66d7f31f12f47b56d8020e83fdc8289b2e799d07ac79242534444a5f0747f655", "from": "raw/a1-phone-glow.mp4", "spec": "1920x1080@24fps 15.125s" },
+    { "role": "分镜4 数据中心走廊", "file": "c3-datacenter.mp4", "sha256": "9bf6bd5d6dede22fb1cd550f0f1f0fac9de14c56042876d82e31d9fa875fd04e", "from": "raw/c1-datacenter.mp4", "spec": "1920x1080@24fps 15.125s" },
+    { "role": "分镜3 代码屏幕", "file": "c4-desk-code.mp4", "sha256": "9f69cd5d0a2e6f3b68bd052dbc10fecaab99e17bddbeb2bb60b3283f2f952d2c", "from": "raw/d1-desk-code.mp4", "spec": "1920x1080@24fps 15.125s" },
+    { "role": "分镜5 街头人流", "file": "c5-street-crowd.mp4", "sha256": "57d44e6716fb1a4b8d47effed3047cd351258b576d0bd423aa2189713a419932", "from": "raw/e1-street-crowd.mp4", "spec": "1920x1080@24fps 15.125s" }
+  ],
+  "unusedProcessed": [
+    { "file": "c2-courthouse.mp4", "reason": "他国国旗穿帮，弃用", "sha256": "d9a3eb116c385ba0bbb13560a195e48ea87b58528d3f42c42c9ac4acaaacc2e5" },
+    { "file": "c2b-courthouse.mp4", "reason": "重生成后仍带旗帜，弃用" }
+  ],
+  "audio": [
+    { "role": "口播配音", "file": "narration.mp3", "sha256": "ca91be220d01a0689c1a47297c978d71f65c52077fe8529e5d2ad093c2f7a808", "tool": "voice-xhs.py + edge-tts 7.3.1 zh-CN-XiaoxiaoNeural", "durationSec": 55.327 },
+    { "role": "本批次专属配乐", "file": "score.mp3", "sha256": "df51184755157a44473cdf2f0bf0373958f65f19ea7f4aaa59ac74d26d9349fa", "tool": "generate-bgm-alienchat.py 纯Python合成 66BPM Am9-Fmaj9-Cmaj9-Gadd9", "durationSec": 58.227 }
+  ],
+  "imageBudgetLedger": [
+    { "purpose": "素材预检帧（c1-c5 各 1 帧）", "files": "gen/preview/c1..c5.png", "count": 5 },
+    { "purpose": "法院重生成素材预检帧", "files": "gen/preview/c2b-courthouse.png", "count": 1 },
+    { "purpose": "Step5 静态关键帧预检（开场+数字卡）", "files": "out/xhs-alienchat-verdict-frames/still-45.png, still-275.png", "count": 2 },
+    { "purpose": "Step6 成片验收抽帧（开场法槌+结尾金句）", "count": 2 }
+  ],
+  "totalImagesUsed": 10,
+  "uniquenessCheck": "与 clips/ clips-congress/ clips-iron-new/ clips-real/ nvidia-xhs/ 既有素材无文件或哈希重合；5 段原片任务 ID 均为本批次新提交"
+}

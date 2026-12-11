@@ -1,0 +1,37 @@
+{
+  "title": "剪映里多个模型\n同一条片便宜三倍",
+  "date": "12.09",
+  "voice": "zh-CN-XiaoxiaoNeural",
+  "fps": 30,
+  "audio": "media/clips-jianying-alibaba-model/r1/narration.mp3",
+  "captions": "generated/captions-jianying-alibaba-model-r1.json",
+  "timeline": "generated/timeline-jianying-alibaba-model-r1.json",
+  "sentences": [
+    "同一条视频，剪映里换了个模型，便宜三倍。",
+    "一个 1080P 的片，字节自家的收你三块七毛四一秒。",
+    "阿里的模型，一秒只要一块二。",
+    "同样四十五秒，一个一百六十八块，一个五十四块。",
+    {
+      "text": "这不是广告，是价目表上白纸黑字写的。",
+      "pauseAfterMs": 420,
+      "rate": "-4%",
+      "pitch": "-2Hz"
+    },
+    "更巧的是，剪映、即梦、CapCut，全是字节自己的。",
+    "结果它们一起，塞进了阿里家的模型。",
+    {
+      "text": "说白了，模型不配有姓，谁便宜效果好，就用谁。",
+      "pauseAfterMs": 460,
+      "rate": "-4%",
+      "pitch": "-2Hz"
+    },
+    "以后做视频，先别急着开会员。",
+    "下拉框里翻一翻，说不定能省下三分之二。",
+    {
+      "text": "你平时做视频，一条片子烧多少秒的钱？",
+      "pauseAfterMs": 420,
+      "rate": "-5%",
+      "pitch": "-2Hz"
+    }
+  ]
+}

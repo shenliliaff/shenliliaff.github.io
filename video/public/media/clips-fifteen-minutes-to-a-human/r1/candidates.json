@@ -1,0 +1,75 @@
+{
+  "license": "Mixkit Free License",
+  "clips": [
+    {
+      "file": "k01-phone-call.mp4",
+      "id": 28379,
+      "slug": "man-talking-on-the-phone",
+      "pageTitle": "Rotating big bullets on our white background - Free Stock Video",
+      "pageUrl": "https://mixkit.co/free-stock-video/man-talking-on-the-phone-28379/",
+      "downloadUrl": "https://assets.mixkit.co/videos/28379/28379-720.mp4",
+      "sha256": "4848faf32fdc48fad50ec07f7ce5465e15b454177bf48777f7b943801f765cd1",
+      "bytes": 7991200,
+      "width": 1280,
+      "height": 720,
+      "fps": "24000/1001",
+      "durationSeconds": 26.151
+    },
+    {
+      "file": "k02-call-center.mp4",
+      "id": 3315,
+      "slug": "woman-working-in-a-call-center",
+      "pageTitle": "River flowing during a cloudy day in Canada - Free Stock Video",
+      "pageUrl": "https://mixkit.co/free-stock-video/woman-working-in-a-call-center-3315/",
+      "downloadUrl": "https://assets.mixkit.co/videos/3315/3315-1080.mp4",
+      "sha256": "0171409524170aaac9aaaf0e87e8d4c67eb69d56a7ab9312fa9ce38ec3e70b67",
+      "bytes": 34015617,
+      "width": 1920,
+      "height": 1080,
+      "fps": "25/1",
+      "durationSeconds": 11.16
+    },
+    {
+      "file": "k03-holding-phone.mp4",
+      "id": 28755,
+      "slug": "close-up-of-a-woman-holding-a-phone",
+      "pageTitle": "Woman watching a mobile phone with a green screen - Free Stock Video",
+      "pageUrl": "https://mixkit.co/free-stock-video/close-up-of-a-woman-holding-a-phone-28755/",
+      "downloadUrl": "https://assets.mixkit.co/videos/28755/28755-720.mp4",
+      "sha256": "e839abc3bc08f54908c2302292e5116f4f1ca8e11e8e9ce2f9d8388ad3146f14",
+      "bytes": 3027433,
+      "width": 1280,
+      "height": 720,
+      "fps": "25/1",
+      "durationSeconds": 9.24
+    },
+    {
+      "file": "k04-phone-desk.mp4",
+      "id": 41638,
+      "slug": "programmer-using-his-cell-phone-while-working-at-his-desk",
+      "pageTitle": "Programmer using his cell phone while working at his desk - Free Stock Video",
+      "pageUrl": "https://mixkit.co/free-stock-video/programmer-using-his-cell-phone-while-working-at-his-desk-41638/",
+      "downloadUrl": "https://assets.mixkit.co/videos/41638/41638-1080.mp4",
+      "sha256": "4b0b571c3ff79a09e810f1a871eae9e393a7357bf5938682d9214696437f252a",
+      "bytes": 38948898,
+      "width": 1920,
+      "height": 1080,
+      "fps": "24000/1001",
+      "durationSeconds": 11.011
+    },
+    {
+      "file": "k05-typing-phone.mp4",
+      "id": 43270,
+      "slug": "woman-typing-on-her-cell-phone",
+      "pageTitle": "Woman typing on her cell phone - Free Stock Video",
+      "pageUrl": "https://mixkit.co/free-stock-video/woman-typing-on-her-cell-phone-43270/",
+      "downloadUrl": "https://assets.mixkit.co/videos/43270/43270-1080.mp4",
+      "sha256": "3eb2fd9cafaa5ad58c15ad775916013e1393a89cfa65ba9060ab025b24cafd20",
+      "bytes": 25120597,
+      "width": 1080,
+      "height": 1920,
+      "fps": "24000/1001",
+      "durationSeconds": 7.591
+    }
+  ]
+}

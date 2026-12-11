@@ -21,3 +21,5 @@ public/media/**/*.jsonl
 public/media/**/*.webp
 public/media/**/*.png
 public/media/**/*.jpg
+# 临时生成作业产物（含带签名的临时下载 URL，禁止入库）
+public/media/**/gen/

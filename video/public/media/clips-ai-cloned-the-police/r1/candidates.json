@@ -1,0 +1,65 @@
+{
+  "batch": "r1",
+  "clips": [
+    {
+      "file": "c1-confused-elderly.mp4",
+      "slug": "confused-elderly-man-using-a-tablet",
+      "mixkitId": 9248,
+      "pageUrl": "https://mixkit.co/free-stock-video/confused-elderly-man-using-a-tablet-9248/",
+      "downloadUrl": "https://assets.mixkit.co/videos/9248/9248-720.mp4",
+      "title": "Confused elderly man using a tablet - Free Stock Video",
+      "license": "Mixkit Free License",
+      "bytes": 9628224,
+      "sha256": "2a3458917a818793b9a5c242b2355152abd7c173ba980e34f2e7da9dcee394e4",
+      "width": 1280,
+      "height": 720,
+      "fps": "30000/1001",
+      "durationSeconds": 30.197
+    },
+    {
+      "file": "c2-apartment-phone.mp4",
+      "slug": "man-in-his-apartment-during-a-phone-call",
+      "mixkitId": 39803,
+      "pageUrl": "https://mixkit.co/free-stock-video/man-in-his-apartment-during-a-phone-call-39803/",
+      "downloadUrl": "https://assets.mixkit.co/videos/39803/39803-1080.mp4",
+      "title": "Man in his apartment during a phone call - Free Stock Video",
+      "license": "Mixkit Free License",
+      "bytes": 51128978,
+      "sha256": "6281ae44714250bb66cbdc9051a24487e4d253af11fcef3acd5c1b2309cd5f93",
+      "width": 1920,
+      "height": 1080,
+      "fps": "24000/1001",
+      "durationSeconds": 14.014
+    },
+    {
+      "file": "c3-police-call.mp4",
+      "slug": "police-officer-speaking-on-the-phone",
+      "mixkitId": 24165,
+      "pageUrl": "https://mixkit.co/free-stock-video/police-officer-speaking-on-the-phone-24165/",
+      "downloadUrl": "https://assets.mixkit.co/videos/24165/24165-720.mp4",
+      "title": "Police officer speaking on the phone - Free Stock Video",
+      "license": "Mixkit Free License",
+      "bytes": 6850146,
+      "sha256": "2debc91eed00405d008191d7fee3a1bea06d1dfb647ea2ca284bcf8e6df65667",
+      "width": 1280,
+      "height": 720,
+      "fps": "25/1",
+      "durationSeconds": 21.96
+    },
+    {
+      "file": "c4-parcel.mp4",
+      "slug": "a-woman-receives-a-package-from-the-delivery-guy",
+      "mixkitId": 24279,
+      "pageUrl": "https://mixkit.co/free-stock-video/a-woman-receives-a-package-from-the-delivery-guy-24279/",
+      "downloadUrl": "https://assets.mixkit.co/videos/24279/24279-720.mp4",
+      "title": "A woman receives a package from the delivery guy - Free Stock Video",
+      "license": "Mixkit Free License",
+      "bytes": 11385053,
+      "sha256": "1e38b5bd270561bea7382ddc2072b1777befee71e04d77d7933b2cd0c59fe97e",
+      "width": 1280,
+      "height": 720,
+      "fps": "25/1",
+      "durationSeconds": 35.36
+    }
+  ]
+}

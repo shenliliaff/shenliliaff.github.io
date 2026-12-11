@@ -1,0 +1,38 @@
+{
+  "title": "转人工永远找不到人？\n加州要出手了",
+  "date": "12.07",
+  "voice": "zh-CN-XiaoxiaoNeural",
+  "fps": 30,
+  "audio": "media/clips-fifteen-minutes-to-a-human/r1/narration.mp3",
+  "captions": "generated/captions-fifteen-minutes-to-a-human-r1.json",
+  "timeline": "generated/timeline-fifteen-minutes-to-a-human-r1.json",
+  "sentences": [
+    "你有没有那种，转人工转了三遍还在放音乐的时候。",
+    "以后在加州，这种体验要违法了。",
+    "明年一月一号，一条新法生效，叫客户服务聊天机器人法案。",
+    {
+      "text": "你提出来要人工，企业十五分钟内必须接通。",
+      "pauseAfterMs": 460,
+      "rate": "-4%",
+      "pitch": "-2Hz"
+    },
+    "接不上，也得一天内给你一个具体的咨询时间。",
+    "而且只对年营收五亿美元以上的大公司生效。",
+    "小诊所、街角的小店，不在里面。",
+    "罚则也不重，首次最多五千美元，之后再犯每次一万。",
+    {
+      "text": "这点钱对大公司，是零头。",
+      "pauseAfterMs": 480,
+      "rate": "-4%",
+      "pitch": "-2Hz"
+    },
+    "真正花钱的，是那个随时能接通的人工坐席。",
+    "AI 可以是第一道门，但不能是唯一的门。",
+    {
+      "text": "下次你打客服，还想听那首音乐吗。",
+      "pauseAfterMs": 420,
+      "rate": "-6%",
+      "pitch": "-3Hz"
+    }
+  ]
+}

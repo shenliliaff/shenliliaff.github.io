@@ -1,0 +1,5 @@
+file 'c:/Users/anfeng/shenliliaff.github.io/video/public/media/clips-luchen-71yi-valuation/r1/k01-datacenter-30.mp4'
+file 'c:/Users/anfeng/shenliliaff.github.io/video/public/media/clips-luchen-71yi-valuation/r1/k02-chip-30.mp4'
+file 'c:/Users/anfeng/shenliliaff.github.io/video/public/media/clips-luchen-71yi-valuation/r1/k03-engineer-30.mp4'
+file 'c:/Users/anfeng/shenliliaff.github.io/video/public/media/clips-luchen-71yi-valuation/r1/k04-production-30.mp4'
+file 'c:/Users/anfeng/shenliliaff.github.io/video/public/media/clips-luchen-71yi-valuation/r1/k05-shovel-30.mp4'

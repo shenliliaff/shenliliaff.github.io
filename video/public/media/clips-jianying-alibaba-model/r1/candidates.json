@@ -1,0 +1,65 @@
+{
+  "batch": "r1",
+  "clips": [
+    {
+      "file": "k01-cursor-editing.mp4",
+      "slug": "cursor-working-on-a-video-editing-software-close-up-shot",
+      "mixkitId": 50605,
+      "pageUrl": "https://mixkit.co/free-stock-video/cursor-working-on-a-video-editing-software-close-up-shot-50605/",
+      "downloadUrl": "https://assets.mixkit.co/videos/50605/50605-1080.mp4",
+      "title": "Cursor working on a video editing software close-up shot - Free Stock Video",
+      "license": "Mixkit Free License",
+      "bytes": 38467166,
+      "sha256": "547a55aa3ab334597cdca29b05b6cea3806cd8b1cd555069acce2667d42e2124",
+      "width": 1920,
+      "height": 1080,
+      "fps": "24000/1001",
+      "durationSeconds": 9.384
+    },
+    {
+      "file": "k02-editing-screen.mp4",
+      "slug": "computer-screen-view-of-the-work-on-a-video-editing",
+      "mixkitId": 50610,
+      "pageUrl": "https://mixkit.co/free-stock-video/computer-screen-view-of-the-work-on-a-video-editing-50610/",
+      "downloadUrl": "https://assets.mixkit.co/videos/50610/50610-1080.mp4",
+      "title": "Computer screen view of the work on a video editing software - Free Stock Video",
+      "license": "Mixkit Free License",
+      "bytes": 22431667,
+      "sha256": "187de6b5f044c16028f5091e4da944f638471c05a1ca28b1ac0466e967be2900",
+      "width": 1920,
+      "height": 1080,
+      "fps": "24000/1001",
+      "durationSeconds": 6.048
+    },
+    {
+      "file": "k03-color-correction.mp4",
+      "slug": "color-correction-close-up-of-the-process",
+      "mixkitId": 47208,
+      "pageUrl": "https://mixkit.co/free-stock-video/color-correction-close-up-of-the-process-47208/",
+      "downloadUrl": "https://assets.mixkit.co/videos/47208/47208-720.mp4",
+      "title": "Color correction close up of the process - Free Stock Video",
+      "license": "Mixkit Free License",
+      "bytes": 17010627,
+      "sha256": "6ce33fe7a09e682fe50cf1686f10a26ea721744cf3114258a5c3217f04a7578d",
+      "width": 1280,
+      "height": 720,
+      "fps": "25/1",
+      "durationSeconds": 43.32
+    },
+    {
+      "file": "k04-editing-workstation.mp4",
+      "slug": "editing-a-video-on-an-audiovisual-workstation",
+      "mixkitId": 41276,
+      "pageUrl": "https://mixkit.co/free-stock-video/editing-a-video-on-an-audiovisual-workstation-41276/",
+      "downloadUrl": "https://assets.mixkit.co/videos/41276/41276-1080.mp4",
+      "title": "Editing a video on an audiovisual workstation - Free Stock Video",
+      "license": "Mixkit Free License",
+      "bytes": 73207310,
+      "sha256": "f90a10736029fbd75f9245097208b5a7458db8da1d5a52de0ec3142bf3f51ddd",
+      "width": 1920,
+      "height": 1080,
+      "fps": "24000/1001",
+      "durationSeconds": 18.518
+    }
+  ]
+}

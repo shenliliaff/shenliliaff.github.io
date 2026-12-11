@@ -1,0 +1,61 @@
+{
+  "license": "Mixkit Free License",
+  "clips": [
+    {
+      "file": "k01-electric-charging.mp4",
+      "id": 22982,
+      "slug": "charging-an-electric-car-close-up",
+      "pageTitle": "Charging an electric car close up - Free Stock Video",
+      "pageUrl": "https://mixkit.co/free-stock-video/charging-an-electric-car-close-up-22982/",
+      "downloadUrl": "https://assets.mixkit.co/videos/22982/22982-720.mp4",
+      "sha256": "81e5cc0be851c95bc9ac88a851160fd955adcd0e0173590b3dd2f27f724b89ef",
+      "bytes": 3345883,
+      "width": 1280,
+      "height": 720,
+      "fps": "25/1",
+      "durationSeconds": 8.6
+    },
+    {
+      "file": "k02-rocket-plume.mp4",
+      "id": 45230,
+      "slug": "space-shuttle-launching-in-a-giant-plume-of-smoke-as",
+      "pageTitle": "Space shuttle launching in a giant plume of smoke as it lifts off  - Free Stock Video",
+      "pageUrl": "https://mixkit.co/free-stock-video/space-shuttle-launching-in-a-giant-plume-of-smoke-as-45230/",
+      "downloadUrl": "https://assets.mixkit.co/videos/45230/45230-720.mp4",
+      "sha256": "0b17e1e306d86d3fa1b1aa02c7c293723bb4a37798baf2a8f37cf6a470c74f37",
+      "bytes": 3710218,
+      "width": 1280,
+      "height": 720,
+      "fps": "30/1",
+      "durationSeconds": 12.467
+    },
+    {
+      "file": "k03-stock-trend.mp4",
+      "id": 9607,
+      "slug": "the-stock-market-trend-on-screen",
+      "pageTitle": "The stock market trend on screen - Free Stock Video",
+      "pageUrl": "https://mixkit.co/free-stock-video/the-stock-market-trend-on-screen-9607/",
+      "downloadUrl": "https://assets.mixkit.co/videos/9607/9607-720.mp4",
+      "sha256": "f7655d1b3e395206b7bad9777d18bb0d201c88482eca8fa30001cefd8cc8e143",
+      "bytes": 4454739,
+      "width": 1280,
+      "height": 720,
+      "fps": "60/1",
+      "durationSeconds": 13.983
+    },
+    {
+      "file": "k04-exec-meeting.mp4",
+      "id": 46677,
+      "slug": "business-executives-discussing-the-new-project",
+      "pageTitle": "Business executives discussing the new project - Free Stock Video",
+      "pageUrl": "https://mixkit.co/free-stock-video/business-executives-discussing-the-new-project-46677/",
+      "downloadUrl": "https://assets.mixkit.co/videos/46677/46677-720.mp4",
+      "sha256": "8dc922de1da26e5c604e884244a91c141b7462110e9c17d944a25dfd75366630",
+      "bytes": 5674293,
+      "width": 1280,
+      "height": 720,
+      "fps": "25/1",
+      "durationSeconds": 18.72
+    }
+  ]
+}

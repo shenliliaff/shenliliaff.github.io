@@ -1,0 +1,102 @@
+{
+  "title": "11.6万人跟AI聊天，判了四年",
+  "date": "12.03",
+  "voice": "zh-CN-XiaoxiaoNeural",
+  "fps": 30,
+  "audio": "media/clips-alienchat-verdict/r1/narration.mp3",
+  "audioDurationSeconds": 55.327,
+  "durationInFrames": 1669,
+  "captions": [
+    {
+      "text": "12月3日上午，上海一中院二审宣判。",
+      "startMs": 190,
+      "endMs": 3869,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "全国第一起AI陪聊案，落槌了。",
+      "startMs": 4149,
+      "endMs": 7387,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "这个App叫Alien Chat，11.6万人注册。",
+      "startMs": 7667,
+      "endMs": 11529,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "2.4万人充过钱，聊出400多万段对话。",
+      "startMs": 11659,
+      "endMs": 15370,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "结果：制作、传播淫秽物品牟利，四年和一年半。",
+      "startMs": 15500,
+      "endMs": 20356,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "跟一审比，刑期一天没减，罪名多了两个字。",
+      "startMs": 20696,
+      "endMs": 24629,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "一审认定制作的钥匙，是改提示词。",
+      "startMs": 24759,
+      "endMs": 28047,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "写一段话让模型突破限制，内容就算你做的。",
+      "startMs": 28327,
+      "endMs": 32311,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "可那些对话，是用户和模型一句句聊出来的。",
+      "startMs": 32441,
+      "endMs": 36476,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "所以二审加了传播：开门收钱，让11.6万人进来。",
+      "startMs": 36756,
+      "endMs": 41846,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "立案到终审，这案子的罪名换了六次。",
+      "startMs": 42126,
+      "endMs": 45705,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "每次换名，都在回答同一个问题：机器说的话算谁的？",
+      "startMs": 45985,
+      "endMs": 50660,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "线画在那行prompt上，还是画在那台机器上？",
+      "startMs": 51020,
+      "endMs": 54997,
+      "timestampMs": null,
+      "confidence": null
+    }
+  ]
+}
