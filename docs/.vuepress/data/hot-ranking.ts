@@ -65,6 +65,52 @@ export const hotRankingUpdatedAt = "2026-12-12";
 /** 榜单数据：组件按 date 降序（最新在上）渲染，同日按 heat 降序 */
 export const hotRanking: HotItem[] = [
   {
+    id: "ascend-open-source-conf-kimi-adapt-1212",
+    title: "昇腾开源软件大会：Kimi K3.1Pro 完成超节点训推适配，昇腾喊出支撑 10T 级模型预训练",
+    summary:
+      "2026 年 12 月 12 日，以「AI 新时代 共建新生态」为主题的 2026 昇腾开源软件大会在北京中关村国际创新中心举行。财联社 10:54 从大会现场获悉，华为昇腾已完成 Kimi K3.1Pro 大模型的超节点训推适配与协同优化，包括 0 Day 推理适配以及 128 卡昇腾 Atlas 950 SuperPOD 的 LoRA 训练微调验证，基于昇腾打通了训练、推理与系统优化的完整链路。华为副总裁、计算产品线总裁张熙伟同场表示，昇腾将围绕融合算子、并行加速、系统稳定性继续构筑能力，支撑下一代 10T 级模型预训练，并全面拥抱 Triton、PyTorch、vLLM、SGLang、verl 等第三方开源社区；面向开发者持续投入数十万张开发板、数万卡社区算力资源。会上中国信通院、开放原子开源基金会与华为联合发布《开放智算生态发展报告》，并发起 AI 开源开放生态共建倡议；会务稿称 CANN 社区已开源 3500 多万行代码、外部贡献占比超 50%，昇腾已与 90 多个主流开源社区融合。此为大会现场消息与媒体报道，非华为单独发布的公告。",
+    keyPoints: [
+      "12-12 北京 2026 昇腾开源软件大会：财联社记者现场获悉 Kimi K3.1Pro 完成昇腾超节点训推适配",
+      "适配包含 0 Day 推理与 128 卡 Atlas 950 SuperPOD 的 LoRA 训练微调验证，打通训练、推理、系统优化全链路",
+      "张熙伟称昇腾将以融合算子、并行加速、系统稳定性支撑下一代 10T 级模型预训练",
+      "昇腾承诺持续投入数十万张开发板与数万卡社区算力，原生共建 Triton / PyTorch / vLLM / SGLang / verl",
+      "中国信通院、开放原子与华为联合发布《开放智算生态发展报告》；CANN 已开源 3500 多万行代码、外部贡献超 50%",
+    ],
+    org: "华为昇腾 / 月之暗面 Kimi",
+    category: "行业动态",
+    date: "2026-12-12",
+    heat: 58,
+    authority: "verified",
+    precision: "exact",
+    sourceName: "财联社·科创板日报《华为昇腾完成Kimi K3.1Pro超节点训推适配》（2026-12-12 10:54，记者从大会现场获悉，非官方公告）",
+    sourceUrl: "https://www.cls.cn/detail/2560416",
+    refs: [
+      { name: "财联社《华为计算产品线总裁张熙伟：将加速原生创新 支撑下一代10T级模型预训练》（2026-12-12）", url: "https://www.cls.cn/detail/2560532" },
+      { name: "网易会务稿《AI新时代 共建新生态，2026昇腾开源软件大会在京成功举办》（2026-12-12）", url: "https://www.163.com/dy/article/LDVNGS260511D2LM.html" },
+    ],
+  },
+  {
+    id: "qwen-code-v0-29-10-1212",
+    title: "阿里 Qwen Code 当天两发版：提示历史可固定 30 条，扩展支持按精确版本安装",
+    summary:
+      "2026 年 12 月 12 日 05:17 UTC（北京时间 13:17），阿里云 Qwen 在 GitHub 发布 QwenLM/qwen-code v0.29.10（commit 86ea6cb，非预发布），同日 06:09 UTC 又发布 desktop-v0.29.10。v0.29.10 的改动集中在 Web Shell 与托管 Agent：Web Shell 把活跃 Pull Request 排在已合并或关闭的之前，提示历史改为按使用频率排序、支持固定最多 30 条并在同一守护进程下与移动端同步，长任务的流式状态与后台任务提示合并成可换行的单行，分屏视图加入逐窗格实时状态点；POST /extensions/install 支持按精确版本安装并绑定到指定可信工作区；托管 Agent 可导入独立 Skill 包与带嵌套 SKILL.md 的工作区技能，等待用户输入的子会话会在任务提示里显示。修复项包括拒绝非 GitHub 的 SCP 风格 SSH remote、流式输出不再按固定 15 分钟截断而改按「无内容进展」判断（上游等待上限升到 30 分钟）。官方标注「无已知破坏性变更」。这是常规工具迭代，不是新模型发布。",
+    keyPoints: [
+      "12-12 05:17 UTC 发布 v0.29.10，06:09 UTC 再发桌面版 desktop-v0.29.10，均为 GitHub 官方 Releases",
+      "Web Shell 提示历史按频率排序，可固定最多 30 条，同一守护进程下桌面与移动端同步",
+      "POST /extensions/install 支持按精确版本安装扩展，并绑定指定可信工作区",
+      "托管 Agent 可导入独立 Skill 包与嵌套 SKILL.md，等待用户回复的子会话在任务提示中显示",
+      "修复流式输出被固定 15 分钟截断的问题，改按无内容进展判断、上游等待上限升至 30 分钟；无已知破坏性变更",
+    ],
+    org: "阿里云 Qwen",
+    category: "开源项目",
+    date: "2026-12-12",
+    heat: 42,
+    authority: "official",
+    precision: "exact",
+    sourceName: "GitHub QwenLM/qwen-code Releases《v0.29.10》（2026-12-12 05:17 UTC，项目页为一手信源）",
+    sourceUrl: "https://github.com/QwenLM/qwen-code/releases/tag/v0.29.10",
+  },
+  {
     id: "gpt-6-3-astra-launch-1211",
     title: "OpenAI 发布 GPT-6.3 Astra：能连续自己干活 24 小时，成本只有对手三分之一",
     summary:
