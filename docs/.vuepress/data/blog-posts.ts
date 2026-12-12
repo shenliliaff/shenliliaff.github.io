@@ -13,6 +13,16 @@ export interface BlogPost {
 /** 全部文章，按日期降序（最新在最前） */
 export const blogPosts: BlogPost[] = [
   {
+    title: "OpenAI 要上市了，可它连自己值多少钱都不敢说",
+    date: "2026-12-12",
+    url: "/blog/2026-12-12-openai-ipo-2027.html",
+  },
+  {
+    title: "这个AI能自己干活一整天，宣传片还是它自己拍的",
+    date: "2026-12-12",
+    url: "/blog/2026-12-12-ai-works-a-full-day.html",
+  },
+  {
     title: "MiniMax把最强的AI锁起来，只给信得过的人用",
     date: "2026-12-11",
     url: "/blog/2026-12-11-mim-locked-away.html",
