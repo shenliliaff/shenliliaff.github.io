@@ -60,10 +60,62 @@ export interface HotItem {
   article?: string;
 }
 
-export const hotRankingUpdatedAt = "2026-12-11";
+export const hotRankingUpdatedAt = "2026-12-12";
 
 /** 榜单数据：组件按 date 降序（最新在上）渲染，同日按 heat 降序 */
 export const hotRanking: HotItem[] = [
+  {
+    id: "gpt-6-3-astra-launch-1211",
+    title: "OpenAI 发布 GPT-6.3 Astra：能连续自己干活 24 小时，成本只有对手三分之一",
+    summary:
+      "2026 年 12 月 11 日（美东，北京时间 12 月 12 日凌晨 3 点），OpenAI 正式发布新一代旗舰模型 GPT-6.3 Astra，官方称其为迄今最强编程、视觉设计与分析模型，即日起在 ChatGPT、Codex 与 API 中向 Plus、Pro、Business、Enterprise、Edu 用户逐步推出。三大升级：一是原生音视频理解，能直接分析录音里的语气变化、两人同时说话，并跨帧跟踪视频里物体的运动、把听到的声音和画面动作对上，官方演示中模型仅凭一段单视角网球视频的击球声和落地声就重建出球的三维轨迹；二是持续模式（Persistent Mode），在 Codex 与 Responses API 中支持模型围绕一个目标自主工作数小时甚至超过一天（API 内测最长 24 小时），解题中可自己检查假设、换思路、中途插话纠偏，高难度数学研究题得分从常规最高档 67.3% 升到 78.5%，芯片算子测试 KernelGen 从 60.8% 升到 76.5%；三是成本与额度，Terminal-Bench 4.1 得分 67.3%（高于 Claude Opus 5.5 / Fable 5.2 的 65.8%、Gemini 4 Neon 的 61.2%），每项任务成本 4.40 美元，约为 Opus 5.5（14.30 美元）的三分之一、Fable 5.2（49.98 美元）的十分之一以下，API 价格与 6.2 Astra 持平（每百万 token 输入 8 美元、输出 40 美元），Plus/Pro/Business 额度提升 3 倍。奥特曼称此前 6.2 因不够好用被吐槽、他罕见认错，这次「请原谅上一代的表现」。官方还称宣传片是模型自己用代码和动画软件做的；系统卡披露该模型在网络安全能力上达到 Preparedness 框架的 Critical 阈值，用最新披露的 Chrome 漏洞做测试时 90% 尝试实现渲染器任意代码执行（上一代 60%），因此默认收紧了高风险网络安全协助。第三方评测 Artificial Analysis 12 月 11 日把 Astra 列为 Claude Fable 5.2 之后第二名、每任务成本约低 4 倍。",
+    keyPoints: [
+      "12-11 美东（北京 12-12 凌晨 3 点）OpenAI 发布 GPT-6.3 Astra，即日起在 ChatGPT、Codex 与 API 向付费用户推出",
+      "首次原生理解音视频：凭一段单视角网球视频的击球声与落地声，重建出球的三维轨迹",
+      "持续模式可让模型围绕一个目标自主干活数小时至 24 小时，高难数学题得分从 67.3% 升到 78.5%",
+      "Terminal-Bench 4.1 得 67.3% 居首，每项任务 4.40 美元，约为 Opus 5.5（14.30 美元）的三分之一",
+      "系统卡称其网络安全能力达 Critical 阈值，Chrome 漏洞利用成功率 90%（上代 60%），默认收紧高风险协助",
+    ],
+    org: "OpenAI",
+    category: "模型发布",
+    date: "2026-12-11",
+    heat: 94,
+    authority: "official",
+    precision: "exact",
+    sourceName: "OpenAI Developers《GPT-6.3 Astra in ChatGPT, Codex, and the API》与 GPT-6.3 Astra System Card（2026-12-11）",
+    sourceUrl: "https://developers.openai.com/codex/whats-new/gpt-63-astra",
+    refs: [
+      { name: "OpenAI Deployment Safety Hub《GPT-6.3 Astra System Card》（Published December 11, 2026）", url: "https://deploymentsafety.openai.com/gpt-6-3-astra" },
+      { name: "财联社《GPT-6.3 亮相！首个原生理解音视频的前沿模型 可自主工作一整天》（2026-12-12）", url: "https://www.cls.cn/detail/2560346" },
+    ],
+    article: "/blog/2026-12-12-ai-works-a-full-day.html",
+  },
+  {
+    id: "openai-ipo-2027-1211",
+    title: "OpenAI 据报最快 2027 年初上市：估值得超过 1.25 万亿美元",
+    summary:
+      "2026 年 12 月 11 日，Business Insider 援引一位近期与 OpenAI 管理层讨论过上市时间的人士称，OpenAI 正私下向 IPO 业内释放乐观信号，目标最快 2027 年初（上半年早段）上市；CFO Sarah Friar 与总裁 Greg Brockman 此前已公开表示 2027 年可能是上市年份，Brockman 在 12 月 9 日 Fortune Brainstorm 大会上称 2027 年是「最可能」的年份，OpenAI 早在 6 月已保密递交 S-1 草案。募资规模与估值尚未敲定，但要让投资者满意，估值需超过最近一轮融资时的 1.25 万亿美元——该轮 110 亿美元新融资是在投资者拒绝更高估值后达成的。对比对象 Anthropic 已于 11 月上市（发行价 83 美元），目前股价较发行价高出近 50%、市值约 1.5 万亿美元，成为 OpenAI 上市路演的关键「可比公司」；SpaceX 上市以来涨幅不到 5%。OpenAI 面临的麻烦包括：营收增长不及预期（媒体报道称未达自身目标）、消费者业务收入波动、最近一轮融资不顺利，以及公开市场给 AI 公司的估值远低于私募市场，Simpson Thacher 合伙人 Heidi Mayon 称私募与公开市场估值之间「终将有一场清算」。同期 OpenAI 在招聘页面挂出两个投资者关系岗位（面向散户与机构），底薪最高 32.5 万美元外加股权，向 11 月聘请的 IR 主管 Jane Penner（曾主导 Pinterest 与阿里巴巴 IPO）汇报。OpenAI 拒绝置评。此为媒体报道、非公司官方公告。",
+    keyPoints: [
+      "Business Insider 12-11 援引消息人士：OpenAI 目标最快 2027 年初上市，CFO 与总裁此前已公开说 2027 年",
+      "估值需超过最近一轮的 1.25 万亿美元；该轮 110 亿美元融资是在投资人拒绝更高报价后达成",
+      "对手 Anthropic 11 月已上市、股价较 83 美元发行价涨近 50%，成 OpenAI 路演关键参照",
+      "隐患：营收增长不及预期、融资不顺，公开市场给 AI 的估值远低于私募，被指面临「清算」",
+      "OpenAI 同步招聘两个 IR 岗位、底薪最高 32.5 万美元；公司拒绝置评，非官方公告",
+    ],
+    org: "OpenAI",
+    category: "行业动态",
+    date: "2026-12-11",
+    heat: 88,
+    authority: "verified",
+    precision: "exact",
+    sourceName: "Business Insider《OpenAI eyes early 2027 IPO after Anthropic's successful debut》（2026-12-11，媒体报道非官方公告）",
+    sourceUrl: "https://www.businessinsider.com/openai-to-aim-for-a-first-half-of-2027-2026-12",
+    refs: [
+      { name: "中新经纬《OpenAI 招聘 IPO 团队成员，薪资 217 万元+股权》（2026-12-11）", url: "https://www.jwview.com/jingwei/html/12-11/700238.shtml" },
+      { name: "Business Insider《OpenAI is hiring for its IPO team. The pay: $325,000.》", url: "https://www.businessinsider.com/openai-hires-investor-relations-staff-ahead-of-ipo-2026-12" },
+    ],
+    article: "/blog/2026-12-12-openai-ipo-2027.html",
+  },
   {
     id: "minimax-mim-restricted-beta-1211",
     title: "MiniMax 把最强 AI 锁了起来：公开版砍掉前沿能力，内部模型 MIM 只给「信得过的人」内测",
