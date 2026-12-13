@@ -60,10 +60,87 @@ export interface HotItem {
   article?: string;
 }
 
-export const hotRankingUpdatedAt = "2026-12-12";
+export const hotRankingUpdatedAt = "2026-12-13";
 
 /** 榜单数据：组件按 date 降序（最新在上）渲染，同日按 heat 降序 */
 export const hotRanking: HotItem[] = [
+  {
+    id: "openai-zero-moat-1212",
+    title: "OpenAI「零护城河」：三大家客户在 6.2 上支出锐减 95%，企业产品营收落后目标 42%",
+    summary:
+      "2026 年 12 月 12 日，《华尔街日报》援引其查阅的内部财务数据报道，OpenAI 在 11 月的多项业务营收进度落后于第四季度内部目标：企业产品收入缺口达 42%，广告业务落后近 20%；10 月到 11 月企业客户销售额环比仅增 1%、消费者业务增 6%、整体增 3%，较夏季明显放缓，年化营收徘徊在 500 亿美元附近、较内部预期低近 20%。最能说明问题的一组数字：11 月 17 日发布的 GPT-6.2 Astra 上线近两周后，GitHub、Jane Street（简街资本）与模型聚合平台 OpenRouter 三家在这款高端模型上的合计支出，较上一代同期低约 95%，仅这三家的差额就占 Astra 营收缺口约一半。OpenRouter 的第三方数据显示，谷歌 Gemini 4 Neon 推出后 OpenAI 部分市场份额流向谷歌；支付平台 Ramp 的 AI 指数显示 11 月其追踪企业客户在 OpenAI 上的 Token 支出环比降 6.2%、在 Anthropic 上升 5.5%。财经网站「零对冲」据此评价大模型生意是「零护城河」——换数据库要付迁移培训成本，换模型厂商可能只需点几下鼠标。OpenAI 随后于 12 月 11 日（美东）发布 6.3 Astra 并把付费额度提高到 3 倍，奥尔特曼公开为上一代致歉。为解释增速放缓，公司已签约到 2030 年底约 7500 亿美元算力采购（约为当前年化营收 15 倍），并最早于 2027 年上半年 IPO。此为媒体援引内部数据报道，非 OpenAI 官方公告。",
+    keyPoints: [
+      "12-12《华尔街日报》内部数据：OpenAI 企业产品营收落后四季度目标 42%，广告业务落后近 20%",
+      "10 月到 11 月整体营收环比仅增 3%、企业客户增 1%，年化营收约 500 亿美元、较内部预期低近 20%",
+      "GitHub、Jane Street、OpenRouter 三家在 GPT-6.2 上的合计支出较上一代同期锐减约 95%，占 Astra 营收缺口约一半",
+      "Ramp 指数：11 月企业客户 OpenAI Token 支出环比 -6.2%、Anthropic +5.5%；零对冲称大模型是「零护城河」",
+      "OpenAI 12-11 紧急发 6.3 并把额度提到 3 倍致歉，同时背负约 7500 亿美元算力合同、最快 2027 上半年 IPO",
+    ],
+    org: "OpenAI",
+    category: "行业动态",
+    date: "2026-12-12",
+    heat: 92,
+    authority: "verified",
+    precision: "exact",
+    sourceName: "环球网科技《消息称 OpenAI 多项业务落后于四季度营收目标，企业产品收入缺口达 42%》（2026-12-12，援引《华尔街日报》内部数据，非官方公告）",
+    sourceUrl: "https://3w.huanqiu.com/a/c36dc8/4UOZdlh3boL?agt=23",
+    refs: [
+      { name: "上游新闻转载财联社《OpenAI 内部财务数据揭示上代模型有多失败：三大客户支出锐减 95%》（2026-12-13 02:40）", url: "https://www.cqcb.com/news/56/2026-12-13/6273634.html" },
+      { name: "腾讯新闻《四季度企业产品营收比目标低 42%！OpenAI 承认 GPT-6.2 Astra 反响不佳》（2026-12-12）", url: "https://news.qq.com/rain/a/20261212A074IV00" },
+    ],
+    article: "/blog/2026-12-13-openai-zero-moat.html",
+  },
+  {
+    id: "openai-math-12-preprints-1212",
+    title: "OpenAI 数学团队「散了」传闻当天，甩出 12 篇预印本宣称证明黎曼、abc、Schanuel 猜想",
+    summary:
+      "2026 年 12 月 12 日，OpenAI 在官方开源数学仓库 openai/math 的 history.md 中新增一条 December 12 记录，一次性加入 12 篇新预印本，分属三个结果族：8 篇「超越数」论文基于 11 月 24 日的张量欧氏几何发展出「算术张量几何」，其中核心论文开篇直称「我们证明了 Schanuel 猜想」，同系列还宣称证明 ζ(3)、ζ(5) 等奇数 ζ 值代数独立；3 篇丢番图问题论文给出 abc 猜想的显式上界、Vojta 截断高度不等式与 Zilber–Pink 的有效结果；1 篇 145 页论文宣称证明了对所有数域的 Dedekind ζ 函数扩展黎曼猜想（有理数域情形即经典黎曼猜想）。仓库特别注明：12 月 7 日 Levent Alpöge 已宣布用 Claude 在这些问题上取得结果并公开了 Lean 命题，OpenAI 是想分享自己的思路。此前 12 月 10 日，X 博主 @nihilunbounded 爆料称 OpenAI 数学团队被「大幅降级、只留两三人」，奥特曼在社交平台转发研究负责人 Dan Roberts 的推文并留下一个词「enjoy!」。合并本次更新后仓库累计 748 篇手稿、379 个结果家族。但官方把文件定性为「原始研究数据、非打磨好的学术论文」，目前无独立数学家认可，全仓约 42% 核心成果完成 Lean 形式化；传闻亦未获官方正面回应。此为官方仓库一手记录。",
+    keyPoints: [
+      "12-12 OpenAI 官方仓库 openai/math 一次新增 12 篇预印本，分超越数、丢番图、扩展黎曼猜想三个结果族",
+      "8 篇超越数论文宣称证明 Schanuel 猜想与奇数 ζ 值代数独立，3 篇给出 abc 猜想显式上界等丢番图结果",
+      "1 篇 145 页论文宣称证明对所有数域的 Dedekind ζ 函数扩展黎曼猜想，有理数域情形即黎曼猜想",
+      "仓库注明 12-07 Alpöge 已用 Claude 在同类问题上出结果并公开 Lean 命题，OpenAI 称想分享自己的思路",
+      "官方定性为原始研究数据、非同行评议论文，无独立数学家认可，约 42% 核心成果完成 Lean 形式化",
+    ],
+    org: "OpenAI",
+    category: "学术公益",
+    date: "2026-12-12",
+    heat: 86,
+    authority: "official",
+    precision: "exact",
+    sourceName: "OpenAI 官方仓库 openai/math《History — December 12, 2026》（项目页为一手信源）",
+    sourceUrl: "https://github.com/openai/math/blob/main/history.md",
+    refs: [
+      { name: "虎嗅网《OpenAI 宣称攻克重磅数学猜想，比黎曼猜想还惊喜》（2026-12-13）", url: "https://www.huxiu.com/article/4913057.html" },
+      { name: "腾讯新闻《刚刚，OpenAI 宣称攻克重磅数学猜想》（2026-12-13）", url: "https://news.qq.com/rain/a/20261213A04WHQ00" },
+    ],
+  },
+  {
+    id: "ai-agent-hinge-dating-1212",
+    title: "一个程序员把相亲交给 AI 48 小时：自动聊了 49 个女生，只有 2 个发现不对劲",
+    summary:
+      "2026 年 12 月 12 日，《商业内幕》（Business Insider）报道，爱尔兰都柏林一名科技公司软件工程师 Maahir Sharma 让 AI 智能体全权接管自己的 Hinge 交友账号 48 小时：自动浏览资料、右滑、发消息，目标是约到线下见面。两天里智能体右滑约 377 人、拿到 49 次匹配（约 13%，高于他平时 6%–8%），向 20 多名女性发出约会邀请、6 人初步答应。Sharma 用 Anthropic Opus 5.5 和 Cursor 写了配套软件，把笔记本连到一部备用安卓手机，实际执行任务的模型是 GLM-5.3-Flash；他事先喂给 AI 择偶偏好、兴趣爱好和过去用过的开场白，要求优先看有户外照片、穿着合眼的女性。事故也不少：有人刚发第一条消息 AI 就约喝酒，被反问「不先问问我是哪人、做什么工作」；AI 把一名匹配对象推荐的漫画《I Love Yoo》记串到另一人身上，对方翻白眼称「像在精神病院匹配到病人」；两名女性直接质疑「为什么你的消息听起来像 ChatGPT」，AI 顺势把见面戏称「人机验证式约会」。Sharma 没去见任何人，也没告知对方此前在与 AI 聊天；他承认到 50–60 次匹配后对规模感到不安。实验是 11 月在印度旅行时做的，选在国外是怕失控后现实中撞见匹配对象。Hinge 12 月 10 日更新说明明确禁止自动右滑、机器人与自动化软件，违者可能封号。此为媒体报道的企业案例，非 Hinge 官方公告。",
+    keyPoints: [
+      "12-12《商业内幕》报道：都柏林工程师把 Hinge 账号交给 AI 智能体 48 小时，自动右滑约 377 人",
+      "拿到 49 次匹配约 13%（本人平时 6%–8%），约 20 多人、6 人初步答应见面，但他最终谁都没见、也没告知对方",
+      "工具链：Anthropic Opus 5.5 + Cursor 写软件，备用安卓机跑 Hinge，实际执行模型为 GLM-5.3-Flash",
+      "两名女性识破「像 ChatGPT」；AI 把《I Love Yoo》对话记串到人、刚发一条消息就约喝酒被反问",
+      "Hinge 12-10 更新说明禁止自动右滑与自动化软件、违者封号；实验 11 月在印度进行",
+    ],
+    org: "Hinge / 《商业内幕》",
+    category: "行业动态",
+    date: "2026-12-12",
+    heat: 84,
+    authority: "verified",
+    precision: "exact",
+    sourceName: "Business Insider《An engineer let an AI agent run his Hinge profile for 48 hours》（2026-12-12，媒体报道非官方公告）",
+    sourceUrl: "https://www.businessinsider.com/engineer-built-ai-agent-run-hinge-dating-profile-matches-2026-12",
+    refs: [
+      { name: "IT之家《工程师让 AI 接管账号 48 小时：交友匹配 49 次，仅两名女性识破》（2026-12-12）", url: "https://www.ithome.com/1/041/023.htm" },
+      { name: "腾讯新闻《工程师让 AI 智能体接管交友账号 48 小时 匹配 49 次两人识破》（2026-12-12）", url: "https://news.qq.com/rain/a/20261212A0F22300" },
+    ],
+    article: "/blog/2026-12-13-ai-dating-agent.html",
+  },
   {
     id: "ascend-open-source-conf-kimi-adapt-1212",
     title: "昇腾开源软件大会：Kimi K3.1Pro 完成超节点训推适配，昇腾喊出支撑 10T 级模型预训练",
