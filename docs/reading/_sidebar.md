@@ -1,4 +1,5 @@
 - [读书笔记](README.md)
+- [显微镜下的大明：读后感](2026-12-13-under-the-microscope-ming-dynasty.md)
 - [悉达多：读后感](2026-11-29-siddhartha-hermann-hesse.md)
 - [素食者：读后感](2026-11-29-the-vegetarian-han-kang.md)
 - [纳瓦尔宝典：财富、幸福与人生选择](2026-11-04-the-almanack-of-naval-ravikant.md)
