@@ -13,6 +13,16 @@ export interface BlogPost {
 /** 全部文章，按日期降序（最新在最前） */
 export const blogPosts: BlogPost[] = [
   {
+    title: "傅盛去刷了个牙，回来一个《王者荣耀》做完了",
+    date: "2026-12-14",
+    url: "/blog/2026-12-14-fucheng-wangzhe-game.html",
+  },
+  {
+    title: "女主是真人，男主是AI：演员对着空气谈恋爱",
+    date: "2026-12-14",
+    url: "/blog/2026-12-14-ai-male-lead-drama.html",
+  },
+  {
     title: "客户说走就走，OpenAI的95%说没就没",
     date: "2026-12-13",
     url: "/blog/2026-12-13-openai-zero-moat.html",
