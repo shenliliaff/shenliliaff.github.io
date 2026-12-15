@@ -65,6 +65,33 @@ export const hotRankingUpdatedAt = "2026-12-15";
 /** 榜单数据：组件按 date 降序（最新在上）渲染，同日按 heat 降序 */
 export const hotRanking: HotItem[] = [
   {
+    id: "apple-intelligence-china-1215",
+    title: "苹果 AI 终于在中国落地：接入阿里千问，但新版 Siri 还是没来",
+    summary:
+      "2026 年 12 月 15 日，苹果随 iOS 27.3、iPadOS 27.3 与 macOS Golden Gate 27.3 正式版推送，面向中国用户推出 Apple 智能（Apple Intelligence）首批功能，覆盖 iPhone 15 Pro 及后续机型、搭载 A17 Pro 及后续芯片的 iPad mini、搭载 M1 及后续芯片的 iPad 与 Mac。首批核心功能包括实时翻译、写作工具、视觉智能、照片消除工具、智绘表情、自然语言搜索照片、邮件摘要、通知摘要与通话转录摘要等，由苹果自研生成式模型驱动。同时苹果与阿里巴巴合作，在部分 Apple 智能体验中接入千问，用户可在 Siri、写作工具、视觉智能三个入口调用千问完成文本与图像理解，复杂任务可跳转千问 App。需用户自行启用并授权，设备语言与 Siri 语言须一致设为简体中文或英文，并预留约 7GB 空间下载本地模型。关键反差点：本次更新明确「不包含 Siri AI 及苹果在 WWDC 2026 上宣布的其他下一代 Apple 智能功能」，即被吹了两年的新版 Siri 仍未同步落地。此为苹果官方发布 + 多家权威媒体交叉报道。",
+    keyPoints: [
+      "12-15 随 iOS 27.3 / iPadOS 27.3 / macOS Golden Gate 27.3 正式版推送，覆盖 iPhone 15 Pro 及以上、M1 及以上 iPad/Mac",
+      "首批功能：实时翻译、写作工具、视觉智能、照片消除、智绘表情、自然语言搜照片、邮件/通知/通话摘要，由苹果自研模型驱动",
+      "与阿里合作接入千问，Siri、写作工具、视觉智能三入口可调用，复杂任务跳转千问 App；数据不进公版训练池（阿里开物理隔离租户）",
+      "用户需自行启用并授权，语言设简体中文/英文，预留约 7GB 空间下载本地模型",
+      "关键反差：本次「不包含 Siri AI 及 WWDC 2026 下一代功能」，新版 Siri 仍未落地；国产大模型首次进入全球最大消费终端系统级入口",
+    ],
+    org: "Apple / 阿里巴巴",
+    category: "产品发布",
+    date: "2026-12-15",
+    heat: 92,
+    authority: "official",
+    precision: "section",
+    sourceName: "苹果中国官网 Newsroom（Apple 智能面向中国用户推出，2026-12-15）",
+    sourceUrl: "https://www.apple.com.cn/newsroom/",
+    refs: [
+      { name: "央视财经《Apple智能今日在中国上线》（2026-12-15）", url: "https://news.qq.com/rain/a/20261215A071U700" },
+      { name: "新京报贝壳财经《国行苹果智能正式推出，不包含Siri AI》（2026-12-15）", url: "https://www.bjnews.com.cn/detail/1797296547129648.html" },
+      { name: "证券时报《苹果智能今日在中国上线 用户可尝鲜AI功能》（2026-12-15）", url: "https://www.stcn.com/article/detail/4381567.html" },
+    ],
+    article: "/blog/2026-12-15-apple-intelligence-china.html",
+  },
+  {
     id: "korea-ai-for-all-1215",
     title: "韩国给全民发免费国产 AI：部长称达国外九成，第三方只打了 8 分",
     summary:
