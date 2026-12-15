@@ -13,6 +13,11 @@ export interface BlogPost {
 /** 全部文章，按日期降序（最新在最前） */
 export const blogPosts: BlogPost[] = [
   {
+    title: "苹果的 AI 终于来了，但 Siri 还是那个 Siri",
+    date: "2026-12-15",
+    url: "/blog/2026-12-15-apple-intelligence-china.html",
+  },
+  {
     title: "一个国家给全民发免费AI：说好90分，第三方只给了8分",
     date: "2026-12-15",
     url: "/blog/2026-12-15-korea-ai-for-all.html",
