@@ -60,10 +60,63 @@ export interface HotItem {
   article?: string;
 }
 
-export const hotRankingUpdatedAt = "2026-12-14";
+export const hotRankingUpdatedAt = "2026-12-15";
 
 /** 榜单数据：组件按 date 降序（最新在上）渲染，同日按 heat 降序 */
 export const hotRanking: HotItem[] = [
+  {
+    id: "korea-ai-for-all-1215",
+    title: "韩国给全民发免费国产 AI：部长称达国外九成，第三方只打了 8 分",
+    summary:
+      "2026 年 12 月 15 日上午，韩国科学技术信息通信部联合 SK 电讯、KT、Kakao 正式上线政府支持的「全民 AI」（AI for All）免费服务，面向全国约 5200 万人口，目标是为 ChatGPT 等海外付费 AI 提供本土替代方案；项目 2027 年预算约 2500 亿韩元（约合 1.89 亿美元），其中约 68% 用于 GPU 算力租赁。三家分别推出 SK 电讯 A.ll（可拨打电话、办证、订 KTX 高铁票）、KT Eeumcube（覆盖房地产、金融、福利等七大领域智能体）、Kakao Dr.TalkTalk（基于自研 Kanana 与 LG EXAONE 模型），用户可通过 App、电话、短信、KakaoTalk 与电视接入，部分服务无需下载应用，且不设 Token 额度限制。争议点在于宣传口径：科技部长裴庆勋称服务能力已接近国外付费 AI 的 90%，但未说明对比对象与评测标准；第三方评测平台 Artificial Analysis 数据显示其底层模型智能指数仅 8–11 分，而榜首 Anthropic 模型为 65 分。政府安排 12-15 至 12-30 为期 16 天的公众试用，收集准确性、偏见与安全性反馈。此为政府官方发布 + 多家权威媒体交叉报道。",
+    keyPoints: [
+      "12-15 上午正式上线，政府联合 SK 电讯、KT、Kakao 三家本土企业，面向全国约 5200 万人口免费开放，不设 Token 额度限制",
+      "2027 年预算约 2500 亿韩元（约 1.89 亿美元），其中 68% 用于 GPU 算力租赁，相当于约 2000 颗英伟达 B200、日千万用户规模",
+      "三大入口：SK 电讯 A.ll 可代打电话/办证/订高铁票，KT Eeumcube 覆盖七大领域，Kakao Dr.TalkTalk 接入 KakaoTalk，可经电话、短信、电视使用",
+      "口径打架：部长称达国外付费 AI 的 90% 但未给标准；Artificial Analysis 实测底层模型智能指数仅 8–11 分，榜首 Anthropic 为 65 分",
+      "12-15 至 12-30 公开测试 16 天，收集准确性/偏见/安全反馈；背景是 ChatGPT 韩国月活近总人口一半，政府要抢回本土 AI 入口",
+    ],
+    org: "韩国科学技术信息通信部 / SK 电讯 / KT / Kakao",
+    category: "产品发布",
+    date: "2026-12-15",
+    heat: 88,
+    authority: "verified",
+    precision: "exact",
+    sourceName: "IT之家《韩国推出「全民AI」免费服务：基于本土大模型，不装App也能用》（2026-12-14，含三家产品与启动仪式细节）",
+    sourceUrl: "https://news.qq.com/rain/a/20261214A0B5SD00",
+    refs: [
+      { name: "财联社《韩国推出「全民AI」免费服务 三大科技公司联手挑战海外巨头》（2026-12-14）", url: "https://news.qq.com/rain/a/20261214A0ENT200" },
+      { name: "Reuters（经 Silicon Report）《South Korea to launch free state AI service》（2026-12-14，含 Artificial Analysis 8–11 分与 Anthropic 65 分对照）", url: "https://www.siliconreport.com/south-korea-to-launch-free-state-ai-service-reuters-reports" },
+    ],
+    article: "/blog/2026-12-15-korea-ai-for-all.html",
+  },
+  {
+    id: "gemini-agent-spends-money-1214",
+    title: "谷歌 Gemini 智能体能替你花钱了：预算上限 1000 美元，关掉确认可自动下单",
+    summary:
+      "2026 年 12 月 14 日，谷歌面向个人用户推出新版 Gemini 智能体，首批在美国、加拿大、澳大利亚、韩国免费开放（明年初扩展更多国家），支持 Android、iOS、网页、macOS、Windows。核心能力：替用户打电话询价、预约服务、比价、下单购物；据谷歌官方帮助文档，美国用户可为 Gemini 设定最高 1000 美元的单项购物预算，并可主动关闭「购买确认」选项，在满足预设条件后直接付款。发布演示中，副总裁 Josh Woodward 让 Gemini 同时致电五家轮胎店询价并回报报价与库存。功能建立在谷歌近十年 AI 电话技术 Duplex 之上；支付走 Google Pay 虚拟卡号，真实卡号不暴露给商家。底线规则：电话中不做金融交易、不透露卡号密码、不打 911，自动电话暂不覆盖美国四个州。这是个人 AI 智能体从「回答」转向「替你办事并动你的钱」的标志性一步，与 Meta 九月 Muse（下载超 3500 万）、OpenAI 十一月智能体直接竞争。此为谷歌官方发布 + 多家权威媒体交叉报道。",
+    keyPoints: [
+      "12-14 谷歌推出免费个人 Gemini 智能体，先在美国、加拿大、澳大利亚、韩国开放，覆盖 Android/iOS/网页/macOS/Windows",
+      "能替你花钱：美国用户可设单项购物预算上限 1000 美元，默认付款前确认，也可关掉确认、满足条件即自动下单",
+      "能替你打电话：发布会演示同时致电五家轮胎店询价并回报报价与库存，基于谷歌近十年 Duplex 技术",
+      "支付走 Google Pay 虚拟卡号，真实卡号不出门；底线是不做电话金融交易、不报卡号密码、不打 911，自动电话暂不覆盖四州",
+      "直接对标 Meta 九月 Muse（下载超 3500 万）与 OpenAI 智能体，谷歌靠 Gmail/日历/十亿月活生态抢个人 AI 入口",
+    ],
+    org: "谷歌 / Alphabet",
+    category: "产品发布",
+    date: "2026-12-14",
+    heat: 90,
+    authority: "official",
+    precision: "section",
+    sourceName: "谷歌官方《Gemini Apps release notes》（2026.12.14 Meet the new Gemini agent）",
+    sourceUrl: "https://gemini.google/release-notes",
+    refs: [
+      { name: "Reuters（经 The Straits Times）《Google launches Gemini AI assistant to handle emails and errands》（2026-12-14）", url: "https://www.straitstimes.com/world/united-states/google-launches-gemini-ai-assistant-to-handle-emails-and-errands" },
+      { name: "凤凰网科技《谷歌AI助理能自己花钱了：预算最高1000美元，付款前可不再询问用户》（2026-12-15）", url: "https://www.163.com/dy/article/LE5VOES10556I485.html" },
+      { name: "财联社《谷歌出手争夺AI智能体市场 能帮用户打电话、比价格、下订单》（2026-12-15）", url: "https://www.cls.cn/detail/2562019" },
+    ],
+    article: "/blog/2026-12-15-gemini-agent-spends-your-money.html",
+  },
   {
     id: "doubao-phone-agent-offline-1214",
     title: "花 5999 买的 AI 手机，今晚 10 点把核心功能关了：豆包手机助手下线系统级智能体",
