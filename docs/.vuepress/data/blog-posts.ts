@@ -13,6 +13,16 @@ export interface BlogPost {
 /** 全部文章，按日期降序（最新在最前） */
 export const blogPosts: BlogPost[] = [
   {
+    title: "一个国家给全民发免费AI：说好90分，第三方只给了8分",
+    date: "2026-12-15",
+    url: "/blog/2026-12-15-korea-ai-for-all.html",
+  },
+  {
+    title: "谷歌AI能替你花钱了：预算一千美元，关掉确认就自动下单",
+    date: "2026-12-15",
+    url: "/blog/2026-12-15-gemini-agent-spends-your-money.html",
+  },
+  {
     title: "5999 块的手机，今晚被抽走了灵魂",
     date: "2026-12-14",
     url: "/blog/2026-12-14-doubao-phone-agent-offline.html",
