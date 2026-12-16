@@ -13,6 +13,11 @@ export interface BlogPost {
 /** 全部文章，按日期降序（最新在最前） */
 export const blogPosts: BlogPost[] = [
   {
+    title: "算力都拿去拍爽剧了？字节说只有 1.4%",
+    date: "2026-12-16",
+    url: "/blog/2026-12-16-one-point-four-percent.html",
+  },
+  {
     title: "AI 设计的生发药，让 7 个男人头顶多了 30 根头发",
     date: "2026-12-16",
     url: "/blog/2026-12-16-ai-designed-hair-loss-drug.html",
