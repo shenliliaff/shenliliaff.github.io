@@ -13,6 +13,16 @@ export interface BlogPost {
 /** 全部文章，按日期降序（最新在最前） */
 export const blogPosts: BlogPost[] = [
   {
+    title: "AI 设计的生发药，让 7 个男人头顶多了 30 根头发",
+    date: "2026-12-16",
+    url: "/blog/2026-12-16-ai-designed-hair-loss-drug.html",
+  },
+  {
+    title: "英伟达暂停对华芯片，300万张订单悬了",
+    date: "2026-12-16",
+    url: "/blog/2026-12-16-nvidia-pauses-china-chip-shipments.html",
+  },
+  {
     title: "苹果的 AI 终于来了，但 Siri 还是那个 Siri",
     date: "2026-12-15",
     url: "/blog/2026-12-15-apple-intelligence-china.html",
