@@ -60,10 +60,36 @@ export interface HotItem {
   article?: string;
 }
 
-export const hotRankingUpdatedAt = "2026-12-15";
+export const hotRankingUpdatedAt = "2026-12-16";
 
 /** 榜单数据：组件按 date 降序（最新在上）渲染，同日按 heat 降序 */
 export const hotRanking: HotItem[] = [
+  {
+    id: "nvidia-pauses-china-chip-shipments-1215",
+    title: "英伟达暂停对华出货四款合规芯片：300 万张订单与 350 亿美元悬空",
+    summary:
+      "2026 年 12 月 15 日，路透社援引两名知情人士报道，英伟达已通知中国客户，暂停出货多款符合美国出口管制规定的 AI 芯片，涉及 L20、RTX Pro 5000、RTX Pro 6000D 等四款产品，并取消原定 12 月对新一代 RTX Pro 5500 的小批量出货。知情人士称，英伟达原计划销售可串联 256 张 RTX Pro 5500 的机柜级系统，因整体算力超出美国出口限制而通知客户取消。据路透 10 月报道，字节跳动、阿里巴巴与腾讯已订购超 300 万张 RTX Pro 5500，按标价合计超 350 亿美元，英伟达原预计 2027 年第一季度开始商业交付。英伟达未回应置评，未说明暂停原因与时长。此事发生在其 CEO 黄仁勋婚外情风波与美国两党对芯片转口审查升级之际，商务部长卢特尼克定于 12 月 17 日赴参议院银行委员会作证。截至 10 月 25 日季度，中国大陆及香港客户为英伟达贡献 110.5 亿美元营收。此为权威媒体一手报道，非英伟达官方公告。",
+    keyPoints: [
+      "12-15 路透援引两名知情人士：英伟达通知中国客户暂停出货 L20、RTX Pro 5000、RTX Pro 6000D 等四款合规 AI 芯片，并取消 RTX Pro 5500 原定 12 月的小批量出货",
+      "被取消的还有可串联 256 张 RTX Pro 5500 的机柜级方案，原因据称是整体算力超出出口管制上限",
+      "字节跳动、阿里、腾讯此前订购超 300 万张 RTX Pro 5500、标价超 350 亿美元，原计划 2027 年 Q1 商业交付",
+      "英伟达未置评、未说明原因与时长；正值黄仁勋婚外情风波与两党审查，商务部长 12-17 赴参议院作证",
+      "中国大陆及香港客户上季贡献 110.5 亿美元营收（去年同期 29.7 亿）；英伟达 12-15 收跌 3.56% 创年内新低",
+    ],
+    org: "NVIDIA",
+    category: "行业动态",
+    date: "2026-12-15",
+    heat: 95,
+    authority: "verified",
+    precision: "exact",
+    sourceName: "路透社报道（经 Investing.com 转载，英伟达未置评，非官方公告）",
+    sourceUrl: "https://www.investing.com/news/stock-market-news/nvidia-halts-china-shipments-of-ai-chips-that-comply-with-us-rules-reuters-5086417",
+    refs: [
+      { name: "联合早报《消息：英伟达暂停对华交付多款合规AI晶片》（2026-12-15）", url: "https://www.zaobao.com.sg/news/world/story20261215-10156643" },
+      { name: "工商时报《辉达大转弯 四款AI晶片暂停出货中国》（2026-12-16）", url: "https://www.ctee.com.tw/news/20261216700064-439901" },
+    ],
+    article: "/blog/2026-12-16-nvidia-pauses-china-chip-shipments.html",
+  },
   {
     id: "apple-intelligence-china-1215",
     title: "苹果 AI 终于在中国落地：接入阿里千问，但新版 Siri 还是没来",
@@ -116,6 +142,32 @@ export const hotRanking: HotItem[] = [
       { name: "Reuters（经 Silicon Report）《South Korea to launch free state AI service》（2026-12-14，含 Artificial Analysis 8–11 分与 Anthropic 65 分对照）", url: "https://www.siliconreport.com/south-korea-to-launch-free-state-ai-service-reuters-reports" },
     ],
     article: "/blog/2026-12-15-korea-ai-for-all.html",
+  },
+  {
+    id: "absci-ai-hair-loss-abs201-1215",
+    title: "AI 设计的生发药首份人体数据：半年每平方厘米多 30.6 根，股价先涨九成再跌三成",
+    summary:
+      "2026 年 12 月 15 日，Absci（Nasdaq: ABSI）公布其生成式 AI 平台设计的抗催乳素受体（PRLR）抗体 ABS-201 的 1/2a 期 HEADLINE 试验中期数据。最低剂量 300 毫克组在 26 周时，经安慰剂校正后非毳毛目标区域毛发计数（TAHC）平均增加 30.6 根/平方厘米，总毛发计数（THC）平均增加 52.3 根/平方厘米；600 毫克、1200 毫克高剂量组仅称呈现上升趋势，未披露具体数值。试验在参与者层面仍未揭盲，公司称未报告与治疗相关的严重不良事件，多数不良事件为轻度，半衰期至少 65 天、支持一个疗程给药 2–3 次。完整 26 周数据预计 2027 年第二季度公布。据彭博与智通财经报道，最低剂量组有 7 名男性受试者；12 月 15 日 Absci 股价盘前一度涨约 90%，收盘反跌 33.3% 至 6.86 美元。ABS-201 尚未获批，安全性与有效性未确立。",
+    keyPoints: [
+      "12-15 Absci 公布 1/2a 期 HEADLINE 中期数据：ABS-201 为其生成式 AI 平台设计的抗催乳素受体抗体，从概念到进临床约 24 个月",
+      "最低剂量 300mg 组 26 周：安慰剂校正后非毳毛目标区毛发 +30.6 根/cm²，总毛发 +52.3 根/cm²",
+      "试验未揭盲、仅汇总数据；无治疗相关严重不良事件，多数不良事件轻度；半衰期 ≥65 天，疗程只需 2–3 次",
+      "600mg、1200mg 组只称「上升趋势」没给数字；完整 26 周数据待 2027 年 Q2，药未获批、有效性未确立",
+      "股价盘前一度涨约 90%、收盘跌 33.3% 至 6.86 美元；最低剂量组 7 名男性（彭博/智通财经），样本极小",
+    ],
+    org: "Absci",
+    category: "行业动态",
+    date: "2026-12-15",
+    heat: 86,
+    authority: "official",
+    precision: "exact",
+    sourceName: "Absci 投资者关系新闻稿（2026-12-15）",
+    sourceUrl: "https://investors.absci.com/news-releases/news-release-details/absci-announces-positive-interim-proof-concept-phase-12a-data",
+    refs: [
+      { name: "智通财经《脱发药赛道杀出AI黑马！Absci生发药早期临床数据亮眼，股价飙涨后急剧回落》（2026-12-15）", url: "https://cn.investing.com/news/stock-market-news/article-3715181" },
+      { name: "华尔街见闻《AI设计生发药早期试验初显成效，Absci盘前一度涨90%》（2026-12-15）", url: "https://www.sohu.com/a/1115267011_130887" },
+    ],
+    article: "/blog/2026-12-16-ai-designed-hair-loss-drug.html",
   },
   {
     id: "gemini-agent-spends-money-1214",
