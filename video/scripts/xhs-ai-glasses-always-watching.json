@@ -1,0 +1,38 @@
+{
+  "title": "眼镜在拍你\n你却不知道",
+  "date": "12.10",
+  "voice": "zh-CN-XiaoxiaoNeural",
+  "fps": 30,
+  "audio": "media/clips-ai-glasses-always-watching/r1/narration.mp3",
+  "captions": "generated/captions-ai-glasses-always-watching-r1.json",
+  "timeline": "generated/timeline-ai-glasses-always-watching-r1.json",
+  "sentences": [
+    { "text": "这副眼镜，可能正在拍你。", "rate": "+10%" },
+    "小米新AI眼镜，国补后两千三百多块。",
+    "摄像头藏在鼻梁边，五千万像素，能拍4K。",
+    {
+      "text": "还有眼动追踪，你看向货架，它就知道你在看什么。",
+      "pauseAfterMs": 300,
+      "rate": "-2%"
+    },
+    "更关键的是，环境感知镜头会一直开着。",
+    "官方说能按需启停，工作过程不留痕。",
+    {
+      "text": "可对面的你，怎么知道它是在看人，还是看配料表？",
+      "pauseAfterMs": 340,
+      "rate": "-2%"
+    },
+    "尤其饭桌上，举起手机会有默契，戴上眼镜没有。",
+    {
+      "text": "拍孩子骑车、看路牌听讲解，确实方便；比上一代贵八百块。",
+      "pauseAfterMs": 280,
+      "rate": "-3%"
+    },
+    {
+      "text": "我只想问：工作时，能不能亮一盏给外人看的灯？",
+      "pauseAfterMs": 420,
+      "rate": "-4%",
+      "pitch": "-2Hz"
+    }
+  ]
+}

@@ -21,6 +21,13 @@ import timelineJianyingAlibabaModel from "./generated/timeline-jianying-alibaba-
 import timelineHappywanPricePerSecond from "./generated/timeline-happywan-price-per-second-r1.json";
 import timelineLuchen71yiValuation from "./generated/timeline-luchen-71yi-valuation-r1.json";
 import timelineAiClonedThePolice from "./generated/timeline-ai-cloned-the-police-r1.json";
+import timelineAiWorksAFullDay from "./generated/timeline-ai-works-a-full-day-r1.json";
+import timelineAiDatingAgent from "./generated/timeline-ai-dating-agent-r1.json";
+import timelineAiGlassesAlwaysWatching from "./generated/timeline-ai-glasses-always-watching-r1.json";
+import timelineFuchengWangzheGame from "./generated/timeline-fucheng-wangzhe-game-r1.json";
+import timelineGeminiAgentSpendsYourMoney from "./generated/timeline-gemini-agent-spends-your-money-r1.json";
+import timelineAiDesignedHairLossDrug from "./generated/timeline-ai-designed-hair-loss-drug-r1.json";
+import timelineGoogle1bFineKidsAi from "./generated/timeline-google-1b-fine-kids-ai-r1.json";
 import { CongressVideo, CongressCover } from "./CongressVideo";
 import { IronVideo, IronCover } from "./IronVideo";
 import { IronVideoV2, IronCoverV2 } from "./IronVideoV2";
@@ -28,6 +35,426 @@ import { IronVideoV2, IronCoverV2 } from "./IronVideoV2";
 export const RemotionRoot: React.FC = () => {
   return (
     <>
+      <Composition
+        id="XhsGoogle1bFineKidsAi"
+        component={XhsVideo}
+        durationInFrames={timelineGoogle1bFineKidsAi.durationInFrames}
+        fps={timelineGoogle1bFineKidsAi.fps}
+        width={1080}
+        height={1920}
+        defaultProps={{
+          title: timelineGoogle1bFineKidsAi.title,
+          date: timelineGoogle1bFineKidsAi.date,
+          tag: "AI与孩子 · 画面示意",
+          audioSrc: timelineGoogle1bFineKidsAi.audio,
+          bgmSrc: "media/clips-google-1b-fine-kids-ai/r1/score.mp3",
+          captions: timelineGoogle1bFineKidsAi.captions,
+          clips: [
+            {
+              src: "media/clips-google-1b-fine-kids-ai/r1/c1-girls-phone.mp4",
+              frames: 330,
+              startFrom: 0,
+              focal: "50% 42%",
+              playbackRate: 1,
+              motion: "push",
+              cutStyle: "dissolve",
+            },
+            {
+              src: "media/clips-google-1b-fine-kids-ai/r1/c2-mom-daughter.mp4",
+              frames: 256,
+              startFrom: 0,
+              focal: "50% 45%",
+              playbackRate: 1,
+              motion: "pan-right",
+              cutStyle: "push-in",
+            },
+            {
+              src: "media/clips-google-1b-fine-kids-ai/r1/c3-classroom.mp4",
+              frames: 478,
+              startFrom: 0,
+              focal: "50% 50%",
+              playbackRate: 1,
+              motion: "pull",
+              cutStyle: "slide-left",
+            },
+            {
+              src: "media/clips-google-1b-fine-kids-ai/r1/c4-boy-study.mp4",
+              frames: 128,
+              startFrom: 0,
+              focal: "50% 42%",
+              playbackRate: 1,
+              motion: "push",
+              cutStyle: "dip-black",
+            },
+          ],
+          statCards: {
+            1: { big: "10亿美元", label: "谷歌认罚金额" },
+            2: { big: "2.5倍", label: "上一家纪录的两倍半" },
+            7: { big: "1个多月", label: "开关就装上了" },
+          },
+          quoteIdx: 8,
+        }}
+      />
+      <Composition
+        id="XhsAiDesignedHairLossDrug"
+        component={XhsVideo}
+        durationInFrames={timelineAiDesignedHairLossDrug.durationInFrames}
+        fps={timelineAiDesignedHairLossDrug.fps}
+        width={1080}
+        height={1920}
+        defaultProps={{
+          title: timelineAiDesignedHairLossDrug.title,
+          date: timelineAiDesignedHairLossDrug.date,
+          tag: "AI制药 · 画面示意",
+          audioSrc: timelineAiDesignedHairLossDrug.audio,
+          bgmSrc: "media/clips-ai-designed-hair-loss-drug/r1/score.mp3",
+          captions: timelineAiDesignedHairLossDrug.captions,
+          clips: [
+            {
+              src: "media/clips-ai-designed-hair-loss-drug/r1/c1-touch-hair.mp4",
+              frames: 298,
+              startFrom: 0,
+              focal: "50% 50%",
+              playbackRate: 1,
+              motion: "push",
+              cutStyle: "dissolve",
+            },
+            {
+              src: "media/clips-ai-designed-hair-loss-drug/r1/c2-lab-prepare.mp4",
+              frames: 320,
+              startFrom: 0,
+              focal: "50% 50%",
+              playbackRate: 1,
+              motion: "pan-right",
+              cutStyle: "push-in",
+            },
+            {
+              src: "media/clips-ai-designed-hair-loss-drug/r1/c3-microscope.mp4",
+              frames: 420,
+              startFrom: 0,
+              focal: "50% 50%",
+              playbackRate: 1,
+              motion: "pull",
+              cutStyle: "slide-left",
+            },
+            {
+              src: "media/clips-ai-designed-hair-loss-drug/r1/c4-cells.mp4",
+              frames: 272,
+              startFrom: 0,
+              focal: "50% 50%",
+              playbackRate: 1,
+              motion: "push",
+              cutStyle: "dip-black",
+            },
+          ],
+          statCards: {
+            2: { big: "30.6根", label: "每平方厘米多长的粗头发" },
+            4: { big: "九成→三成三", label: "股价先涨后跌" },
+            5: { big: "只有7人", label: "给出数字的那一组" },
+          },
+          quoteIdx: timelineAiDesignedHairLossDrug.captions.length - 1,
+        }}
+      />
+      <Composition
+        id="XhsAiDatingAgent"
+        component={XhsVideo}
+        durationInFrames={timelineAiDatingAgent.durationInFrames}
+        fps={timelineAiDatingAgent.fps}
+        width={1080}
+        height={1920}
+        defaultProps={{
+          title: timelineAiDatingAgent.title,
+          date: timelineAiDatingAgent.date,
+          tag: "AI防骗 · 画面示意",
+          audioSrc: timelineAiDatingAgent.audio,
+          bgmSrc: "media/clips-ai-dating-agent/r1/score.mp3",
+          captions: timelineAiDatingAgent.captions,
+          clips: [
+            {
+              src: "media/clips-ai-dating-agent/r1/c1-typing-closeup.mp4",
+              frames: 360,
+              startFrom: 0,
+              focal: "50% 50%",
+              playbackRate: 1,
+              motion: "push",
+              cutStyle: "dissolve",
+            },
+            {
+              src: "media/clips-ai-dating-agent/r1/c2-man-texting.mp4",
+              frames: 320,
+              startFrom: 1,
+              focal: "45% 50%",
+              playbackRate: 1,
+              motion: "pan-right",
+              cutStyle: "push-in",
+            },
+            {
+              src: "media/clips-ai-dating-agent/r1/c3-scroll-social.mp4",
+              frames: 330,
+              startFrom: 2,
+              focal: "55% 45%",
+              playbackRate: 1,
+              motion: "pull",
+              cutStyle: "slide-left",
+            },
+            {
+              src: "media/clips-ai-dating-agent/r1/c4-date-talk.mp4",
+              frames: 282,
+              startFrom: 3,
+              focal: "50% 45%",
+              playbackRate: 1,
+              motion: "push",
+              cutStyle: "dip-black",
+            },
+          ],
+          statCards: {
+            2: { big: "49个", label: "两天聊出的匹配" },
+            4: { big: "只有2人", label: "发现对面是AI" },
+            7: { big: "13%", label: "匹配率翻倍" },
+          },
+          quoteIdx: timelineAiDatingAgent.captions.length - 1,
+        }}
+      />
+      <Composition
+        id="XhsFuchengWangzheGame"
+        component={XhsVideo}
+        durationInFrames={timelineFuchengWangzheGame.durationInFrames}
+        fps={timelineFuchengWangzheGame.fps}
+        width={1080}
+        height={1920}
+        defaultProps={{
+          title: timelineFuchengWangzheGame.title,
+          date: timelineFuchengWangzheGame.date,
+          tag: "AI效率 · 画面示意",
+          audioSrc: timelineFuchengWangzheGame.audio,
+          bgmSrc: "media/clips-fucheng-wangzhe-game/r1/score.mp3",
+          captions: timelineFuchengWangzheGame.captions,
+          clips: [
+            {
+              src: "media/clips-fucheng-wangzhe-game/r1/c1-dev-celebrates.mp4",
+              frames: 360,
+              startFrom: 0,
+              focal: "50% 50%",
+              playbackRate: 0.85,
+              motion: "push",
+              cutStyle: "dissolve",
+            },
+            {
+              src: "media/clips-fucheng-wangzhe-game/r1/c2-code-screen.mp4",
+              frames: 278,
+              startFrom: 1,
+              focal: "50% 50%",
+              playbackRate: 0.85,
+              motion: "pan-right",
+              cutStyle: "push-in",
+            },
+            {
+              src: "media/clips-fucheng-wangzhe-game/r1/c3-gamer-mouse.mp4",
+              frames: 290,
+              startFrom: 2,
+              focal: "50% 50%",
+              playbackRate: 0.85,
+              motion: "pull",
+              cutStyle: "slide-left",
+            },
+            {
+              src: "media/clips-fucheng-wangzhe-game/r1/c4-typing.mp4",
+              frames: 306,
+              startFrom: 3,
+              focal: "50% 50%",
+              playbackRate: 0.85,
+              motion: "push",
+              cutStyle: "dip-black",
+            },
+          ],
+          statCards: {
+            1: { big: "5→20分钟", label: "他自己改了口" },
+            3: { big: "整整一夜", label: "上个月同一件事" },
+            7: { big: "能跑的壳子", label: "游戏圈这样评价" },
+          },
+          quoteIdx: timelineFuchengWangzheGame.captions.length - 1,
+        }}
+      />
+      <Composition
+        id="XhsGeminiAgentSpendsYourMoney"
+        component={XhsVideo}
+        durationInFrames={timelineGeminiAgentSpendsYourMoney.durationInFrames}
+        fps={timelineGeminiAgentSpendsYourMoney.fps}
+        width={1080}
+        height={1920}
+        defaultProps={{
+          title: timelineGeminiAgentSpendsYourMoney.title,
+          date: timelineGeminiAgentSpendsYourMoney.date,
+          tag: "AI防骗 · 画面示意",
+          audioSrc: timelineGeminiAgentSpendsYourMoney.audio,
+          bgmSrc: "media/clips-gemini-agent-spends-your-money/r1/score.mp3",
+          captions: timelineGeminiAgentSpendsYourMoney.captions,
+          clips: [
+            {
+              src: "media/clips-gemini-agent-spends-your-money/r1/c1-phone-call.mp4",
+              frames: 435,
+              startFrom: 0,
+              focal: "50% 45%",
+              playbackRate: 1,
+              motion: "push",
+              cutStyle: "dissolve",
+            },
+            {
+              src: "media/clips-gemini-agent-spends-your-money/r1/c2-buying-online.mp4",
+              frames: 250,
+              startFrom: 1,
+              focal: "50% 50%",
+              playbackRate: 1,
+              motion: "pan-right",
+              cutStyle: "push-in",
+            },
+            {
+              src: "media/clips-gemini-agent-spends-your-money/r1/c3-phone-card-pay.mp4",
+              frames: 280,
+              startFrom: 2,
+              focal: "50% 50%",
+              playbackRate: 1,
+              motion: "pull",
+              cutStyle: "slide-left",
+            },
+            {
+              src: "media/clips-gemini-agent-spends-your-money/r1/c4-online-payment.mp4",
+              frames: 224,
+              startFrom: 3,
+              focal: "50% 45%",
+              playbackRate: 1,
+              motion: "push",
+              cutStyle: "dip-black",
+            },
+          ],
+          statCards: {
+            1: { big: "免费", label: "谷歌AI助手" },
+            3: { big: "$1000", label: "单笔购物预算上限" },
+            5: { big: "自己付款", label: "关掉确认之后" },
+          },
+          quoteIdx: timelineGeminiAgentSpendsYourMoney.captions.length - 1,
+        }}
+      />
+      <Composition
+        id="XhsAiGlassesAlwaysWatching"
+        component={XhsVideo}
+        durationInFrames={timelineAiGlassesAlwaysWatching.durationInFrames}
+        fps={timelineAiGlassesAlwaysWatching.fps}
+        width={1080}
+        height={1920}
+        defaultProps={{
+          title: timelineAiGlassesAlwaysWatching.title,
+          date: timelineAiGlassesAlwaysWatching.date,
+          tag: "AI眼镜 · 画面示意",
+          audioSrc: timelineAiGlassesAlwaysWatching.audio,
+          bgmSrc: "media/clips-ai-glasses-always-watching/r1/score.mp3",
+          captions: timelineAiGlassesAlwaysWatching.captions,
+          clips: [
+            {
+              src: "media/clips-ai-glasses-always-watching/r1/c1-glasses-screen-reflection.mp4",
+              frames: 160,
+              startFrom: 0,
+              focal: "50% 50%",
+              playbackRate: 1,
+              motion: "push",
+              cutStyle: "dissolve",
+            },
+            {
+              src: "media/clips-ai-glasses-always-watching/r1/c2-restaurant-customers.mp4",
+              frames: 380,
+              startFrom: 1,
+              focal: "50% 50%",
+              playbackRate: 1,
+              motion: "pan-right",
+              cutStyle: "push-in",
+            },
+            {
+              src: "media/clips-ai-glasses-always-watching/r1/c3-shelf-glance.mp4",
+              frames: 360,
+              startFrom: 2,
+              focal: "55% 45%",
+              playbackRate: 1,
+              motion: "pull",
+              cutStyle: "slide-left",
+            },
+            {
+              src: "media/clips-ai-glasses-always-watching/r1/c4-phone-closeup.mp4",
+              frames: 438,
+              startFrom: 3,
+              focal: "50% 50%",
+              playbackRate: 1,
+              motion: "push",
+              cutStyle: "dip-black",
+            },
+          ],
+          statCards: {
+            1: { big: "2379元", label: "国补后到手价" },
+            4: { big: "一直开着", label: "环境感知镜头" },
+            8: { big: "贵800元", label: "比上一代" },
+          },
+          quoteIdx: timelineAiGlassesAlwaysWatching.captions.length - 1,
+        }}
+      />
+      <Composition
+        id="XhsAiWorksAFullDay"
+        component={XhsVideo}
+        durationInFrames={timelineAiWorksAFullDay.durationInFrames}
+        fps={timelineAiWorksAFullDay.fps}
+        width={1080}
+        height={1920}
+        defaultProps={{
+          title: timelineAiWorksAFullDay.title,
+          date: timelineAiWorksAFullDay.date,
+          tag: "AI工具 · 画面示意",
+          audioSrc: timelineAiWorksAFullDay.audio,
+          bgmSrc: "media/clips-ai-works-a-full-day/r1/score.mp3",
+          captions: timelineAiWorksAFullDay.captions,
+          clips: [
+            {
+              src: "media/clips-ai-works-a-full-day/r1/c1-office-night.mp4",
+              frames: 340,
+              startFrom: 3,
+              focal: "50% 45%",
+              playbackRate: 1,
+              motion: "push",
+              cutStyle: "dissolve",
+            },
+            {
+              src: "media/clips-ai-works-a-full-day/r1/c2-typing-top.mp4",
+              frames: 300,
+              startFrom: 1,
+              focal: "50% 50%",
+              playbackRate: 1,
+              motion: "pull",
+              cutStyle: "push-in",
+            },
+            {
+              src: "media/clips-ai-works-a-full-day/r1/c3-video-editing.mp4",
+              frames: 300,
+              startFrom: 2,
+              focal: "45% 45%",
+              playbackRate: 1,
+              motion: "pan-right",
+              cutStyle: "slide-left",
+            },
+            {
+              src: "media/clips-ai-works-a-full-day/r1/c4-late-break.mp4",
+              frames: 261,
+              startFrom: 10,
+              focal: "50% 45%",
+              playbackRate: 1,
+              motion: "push",
+              cutStyle: "dip-black",
+            },
+          ],
+          statCards: {
+            0: { big: "3倍", label: "账单多花的钱" },
+            3: { big: "25万行", label: "12小时删掉的代码" },
+            5: { big: "-1分", label: "常规任务得分变化" },
+          },
+          quoteIdx: timelineAiWorksAFullDay.captions.length - 1,
+        }}
+      />
       <Composition
         id="XhsAiClonedThePolice"
         component={XhsVideo}

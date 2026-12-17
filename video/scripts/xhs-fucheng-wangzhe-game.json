@@ -1,0 +1,38 @@
+{
+  "title": "刷个牙的功夫\nAI做完王者荣耀",
+  "date": "12.14",
+  "voice": "zh-CN-XiaoxiaoNeural",
+  "fps": 30,
+  "audio": "media/clips-fucheng-wangzhe-game/r1/narration.mp3",
+  "captions": "generated/captions-fucheng-wangzhe-game-r1.json",
+  "timeline": "generated/timeline-fucheng-wangzhe-game-r1.json",
+  "sentences": [
+    { "text": "刷牙回来，游戏做完了。", "rate": "+12%" },
+    "傅盛让新AI做了个网页版王者荣耀，五个英雄能选。",
+    "五打五人机、小地图、摇杆、三个技能都有。",
+    {
+      "text": "上个月做同样的事，他忙了整整一晚上。",
+      "pauseAfterMs": 320,
+      "rate": "-2%"
+    },
+    "他先说五分钟，回头一看改口二十分钟。",
+    "连英雄立绘和图标，都是模型自己画的。",
+    {
+      "text": "可游戏圈的人泼冷水：这就是个能跑通的壳子。",
+      "pauseAfterMs": 320,
+      "rate": "-2%"
+    },
+    "手感、平衡、数值、长期运营，一个都没有。",
+    {
+      "text": "但一位策划说，一两年内程序美术测试可能被替代。",
+      "pauseAfterMs": 300,
+      "rate": "-3%"
+    },
+    {
+      "text": "厉害的不是那个原型，是工期塌了。",
+      "pauseAfterMs": 420,
+      "rate": "-4%",
+      "pitch": "-2Hz"
+    }
+  ]
+}

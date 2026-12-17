@@ -1,0 +1,81 @@
+{
+  "title": "谷歌把AI\n默认开给了孩子",
+  "date": "12.17",
+  "voice": "zh-CN-XiaoxiaoNeural",
+  "fps": 30,
+  "audio": "media/clips-google-1b-fine-kids-ai/r1/narration.mp3",
+  "audioDurationSeconds": 39.419,
+  "durationInFrames": 1192,
+  "captions": [
+    {
+      "text": "谷歌把AI，默认开给了孩子。",
+      "startMs": 190,
+      "endMs": 2496,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "为此，它认罚十亿美元，创下新纪录。",
+      "startMs": 2776,
+      "endMs": 6295,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "这是美国监管机构开出的罚单，是上一家的两倍半。",
+      "startMs": 6455,
+      "endMs": 10862,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "没先问家长，也没说清孩子的话会被怎么用。",
+      "startMs": 11022,
+      "endMs": 15244,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "家长想看看孩子用了几次，这个功能被否了。",
+      "startMs": 15374,
+      "endMs": 19398,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "今年秋天，学校的作业工具里，AI还是默认开着。",
+      "startMs": 19538,
+      "endMs": 24204,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "谷歌说，搜索和AI，早就拆不开了。",
+      "startMs": 24334,
+      "endMs": 27769,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "可罚单一来，开关一个多月就装上了。",
+      "startMs": 27949,
+      "endMs": 31005,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "原来不是拆不开，是还没人拿着价目表上门。",
+      "startMs": 31205,
+      "endMs": 35263,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "你家孩子的学习机、手表，默认开了吗？",
+      "startMs": 35483,
+      "endMs": 39005,
+      "timestampMs": null,
+      "confidence": null
+    }
+  ]
+}

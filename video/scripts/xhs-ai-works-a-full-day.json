@@ -1,0 +1,31 @@
+{
+  "title": "AI干一天\n账单翻三倍",
+  "date": "12.12",
+  "voice": "zh-CN-XiaoxiaoNeural",
+  "fps": 30,
+  "audio": "media/clips-ai-works-a-full-day/r1/narration.mp3",
+  "captions": "generated/captions-ai-works-a-full-day-r1.json",
+  "timeline": "generated/timeline-ai-works-a-full-day-r1.json",
+  "sentences": [
+    {
+      "text": "AI干一天，账单翻三倍！",
+      "rate": "+5%"
+    },
+    "OpenAI新模型开了个持续模式：给它活，它自己干一整天。",
+    "会看时间、跑测试、查报错，走不通就换条路。",
+    "有人让它跑十二小时，删掉二十五万行代码。",
+    "连发布宣传片，都是它自己写程序做的。",
+    {
+      "text": "可测评说：常规任务分数没涨，钱倒是三倍。",
+      "pauseAfterMs": 280
+    },
+    "用过的人评价更扎心：好工程师，差产品经理。",
+    "它手很巧，但不会替你判断什么活值得干。",
+    {
+      "text": "以后拼的不是会不会用AI，是会不会派活和验收。",
+      "pauseAfterMs": 420,
+      "rate": "-3%",
+      "pitch": "-2Hz"
+    }
+  ]
+}

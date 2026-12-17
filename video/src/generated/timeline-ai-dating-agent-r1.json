@@ -1,0 +1,81 @@
+{
+  "title": "聊了49人\n只有2个识破",
+  "date": "12.13",
+  "voice": "zh-CN-XiaoxiaoNeural",
+  "fps": 30,
+  "audio": "media/clips-ai-dating-agent/r1/narration.mp3",
+  "audioDurationSeconds": 42.762,
+  "durationInFrames": 1292,
+  "captions": [
+    {
+      "text": "网聊两天的对象，其实是AI。",
+      "startMs": 190,
+      "endMs": 3056,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "一位程序员把交友软件交给AI，整整两天。",
+      "startMs": 3336,
+      "endMs": 7529,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "它自动刷资料、自动打招呼，聊出49个匹配。",
+      "startMs": 7659,
+      "endMs": 12223,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "还向二十多人发出见面邀请，六个答应了。",
+      "startMs": 12403,
+      "endMs": 16052,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "可49个人里，只有两个发现对面不是真人。",
+      "startMs": 16182,
+      "endMs": 20350,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "有人问：你的消息怎么这么像ChatGPT？",
+      "startMs": 20590,
+      "endMs": 24291,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "AI顺着话头，把见面约成了“先验证是不是本人”。",
+      "startMs": 24571,
+      "endMs": 29026,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "匹配率百分之十三，比他自己刷高了近一倍。",
+      "startMs": 29156,
+      "endMs": 33010,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "平台已经禁止自动化，可拦不住有人拿它走一遍。",
+      "startMs": 33140,
+      "endMs": 37448,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "刷资料是效率，聊天是关系——别把两件事都交出去。",
+      "startMs": 37608,
+      "endMs": 42422,
+      "timestampMs": null,
+      "confidence": null
+    }
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "title": "刷个牙的功夫\nAI做完王者荣耀",
+  "date": "12.14",
+  "voice": "zh-CN-XiaoxiaoNeural",
+  "fps": 30,
+  "audio": "media/clips-fucheng-wangzhe-game/r1/narration.mp3",
+  "audioDurationSeconds": 40.829,
+  "durationInFrames": 1234,
+  "captions": [
+    {
+      "text": "刷牙回来，游戏做完了。",
+      "startMs": 190,
+      "endMs": 2151,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "傅盛让新AI做了个网页版王者荣耀，五个英雄能选。",
+      "startMs": 2431,
+      "endMs": 7259,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "五打五人机、小地图、摇杆、三个技能都有。",
+      "startMs": 7389,
+      "endMs": 11491,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "上个月做同样的事，他忙了整整一晚上。",
+      "startMs": 11621,
+      "endMs": 15375,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "他先说五分钟，回头一看改口二十分钟。",
+      "startMs": 15555,
+      "endMs": 19360,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "连英雄立绘和图标，都是模型自己画的。",
+      "startMs": 19640,
+      "endMs": 23242,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "可游戏圈的人泼冷水：这就是个能跑通的壳子。",
+      "startMs": 23522,
+      "endMs": 27493,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "手感、平衡、数值、长期运营，一个都没有。",
+      "startMs": 27673,
+      "endMs": 32198,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "但一位策划说，一两年内程序美术测试可能被替代。",
+      "startMs": 32328,
+      "endMs": 37323,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "厉害的不是那个原型，是工期塌了。",
+      "startMs": 37483,
+      "endMs": 40482,
+      "timestampMs": null,
+      "confidence": null
+    }
+  ]
+}

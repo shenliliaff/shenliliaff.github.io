@@ -1,0 +1,46 @@
+{
+  "title": "AI能替你花钱了\n你敢把卡交给它吗",
+  "date": "12.15",
+  "voice": "zh-CN-XiaoxiaoNeural",
+  "fps": 30,
+  "audio": "media/clips-gemini-agent-spends-your-money/r1/narration.mp3",
+  "captions": "generated/captions-gemini-agent-spends-your-money-r1.json",
+  "timeline": "generated/timeline-gemini-agent-spends-your-money-r1.json",
+  "sentences": [
+    { "text": "AI能替你花钱了，你敢交卡吗？", "rate": "+14%" },
+    "谷歌上线了一个免费的AI助手，能替你打电话问价。",
+    {
+      "text": "它能比价、下单、盯住商品，一降价就帮你买下来。",
+      "pauseAfterMs": 320,
+      "rate": "-2%"
+    },
+    {
+      "text": "更狠的是，它能设一千美元的购物预算。",
+      "pauseAfterMs": 300,
+      "rate": "-2%"
+    },
+    "默认会先问你一句，但你可以把确认关掉。",
+    "只要条件满足，它就自己付款，不再问你。",
+    {
+      "text": "安全底线也有：不碰你的卡号密码，用虚拟卡号。",
+      "pauseAfterMs": 320,
+      "rate": "-2%"
+    },
+    {
+      "text": "可门一旦留给你，开不开，就是你自己的事了。",
+      "pauseAfterMs": 380,
+      "rate": "-3%"
+    },
+    {
+      "text": "说到底，它替你操心，也替你花钱。",
+      "pauseAfterMs": 340,
+      "rate": "-2%"
+    },
+    {
+      "text": "反正我的确认键，先留着。",
+      "pauseAfterMs": 460,
+      "rate": "-4%",
+      "pitch": "-2Hz"
+    }
+  ]
+}

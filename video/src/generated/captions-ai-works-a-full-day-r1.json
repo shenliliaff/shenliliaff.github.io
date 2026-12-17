@@ -1,0 +1,65 @@
+[
+  {
+    "text": "AI干一天，账单翻三倍！",
+    "startMs": 190,
+    "endMs": 2527,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "OpenAI新模型开了个持续模式：给它活，它自己干一整天。",
+    "startMs": 2807,
+    "endMs": 8477,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "会看时间、跑测试、查报错，走不通就换条路。",
+    "startMs": 8757,
+    "endMs": 13215,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "有人让它跑十二小时，删掉二十五万行代码。",
+    "startMs": 13345,
+    "endMs": 17168,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "连发布宣传片，都是它自己写程序做的。",
+    "startMs": 17298,
+    "endMs": 20852,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "可测评说：常规任务分数没涨，钱倒是三倍。",
+    "startMs": 21132,
+    "endMs": 25674,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "用过的人评价更扎心：好工程师，差产品经理。",
+    "startMs": 25814,
+    "endMs": 30497,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "它手很巧，但不会替你判断什么活值得干。",
+    "startMs": 30777,
+    "endMs": 34629,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "以后拼的不是会不会用AI，是会不会派活和验收。",
+    "startMs": 34989,
+    "endMs": 39367,
+    "timestampMs": null,
+    "confidence": null
+  }
+]

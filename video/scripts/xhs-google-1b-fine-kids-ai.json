@@ -1,0 +1,50 @@
+{
+  "title": "谷歌把AI\n默认开给了孩子",
+  "date": "12.17",
+  "voice": "zh-CN-XiaoxiaoNeural",
+  "fps": 30,
+  "audio": "media/clips-google-1b-fine-kids-ai/r1/narration.mp3",
+  "captions": "generated/captions-google-1b-fine-kids-ai-r1.json",
+  "timeline": "generated/timeline-google-1b-fine-kids-ai-r1.json",
+  "sentences": [
+    { "text": "谷歌把AI，默认开给了孩子。", "rate": "+18%" },
+    {
+      "text": "为此，它认罚十亿美元，创下新纪录。",
+      "pauseAfterMs": 300,
+      "rate": "-2%"
+    },
+    {
+      "text": "这是美国监管机构开出的罚单，是上一家的两倍半。",
+      "pauseAfterMs": 300,
+      "rate": "-2%"
+    },
+    "没先问家长，也没说清孩子的话会被怎么用。",
+    {
+      "text": "家长想看看孩子用了几次，这个功能被否了。",
+      "pauseAfterMs": 280,
+      "rate": "-2%"
+    },
+    "今年秋天，学校的作业工具里，AI还是默认开着。",
+    {
+      "text": "谷歌说，搜索和AI，早就拆不开了。",
+      "pauseAfterMs": 320,
+      "rate": "-2%"
+    },
+    {
+      "text": "可罚单一来，开关一个多月就装上了。",
+      "pauseAfterMs": 340,
+      "rate": "-2%"
+    },
+    {
+      "text": "原来不是拆不开，是还没人拿着价目表上门。",
+      "pauseAfterMs": 360,
+      "rate": "-2%"
+    },
+    {
+      "text": "你家孩子的学习机、手表，默认开了吗？",
+      "pauseAfterMs": 480,
+      "rate": "-4%",
+      "pitch": "-2Hz"
+    }
+  ]
+}

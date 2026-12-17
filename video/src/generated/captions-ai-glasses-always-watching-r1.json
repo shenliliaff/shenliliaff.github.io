@@ -1,0 +1,72 @@
+[
+  {
+    "text": "这副眼镜，可能正在拍你。",
+    "startMs": 190,
+    "endMs": 2303,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "小米新AI眼镜，国补后两千三百多块。",
+    "startMs": 2583,
+    "endMs": 6561,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "摄像头藏在鼻梁边，五千万像素，能拍4K。",
+    "startMs": 6841,
+    "endMs": 11217,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "还有眼动追踪，你看向货架，它就知道你在看什么。",
+    "startMs": 11347,
+    "endMs": 15998,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "更关键的是，环境感知镜头会一直开着。",
+    "startMs": 16158,
+    "endMs": 20066,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "官方说能按需启停，工作过程不留痕。",
+    "startMs": 20346,
+    "endMs": 24038,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "可对面的你，怎么知道它是在看人，还是看配料表？",
+    "startMs": 24318,
+    "endMs": 28951,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "尤其饭桌上，举起手机会有默契，戴上眼镜没有。",
+    "startMs": 29151,
+    "endMs": 33634,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "拍孩子骑车、看路牌听讲解，确实方便；比上一代贵八百块。",
+    "startMs": 33764,
+    "endMs": 39547,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "我只想问：工作时，能不能亮一盏给外人看的灯？",
+    "startMs": 39687,
+    "endMs": 43939,
+    "timestampMs": null,
+    "confidence": null
+  }
+]
