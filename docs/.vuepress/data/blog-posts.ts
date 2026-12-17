@@ -13,6 +13,16 @@ export interface BlogPost {
 /** 全部文章，按日期降序（最新在最前） */
 export const blogPosts: BlogPost[] = [
   {
+    title: "一年烧掉450亿美元，OpenAI 打算明年春天上市",
+    date: "2026-12-17",
+    url: "/blog/2026-12-17-openai-ipo-450-billion-burn.html",
+  },
+  {
+    title: "谷歌被罚10亿美元，因为AI默认开给了孩子",
+    date: "2026-12-17",
+    url: "/blog/2026-12-17-google-1b-fine-kids-ai.html",
+  },
+  {
     title: "算力都拿去拍爽剧了？字节说只有 1.4%",
     date: "2026-12-16",
     url: "/blog/2026-12-16-one-point-four-percent.html",
