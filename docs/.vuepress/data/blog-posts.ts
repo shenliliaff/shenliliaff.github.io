@@ -13,6 +13,11 @@ export interface BlogPost {
 /** 全部文章，按日期降序（最新在最前） */
 export const blogPosts: BlogPost[] = [
   {
+    title: "阿里提前交卷：AI 年化 300 亿，视频一周涨 2.5 倍",
+    date: "2026-12-17",
+    url: "/blog/2026-12-17-alibaba-300-yi-early.html",
+  },
+  {
     title: "一年烧掉450亿美元，OpenAI 打算明年春天上市",
     date: "2026-12-17",
     url: "/blog/2026-12-17-openai-ipo-450-billion-burn.html",
