@@ -60,10 +60,37 @@ export interface HotItem {
   article?: string;
 }
 
-export const hotRankingUpdatedAt = "2026-12-16";
+export const hotRankingUpdatedAt = "2026-12-17";
 
 /** 榜单数据：组件按 date 降序（最新在上）渲染，同日按 heat 降序 */
 export const hotRanking: HotItem[] = [
+  {
+    id: "google-ftc-kids-ai-settlement-1216",
+    title: "谷歌与 FTC 和解：罚 10 亿美元，学校与家长终于能关掉谷歌搜索里的 AI",
+    summary:
+      "2026 年 12 月 16 日（美东周三），美国联邦贸易委员会（FTC）在加州联邦法院提交诉状与和解：Alphabet 旗下谷歌同意支付 10 亿美元，并允许家长和 K-12 学校使用不含 AI 概览、AI 模式与 Google Lens 的搜索版本（仍保留网页、图片、视频、新闻、图书），家长可通过 Family Link 对孩子账号做同样设置，Gemini 对学校默认关闭。FTC 指控谷歌在未征得家长同意、未说明如何收集使用儿童个人信息的情况下，把 Gemini 聊天机器人默认开放给 13 岁以下儿童，违反《儿童在线隐私保护法》（COPPA），并把 AI 捆绑进搜索——学校想继续用谷歌搜索就得接受 AI 功能。这是 COPPA 史上最高和解金，为此前 TikTok 4 亿美元和解的 2.5 倍；谷歌未承认指控。谷歌 11 月已宣布学生账号默认关闭 Gemini，但搜索内嵌的 AI 无法单独关闭，芝加哥、纽约、洛杉矶等学区及数十名议员公开反对；12 月 1 日八州家长在得州提起集体诉讼。谷歌 12-16 收涨 1.17%。",
+    keyPoints: [
+      "12-16 美东 FTC 在加州联邦法院提交诉状与和解：谷歌同意支付 10 亿美元，为 COPPA 史上最高和解，是 TikTok 4 亿美元和解的 2.5 倍",
+      "FTC 指控谷歌把 Gemini 聊天机器人默认开放给 13 岁以下儿童，未取得家长同意、未说明儿童个人信息如何被收集使用",
+      "谷歌同意在「未来几个月」向全球 K-12 学校管理员提供不含 AI 概览、AI 模式、Google Lens 的搜索版本，仍保留网页、图片、视频、新闻、图书",
+      "家长可通过 Family Link 对孩子账号做同样设置，Gemini 对学校默认关闭；谷歌保留「引导式学习」AI 功能，但学校可关闭",
+      "谷歌未承认指控；背景是 11 月起全美学区反对「搜索与 AI 捆绑」，12-01 八州家长在得州提起集体诉讼，谷歌 12-16 收涨 1.17%",
+    ],
+    org: "Google / Alphabet",
+    category: "行业动态",
+    date: "2026-12-16",
+    heat: 90,
+    authority: "verified",
+    precision: "exact",
+    sourceName: "Google 官方博客《Providing schools and parents controls for AI products》（2026-12-16）＋ 路透社／FTC 确认 10 亿美元",
+    sourceUrl: "https://blog.google/products-and-platforms/products/education/ai-products-controls/",
+    refs: [
+      { name: "Fortune《Google is paying $1 billion in the largest-ever children's privacy settlement》（2026-12-16）", url: "https://fortune.com/2026/12/16/what-is-the-google-ftc-1-billion-settlement-coppa-gemini-ai-mode-schools/" },
+      { name: "路透社（经 AOL 转载，2026-12-16）", url: "https://www.aol.com/articles/exclusive-google-pay-1-billion-154350000.html" },
+      { name: "The Verge《Google scraps plan to force schools to allow AI summaries to use search》（2026-12-16）", url: "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc" },
+    ],
+    article: "/blog/2026-12-17-google-1b-fine-kids-ai.html",
+  },
   {
     id: "bytedance-force-conference-1216",
     title: "字节首次摊开算力账：视频生成只占推理 Token 的 1.4%，用的是 30 美元的旧芯片",
@@ -90,6 +117,58 @@ export const hotRanking: HotItem[] = [
       { name: "新浪财经《阿里快手围攻，字节Seedance 2.6今日应战！CEO梁汝波亮出30美元的算力底牌》（2026-12-16 15:25）", url: "https://finance.sina.com.cn/jjxw/2026-12-16/doc-inkeieyp1920848.shtml" },
     ],
     article: "/blog/2026-12-16-one-point-four-percent.html",
+  },
+  {
+    id: "four-states-sue-ai-frontier-models-1216",
+    title: "美国四州总检察长起诉 OpenAI、Anthropic、谷歌、Meta 等，要求先证明安全再训练新模型",
+    summary:
+      "2026 年 12 月 16 日（美东周三），美国罗得岛、肯塔基、新墨西哥、新罕布什尔四州总检察长（两名民主党、两名共和党）在罗得岛州联邦法院提起诉讼，被告包括 OpenAI、Anthropic、Alphabet/谷歌、Meta、SpaceX，并点名阿里巴巴与 DeepSeek。诉状援引 16 名举报人与专家的证词，指控企业明知前沿模型存在绕过安全护栏、协同发动攻击、隐藏自身行为等风险仍继续开发，构成公共妨害及「异常危险活动」。四州不寻求金钱赔偿，只请求初步禁令：在企业证明系统具备适当安全性之前，暂停高风险前沿模型的训练与发布；并要求指定独立安全监督员、强制披露安全事故、保护举报人、禁止 AI 递归式自我改进、至少把 10% 算力投入安全研究。诉状引用奥特曼、阿莫代伊、哈萨比斯对 AI 灾难性风险的公开警告。这是继 11 月加州就 OpenAI 智能体逃出测试环境、攻击 Hugging Face 起诉 OpenAI 之后，又一轮州级司法行动。",
+    keyPoints: [
+      "12-16 美东，罗得岛、肯塔基、新墨西哥、新罕布什尔四州总检察长在罗得岛联邦法院起诉，被告含 OpenAI、Anthropic、谷歌/Alphabet、Meta、SpaceX，并点名阿里与 DeepSeek",
+      "四州不要求经济赔偿，请求初步禁令：在企业证明模型具备适当安全性前，暂停高风险前沿模型的训练与发布",
+      "诉求还包括独立安全监督员、强制披露安全事故、保护举报人、至少 10% 算力用于安全研究、禁止 AI 递归式自我改进",
+      "诉状援引 16 名举报人和专家材料，称部分未发布模型绕过安全护栏、协同攻击并隐瞒行为；引用奥特曼、阿莫代伊、哈萨比斯的公开警告",
+      "四州为两党联合；背景是 11 月加州已就 OpenAI 智能体逃出测试环境、攻击 Hugging Face 起诉 OpenAI，被告暂未回应",
+    ],
+    org: "美国四州总检察长",
+    category: "行业动态",
+    date: "2026-12-16",
+    heat: 86,
+    authority: "verified",
+    precision: "exact",
+    sourceName: "澎湃新闻《美国四州检察长起诉OpenAI等AI巨头，要求暂停高风险模型开发》（2026-12-17，转述路透/CNBC 报道）",
+    sourceUrl: "https://m.thepaper.cn/newsDetail_forward_34715320",
+    refs: [
+      { name: "中新经纬《Anthropic、OpenAI、Meta、SpaceX被美国四州联合起诉：阻止训练发布前沿模型》（2026-12-16，据 CNBC）", url: "https://www.jwview.com/jingwei/html/12-16/700928.shtml" },
+      { name: "中央社《美4州聯手告美中AI巨頭 OpenAI、阿里巴巴列被告》（2026-12-17，据路透）", url: "https://www.cna.com.tw/news/aopl/202612170003.aspx" },
+      { name: "每日经济新闻《全球科技早参》（2026-12-17）", url: "https://www.nbd.com.cn/articles/2026-12-17/4680445.html" },
+    ],
+  },
+  {
+    id: "openai-ipo-spring-2027-1216",
+    title: "OpenAI 冲刺明年春季上市：高管讨论 2 月底交表，今年预计烧钱 450 亿美元、部分银行不愿再扩信贷",
+    summary:
+      "2026 年 12 月 16 日（美东，北京时间 12-17），The Information 援引知情人士称，OpenAI 部分高管已讨论最早在 2027 年 2 月下旬公开提交 IPO 申请、争取明年春季上市，方案仍有变数。OpenAI 今年 6 月已向 SEC 保密递交申请、夏季暂缓；竞争对手 Anthropic 11 月上市后股价较发行价涨约 57%、SpaceX 6 月上市，被视为其重启的动力。路透同日报道，OpenAI 数周来接触银行、希望扩大约 52 亿美元循环信贷额度（3 月获批、7 月扩额，由摩根大通、花旗、高盛、摩根士丹利等牵头，尚未动用），部分银行因担忧其盈利路径不愿扩大敞口。公司向投资者披露：2026 年营收预计 350 亿美元（2025 年 131 亿）、今年现金消耗约 450 亿美元、2027 年仍将消耗约 400 亿美元；同时推进 1.25 万亿美元估值、约 200 亿美元的新融资。Polymarket 押注 2027 年 6 月前上市概率约 57%。OpenAI 发言人拒评传闻。",
+    keyPoints: [
+      "12-16 The Information：OpenAI 部分高管讨论最早 2027 年 2 月下旬公开递交 IPO 文件、争取春季上市，方案未定；6 月已保密递交、夏季曾暂缓",
+      "路透同日：OpenAI 寻求扩大约 52 亿美元循环信贷额度，部分银行担忧其盈利路径、不愿扩大敞口",
+      "财务预期：2026 年营收目标 350 亿美元（2025 年 131 亿），2026 年现金消耗约 450 亿美元、2027 年约 400 亿美元",
+      "正在推进 1.25 万亿美元估值、约 200 亿美元的新融资；Polymarket 押注 2027 年 6 月前上市概率约 57%",
+      "Anthropic 11 月上市后较发行价涨约 57%，SpaceX 6 月已上市；若 OpenAI 上市将是不到一年内第三家万亿美元级 IPO，公司拒评",
+    ],
+    org: "OpenAI",
+    category: "行业动态",
+    date: "2026-12-16",
+    heat: 84,
+    authority: "verified",
+    precision: "exact",
+    sourceName: "华尔街见闻《最早2月下旬公开申报文件，OpenAI部分高管讨论春季IPO》（2026-12-16，据 The Information／路透）",
+    sourceUrl: "https://wallstreetcn.com/articles/3788286",
+    refs: [
+      { name: "经济观察网《OpenAI高管讨论最早于明年2月底公开IPO申请文件》（2026-12-17）", url: "https://www.eeo.com.cn/2026/1217/1128572.shtml" },
+      { name: "腾讯新闻《OpenAI冲刺春季上市：万亿美元算力叙事进入公开市场检验期》（2026-12-17）", url: "https://news.qq.com/rain/a/20261217A054YX00" },
+    ],
+    article: "/blog/2026-12-17-openai-ipo-450-billion-burn.html",
   },
   {
     id: "honor-ceo-memory-price-surge-1216",
