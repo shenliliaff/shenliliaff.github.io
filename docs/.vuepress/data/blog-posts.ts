@@ -13,6 +13,16 @@ export interface BlogPost {
 /** 全部文章，按日期降序（最新在最前） */
 export const blogPosts: BlogPost[] = [
   {
+    title: "AI用13秒让玻璃桥“塌了”，他被判了8个月",
+    date: "2026-12-18",
+    url: "/blog/2026-12-18-ai-bridge-rumor-8-months.html",
+  },
+  {
+    title: "内存条从300涨到1800，美光净赚472亿美元",
+    date: "2026-12-18",
+    url: "/blog/2026-12-18-memory-300-to-1800-micron.html",
+  },
+  {
     title: "阿里提前交卷：AI 年化 300 亿，视频一周涨 2.5 倍",
     date: "2026-12-17",
     url: "/blog/2026-12-17-alibaba-300-yi-early.html",
