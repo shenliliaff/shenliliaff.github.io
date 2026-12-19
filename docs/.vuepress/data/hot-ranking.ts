@@ -118,6 +118,31 @@ export const hotRanking: HotItem[] = [
     article: "/blog/2026-12-18-apps-shut-door-alibaba-amap.md",
   },
   {
+    id: "google-gemini-helium-1218",
+    title: "谷歌发布 Gemini Helium：默认档少用 40% 输出 token 追平前代最高分，编程成本降 20%–30%",
+    summary:
+      "2026 年 12 月 18 日，谷歌发布 Gemini Helium（署名 Google DeepMind 高级副总裁兼 Google 首席 AI 架构师 Koray Kavukcuoglu），主打高吞吐工作负载、并行子智能体与复杂日常任务的性价比。官方称：默认思考档以少 40% 以上的输出 token 追平 Gemini Hydrogen 最高智能分；内部实时代码测试中，中档思考下预估成本降低 20%–30%，xhigh 档编程轮次完成速度最高达 Hydrogen 两倍。Artificial Analysis 智能指数 v5.1（第三方评测）xhigh 档得分 55，高于 Hydrogen 的 50。定价与 Hydrogen 相同：每百万输入 token 1.50 美元、输出 7.50 美元，上下文 100 万 token；重新提供 minimal 思考档。即日起上线 Gemini API、Google AI Studio、Google Antigravity、Gemini 企业版、Gemini app，并向 Google AI Pro/Ultra 订阅用户在 Google 搜索 AI Mode 中推出；同时成为本周发布的 Gemini agent 默认模型。官方还称在 Zapier AutomationBench v1.5 得 52.0%，内部实时代码测试中开发者取消或回滚编辑减少 40%。",
+    keyPoints: [
+      "12-18 谷歌发布 Gemini Helium：默认档少用 40%+ 输出 token 即追平 Hydrogen 最高智能分",
+      "内部实时代码测试：中档思考预估成本降 20%–30%，xhigh 档编程轮次最快 2 倍，开发者回滚减少 40%",
+      "第三方 Artificial Analysis 智能指数 v5.1 xhigh 档 55 分（Hydrogen 50）；Zapier AutomationBench v1.5 得 52.0%",
+      "定价同 Hydrogen：每百万输入 1.50 美元、输出 7.50 美元，100 万 token 上下文，重新提供 minimal 思考档",
+      "上线 Gemini API、AI Studio、Antigravity、Gemini 企业版与 Gemini app，并向 AI Pro/Ultra 订阅用户开放搜索 AI Mode；成为新 Gemini agent 默认模型",
+      "官方称内部评测中未请求的多余改动减少逾半、虚构陈述近乎减半；瞄准高频工作流与并行子智能体，与更大模型 Gemini Neon 协同",
+    ],
+    org: "Google DeepMind",
+    category: "模型发布",
+    date: "2026-12-18",
+    heat: 85,
+    authority: "official",
+    precision: "exact",
+    sourceName: "Google 官方博客《Introducing Gemini Helium》（2026-12-18）",
+    sourceUrl: "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+    refs: [
+      { name: "财联社《谷歌发布新模型Gemini Helium 宣称部分编程成本最高可降三成》（2026-12-19）", url: "https://www.cls.cn/detail/2566662" },
+    ],
+  },
+  {
     id: "doubao-1-8-seedance-1-5-pro-1218",
     title: "火山引擎发布豆包大模型 1.8 与 Seedance 1.5 pro：日均 Token 突破 50 万亿，推「AI 节省计划」最高省 47%",
     summary:
