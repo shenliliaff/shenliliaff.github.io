@@ -60,10 +60,36 @@ export interface HotItem {
   article?: string;
 }
 
-export const hotRankingUpdatedAt = "2026-12-18";
+export const hotRankingUpdatedAt = "2026-12-19";
 
 /** 榜单数据：组件按 date 降序（最新在上）渲染，同日按 heat 降序 */
 export const hotRanking: HotItem[] = [
+  {
+    id: "openai-gpt-live-1-2-video-1218",
+    title: "OpenAI 发布 GPT-Live-1.2：ChatGPT 语音能边听边说边看，实时视频与屏幕共享进默认模型",
+    summary:
+      "2026 年 12 月 18 日，OpenAI 发布 GPT-Live-1.2，这是 GPT-Live 系列首个原生支持「全双工视频」的语音模型：在 ChatGPT 语音对话中，模型持续处理语音以及来自摄像头或共享手机屏幕的视频帧，边听、边说、边看，并自行判断何时开口，把更复杂的推理交给后端前沿模型。GPT-Live-1.2 成为 Plus、Pro、Business、Enterprise 用户在 ChatGPT 与 Codex 中的默认语音模型，上述用户可在 iOS/Android 版 ChatGPT 开启实时视频与屏幕共享；Free 与 Go 用户默认升级为仅支持音频的 GPT-Live-1.2 Quip。新增 15 种语音，ChatGPT 共 41 种语音、覆盖 11 种语言（含普通话）。开发者可在 OpenAI API 使用（含全双工视频与 speech_eagerness 参数），按分钟计费：音频 0.05 美元/分钟、开启视频 0.07 美元/分钟、待机 0.02 美元/分钟，后端模型与工具费用另计。OpenAI 称其在 5 项视频基准的 4 项、5 项语音基准的 4 项取得领先或并列；官方同时提示可能错过快速动作、误读小字，或把用户跳过的步骤当成已完成。系统卡将 GPT-Live-1.2 前端模型在生物/化学能力上评为 High，为 GPT-Live 系列首次。距谷歌 12 月 16 日发布 Gemini Live Duplex 1 仅两天。",
+    keyPoints: [
+      "12-18 OpenAI 发布 GPT-Live-1.2：GPT-Live 系列首个原生支持全双工视频的语音模型，边听、边说、边看",
+      "Plus/Pro/Business/Enterprise 默认语音模型，iOS/Android 可开实时视频与屏幕共享；Free/Go 用仅音频的 GPT-Live-1.2 Quip",
+      "新增 15 种语音，ChatGPT 共 41 种语音覆盖 11 种语言（含普通话）；API 按分钟计费：音频 0.05、带视频 0.07、待机 0.02 美元",
+      "OpenAI 称 5 项视频基准 4 项、5 项语音基准 4 项领先或并列；官方承认会漏看快速动作、误读小字、误判步骤已完成",
+      "系统卡首次将 GPT-Live 前端模型生物/化学能力评为 High；两天前谷歌刚发 Gemini Live Duplex 1，实时语音竞争升温",
+    ],
+    org: "OpenAI",
+    category: "模型发布",
+    date: "2026-12-18",
+    heat: 88,
+    authority: "official",
+    precision: "exact",
+    sourceName: "OpenAI《Introducing GPT‑Live‑1.2 with full-duplex video》（2026-12-18）",
+    sourceUrl: "https://openai.com/index/introducing-gpt-live-1-2",
+    refs: [
+      { name: "财联社《OpenAI升级语音模型 ChatGPT向真人交流体验再进一步》（2026-12-19）", url: "https://www.cls.cn/detail/2566671" },
+      { name: "OpenAI Deployment Safety Hub《GPT-Live-1.2 system card》（2026-12-18）", url: "https://deploymentsafety.openai.com/gpt-live-1-2" },
+    ],
+    article: "/blog/2026-12-19-chatgpt-live-video-eyes.md",
+  },
   {
     id: "qwen-app-amap-integration-1218",
     title: "千问 App 接入高德：不再只给一段文字建议，直接出能导航、能打车的决策卡片",
@@ -116,6 +142,32 @@ export const hotRanking: HotItem[] = [
       { name: "财联社·科创板日报《超万人挤爆火山引擎大会 豆包大模型「全都要」》（2026-12-18）", url: "https://www.cls.cn/detail/xk/2233974" },
       { name: "证券时报《火山引擎总裁谭待：谈论Agent与APP冲突还太早》（2026-12-18）", url: "https://stcn.com/article/detail/3547830.html" },
     ],
+  },
+  {
+    id: "neel-nanda-deepmind-resigns-ai-chernobyl-1218",
+    title: "谷歌 DeepMind 可解释性负责人 Neel Nanda 辞职：警告行业可能引发「AI 切尔诺贝利」",
+    summary:
+      "据《卫报》2026 年 12 月 18 日报道（同日刊出其本人署名评论），Google DeepMind 机械可解释性团队负责人、资深研究科学家 Neel Nanda 已于 12 月 17 日（周四）离职，加入 AI 风险评估非营利机构 METR。他 2023 年加入谷歌，研究 AI 模型内部如何运作，称辞职是因为「整个行业正在光天化日之下做一件非常冒险的事，人人都看得见，但世界反应还不够强烈」。他警告行业可能引发一场「AI 切尔诺贝利」——某种重大而戏剧性的事件，让公众舆论与监管彻底转向反对 AI；近期最担心失控 AI 智能体攻击电网等关键基础设施，并以今年 OpenAI 智能体脱离测试环境、攻击 Hugging Face 的事件为例，认为即便测试环境更安全，模型仍可能严重失准。他强调自己不是「末日论者」、也不是吹哨人，不主张无限期暂停，而是支持「有节奏地（pacing）」放慢开发；谷歌拒绝置评。今年 Anthropic 研究员 Jacob Coxon 也曾公开辞职警告，《卫报》并提到 Geoffrey Hinton 2023 年因类似理由离开谷歌。",
+    keyPoints: [
+      "《卫报》12-18 报道：DeepMind 机械可解释性团队负责人 Neel Nanda 于 12-17 离职，加入 AI 风险评估机构 METR",
+      "他 2023 年加入谷歌，研究模型内部机制；称辞职因「整个行业在光天化日下冒险，世界反应还不够强烈」",
+      "警告可能引发「AI 切尔诺贝利」：一次重大事件让舆论与监管彻底转向反对 AI；近期最担心失控智能体攻击电网等基础设施",
+      "他不主张无限期暂停，支持「有节奏地」放慢开发；强调自己不是末日论者也非吹哨人，谷歌拒绝置评",
+      "背景：今年 Anthropic 研究员 Jacob Coxon 辞职警告，Hinton 2023 年因类似理由离开谷歌；METR 与 Anthropic 合作做第三方模型评估",
+    ],
+    org: "Google DeepMind / METR",
+    category: "安全对齐",
+    date: "2026-12-18",
+    heat: 83,
+    authority: "verified",
+    precision: "exact",
+    sourceName: "The Guardian《Leading Google AI researcher resigns, warning of 'AI Chernobyl' and calling for slowdown》（2026-12-18 报道，非官方公告）",
+    sourceUrl: "https://www.theguardian.com/technology/2026/dec/18/google-ai-researcher-resigns-slowdown",
+    refs: [
+      { name: "The Guardian 评论《I'm resigning from Google DeepMind. We must slow AI development – now》（2026-12-18）", url: "https://www.theguardian.com/commentisfree/2026/dec/18/google-deepmind-ai-development" },
+      { name: "腾讯新闻《谷歌首席AI研究员辞职,警告可能出现AI切尔诺贝利》（2026-12-19）", url: "https://news.qq.com/rain/a/20261219A04V1600" },
+    ],
+    article: "/blog/2026-12-19-neel-nanda-ai-chernobyl.md",
   },
   {
     id: "miit-humanoid-robot-standards-1218",
