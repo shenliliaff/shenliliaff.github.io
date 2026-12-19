@@ -13,6 +13,16 @@ export interface BlogPost {
 /** 全部文章，按日期降序（最新在最前） */
 export const blogPosts: BlogPost[] = [
   {
+    title: "谷歌顶尖研究员辞职：小心一场「AI 切尔诺贝利」",
+    date: "2026-12-19",
+    url: "/blog/2026-12-19-neel-nanda-ai-chernobyl.html",
+  },
+  {
+    title: "ChatGPT 长了眼睛：摄像头一开，它盯着你干活",
+    date: "2026-12-19",
+    url: "/blog/2026-12-19-chatgpt-live-video-eyes.html",
+  },
+  {
     title: "155 个 App 不开门，阿里把高德递给了千问",
     date: "2026-12-18",
     url: "/blog/2026-12-18-apps-shut-door-alibaba-amap.html",
