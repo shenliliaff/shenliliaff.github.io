@@ -60,10 +60,62 @@ export interface HotItem {
   article?: string;
 }
 
-export const hotRankingUpdatedAt = "2026-12-19";
+export const hotRankingUpdatedAt = "2026-12-20";
 
 /** 榜单数据：组件按 date 降序（最新在上）渲染，同日按 heat 降序 */
 export const hotRanking: HotItem[] = [
+  {
+    id: "faa-smart-ai-whistleblower-1219",
+    title: "美空管员向国会举报：FAA 强推的 AI 空管工具 SMART 让一线「困惑又沮丧」",
+    summary:
+      "2026 年 12 月 19 日，TechCrunch 报道美国联邦航空管理局（FAA）空中交通管制员 Michael Rejent 向国会提交举报人披露材料，称 AI 辅助空管工具 SMART 被「仓促整合」进工作流程，今年秋季多起事件中 SMART 的建议与当地专家的判断相矛盾，令一线空管员「困惑又沮丧」；其律师称他并不否认 SMART「可能有益」，但指控仓促实施造成更多困惑与额外工作，「增加了飞行公众的风险」。据 AVweb，SMART（Strategic Management of Airspace, Routes and Trajectories）汇集约 200 路数据流，帮助识别拥堵并给出排班建议；FAA 9 月 21 日在华盛顿空域启用，11 月 10 日推广至全美 22 个航路管制中心，当日称自 9 月以来已为 180 架航班改航、平均每架节省约 10 分钟和近 80 加仑燃油。FAA 称 SMART 不控制飞机、不直接接入空管系统、不替代空管员；全国扩展三天后 FAA 实施全国地面停飞、数千航班取消或延误，官方归因例行维护，局长 Bryan Bedford 称「没有任何证据与 AI 有关」，FAA 已排除 SMART。举报披露之际，《纽约时报》报道 Bedford 正推动让 AI 承担部分空管职责（包括在高空监督飞机），FAA 否认计划取代空管员；11 月 24 日 24 名众议院民主党议员联名致信 FAA 要求提供验证数据、故障保障与举报人是否遭报复的情况，20 多名议员要求政府问责局（GAO）审查 SMART。",
+    keyPoints: [
+      "12-19 TechCrunch：FAA 空管员 Michael Rejent 向国会作举报披露，称 AI 工具 SMART 仓促上线令一线空管员「困惑又沮丧」",
+      "披露称今秋多起事件中 SMART 建议与当地专家判断矛盾；律师称不否认工具有益，但增加工作量、提高飞行公众风险",
+      "SMART 汇集约 200 路数据流给拥堵与排班建议，9-21 华盛顿空域启用、11-10 扩至全美 22 个航路管制中心，称已为 180 架航班改航",
+      "FAA 称 SMART 不控制飞机、不直接接入空管系统、不替代空管员；扩展 3 天后全国地面停飞，官方归因例行维护并排除 AI 关联",
+      "《纽约时报》称局长 Bedford 仍推动 AI 分担高空管制；24 名众议员 11-24 致信追问验证数据，20 多名议员要求 GAO 审查",
+    ],
+    org: "美国联邦航空管理局（FAA）",
+    category: "安全对齐",
+    date: "2026-12-19",
+    heat: 88,
+    authority: "verified",
+    precision: "exact",
+    sourceName: "TechCrunch《FAA whistleblower says AI rollout is leaving air traffic controllers 'confused and frustrated'》（2026-12-19，报道国会举报披露，非官方公告）",
+    sourceUrl: "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+    refs: [
+      { name: "凤凰网科技《AI管飞机差点帮倒忙：美空管员向国会实名举报FAA SMART系统》（2026-12-20）", url: "https://tech.ifeng.com/c/8yxWpcp7RW5" },
+      { name: "网易《空管员举报：AI系统仓促上线，同事困惑又沮丧》（2026-12-20）", url: "https://www.163.com/dy/article/LEILCG2705561FZE_pdya11y.html" },
+    ],
+    article: "/blog/2026-12-20-faa-smart-ai-whistleblower.md",
+  },
+  {
+    id: "engineai-t800-triple-backflip-1219",
+    title: "众擎量产版人形机器人 T800 完成原地三周空翻：1080 度，18 万元起",
+    summary:
+      "2026 年 12 月 19 日，众擎机器人宣布量产版全尺寸人形机器人 T800 完成「全球首例三周空翻特技」：无需助跑，原地起跳、空中翻转三周共 1080 度后落地。T800 于 2025 年 12 月发布，定价 18 万元起，身高 1.73 米、整机重量随配置 75–85 公斤，全身 25–43 个自由度，关节峰值扭矩 450 N·m、瞬时关节峰值功率 14000 W，采用航空级镁铝合金一体压铸机身、360° 全向激光雷达与自研多维度感知灵巧手；创始人兼 CEO 赵同阳在朋友圈转发视频并配文「又一个记录哈……1080度，全球无第二家……颤抖吧人类！」。量产方面，2026 年 7 月首批 T800 在郑州高新区基地下线，8 月进入立讯精密苏州工厂尝试物料上下料、搬运及分拣，12 月 16 日实现批量下线。（「全球首例」为公司口径，尚无第三方验证）",
+    keyPoints: [
+      "12-19 众擎机器人宣布量产版人形机器人 T800 完成「全球首例三周空翻」：原地起跳翻转三周 1080 度落地",
+      "T800 身高 1.73 米、重 75–85 公斤，关节峰值扭矩 450 N·m、瞬时峰值功率 14000 W，2025-12 发布、18 万元起",
+      "CEO 赵同阳朋友圈发文「1080度，全球无第二家……颤抖吧人类」；去年他曾穿护具接受 T800 飞踢并被踹翻，视频出圈",
+      "量产：7 月首批郑州基地下线，8 月进立讯精密苏州工厂做上下料、搬运、分拣，12-16 批量下线",
+      "「全球首例」为公司口径尚无第三方验证；空翻展示的是平衡与关节爆发力，不等于产线作业能力",
+    ],
+    org: "众擎机器人（EngineAI）",
+    category: "产品发布",
+    date: "2026-12-19",
+    heat: 82,
+    authority: "verified",
+    precision: "exact",
+    sourceName: "CGTN《Watch: Stunning triple aerial flip pulled off by China's T800 humanoid robot》（2026-12-19，引众擎官方视频，非官方公告）",
+    sourceUrl: "https://news.cgtn.com/news/2026-12-19/Stunning-triple-aerial-flip-pulled-off-by-China-s-T800-humanoid-robot-1T0oODJY3zG/p.html",
+    refs: [
+      { name: "IT之家《全球首例！众擎量产版人形机器人 T800 完成三周空翻特技》（2026-12-19）", url: "https://www.163.com/dy/article/LEHB7TBU0511B8LM.html" },
+      { name: "新浪科技《众擎T800再进化，可完成1080度空翻》（2026-12-19）", url: "https://finance.sina.com.cn/tech/shenji/2026-12-19/doc-inkerrvp0871831.shtml" },
+    ],
+    article: "/blog/2026-12-20-t800-triple-flip.md",
+  },
   {
     id: "waico-council-plenary-shanghai-1219",
     title: "世界人工智能合作组织在上海开理事会：正式实体化运行，任命首任秘书长",
@@ -88,6 +140,31 @@ export const hotRanking: HotItem[] = [
       { name: "人民网·新华社《世界人工智能合作组织进入实体化运行新阶段》（2026-12-19）", url: "https://world.people.com.cn/n1/2026/1219/c1002-40854326.html" },
       { name: "人民网《王毅出席世界人工智能合作组织理事会全体会议》（2026-12-19）", url: "https://politics.people.com.cn/n1/2026/1219/c1001-40854346.html" },
       { name: "中国外交部《王毅发布中方支持世界人工智能合作组织发展务实举措》（2026-12-19 20:49）", url: "https://www.fmprc.gov.cn/web/wjdt_674879/gjldrhd_674881/202612/t20261219_12082983.shtml" },
+    ],
+  },
+  {
+    id: "korea-ai-for-all-3day-data-1219",
+    title: "韩国「全民 AI」上线三天：日均 203.3 万人，1700 亿韩元 GPU 补贴按用户量分配",
+    summary:
+      "2026 年 12 月 19 日，韩国科学技术信息通信部公布政府联合 SK 电讯、KT、Kakao 三大财团共建的公共 AI 服务「AI for All」（全民 AI）上线三天（12 月 15 日至 17 日）数据：累计应用下载 120 万次（不含经 KakaoTalk 使用的 Toktok Doctor），日均用户 203.3 万人、活跃用户 63.1 万人；作为公共服务特色，日均签发证书 15,032 份、预订 KTX 车票 2,659 笔。该部计划 2027 年共投入 2500 亿韩元推动服务升级，其中 1700 亿韩元用于 GPU 租赁的成本预算，将依据各服务的使用数据与表现差异化分配——企业必须比对手吸引更多用户才能拿到更多政府支持。三家方向：SK 电讯 A.X All 主打代打电话（目前限部分套餐，后续拟不限套餐与运营商）；KT Eum Cube 支持手机、门户、移动端与电视端语音问答（目前限 Genie TV 订阅用户），接入 Zigbang、Musinsa 提供房产与时尚信息；Kakao Toktok Doctor 接入 KakaoTalk，可定时推送新闻与天气、把对话分享给好友，已对接 Samjeomsam、Lunit，计划接入首尔大学医院、新韩银行等。",
+    keyPoints: [
+      "12-19 韩国科技信息通信部公布：AI for All 上线三天累计下载 120 万次、日均用户 203.3 万人、活跃用户 63.1 万人",
+      "公共服务日均签发证书 15,032 份、预订 KTX 车票 2,659 笔；12-15 上线首日曾出现服务崩溃",
+      "2027 年拟投入 2500 亿韩元，其中 1700 亿韩元 GPU 租赁预算按各服务使用数据与表现差异化分配",
+      "三财团比拼用户量：SK 电讯 A.X All 代打电话、KT Eum Cube 电视端问答、Kakao Toktok Doctor 接入 KakaoTalk",
+      "官方目标各服务月活 500 万；试点期为 12-15 至 12-30，底层模型第三方 AA 智能指数此前实测仅 8–11 分",
+    ],
+    org: "韩国科学技术信息通信部 / SK 电讯、KT、Kakao",
+    category: "行业动态",
+    date: "2026-12-19",
+    heat: 74,
+    authority: "verified",
+    precision: "exact",
+    sourceName: "《首尔经济日报》英文版《Korea to Tie AI Subsidies to User Numbers as Three Firms Vie for Share》（2026-12-19，引韩国科学技术信息通信部数据，非官方公告）",
+    sourceUrl: "https://en.sedaily.com/business/2026/12/19/korea-to-tie-ai-subsidies-to-user-numbers-as-three-firms",
+    refs: [
+      { name: "IT之家《韩国公布 AI for All 上线三天数据：日均用户 203.3 万，三家企业瓜分 1700 亿韩元 GPU 补贴》（2026-12-19）", url: "https://finance.sina.cn/tech/2026-12-19/detail-inkeshth5404308.d.html" },
+      { name: "中新经纬《韩国将AI补贴与用户量挂钩，SK电讯、KT、Kakao角逐1700亿韩元GPU预算》（2026-12-19）", url: "https://cj.sina.com.cn/articles/view/5993531560/1653e08a802001r3nx" },
     ],
   },
   {
