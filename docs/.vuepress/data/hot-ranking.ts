@@ -65,6 +65,83 @@ export const hotRankingUpdatedAt = "2026-12-20";
 /** 榜单数据：组件按 date 降序（最新在上）渲染，同日按 heat 降序 */
 export const hotRanking: HotItem[] = [
   {
+    id: "nda-data-infra-plan-consult-1220",
+    title: "国家数据局就「十五五」数据基础设施建设行动计划征求意见：到 2030 年初步建成国家数据基础设施体系",
+    summary:
+      "2026 年 12 月 20 日，国家数据局综合司发布公告，就《国家数据基础设施建设行动计划（公开征求意见稿）》向社会公开征求意见，反馈截止 2026 年 12 月 26 日。征求意见稿把「十五五」时期数据基础设施建设分两阶段安排：三年夯基，到 2028 年深入开展试点试验、完善技术标准体系、率先实现重点行业领域覆盖；两年提质，到 2030 年推动设施更广覆盖和按需互联，初步形成功能完备、场景丰富、生态繁荣、价值驱动的国家数据基础设施体系。架构上完善「3+6+N」：筑牢共享互联、运行监测、监督协调 3 大基础，夯实可信流通、高效供给、加工治理、赋能人工智能、跨境流动、共性支撑 6 大能力，并部署科技创新、夯基提质、生态繁荣、标准引领、安全护航五大行动。共性技术攻关点名数据采集清洗与合成数据、异构计算协同、长记忆存储、向量数据库、时序数据库、数据编织、未授权蒸馏防护、形式化验证等方向；并提出加快构建适配人工智能的数据服务能力，建设面向大模型预训练、后训练与推理全生命周期的数据管线、基于数据基础设施的智能体运行框架，探索数算模一体化供给，发展可信公共云、词元工厂等新业态，用好国家创业投资引导基金培育种子企业与明星企业，合理把控投资规模。",
+    keyPoints: [
+      "12-20 国家数据局综合司公开征求《国家数据基础设施建设行动计划（公开征求意见稿）》意见，反馈截止 12-26",
+      "「十五五」分两阶段：三年夯基到 2028 年试点试验、完善标准、重点行业覆盖；两年提质量到 2030 年更广覆盖与按需互联",
+      "完善「3+6+N」架构、部署五大行动；「赋能人工智能」列入 6 大能力，另含跨境流动与共性支撑",
+      "技术攻关点名异构计算协同、长记忆存储、向量数据库、时序数据库、数据编织、未授权蒸馏防护、形式化验证",
+      "构建适配 AI 的数据就绪服务体系、智能体运行框架与模型训推数据管线；发展可信公共云、词元工厂等新业态",
+    ],
+    org: "国家数据局综合司",
+    category: "行业动态",
+    date: "2026-12-20",
+    heat: 72,
+    authority: "official",
+    precision: "exact",
+    sourceName: "国家数据局综合司《关于向社会公开征求〈国家数据基础设施建设行动计划（公开征求意见稿）〉意见的公告》（2026-12-20）",
+    sourceUrl: "https://www.nda.gov.cn/sjj/hdjl/yjzq/yjzqform/list/index_pc.html?code=ff808081-a22a1167-01a2-91ce04d0-5e1f",
+    refs: [
+      { name: "IT之家《〈国家数据基础设施建设行动计划〉征求意见，突破向量数据库、时序数据库、长记忆存储、异构计算协同》（2026-12-20）", url: "https://www.ithome.com/1/044/726.htm" },
+      { name: "新华财经《国家数据局：推进数据基础设施技术标准、业务流程与服务接口等适应性改造》（2026-12-20）", url: "https://m.cnfin.com/hg-lb/zixun/20261220/4511513_1.html" },
+      { name: "中新经纬《国家数据局征意见：合理把控数据基础设施建设投资规模》（2026-12-20）", url: "https://www.jwview.com/jingwei/html/12-20/701313.shtml" },
+    ],
+  },
+  {
+    id: "glm-4-7-flash-open-free-1220",
+    title: "智谱 GLM-4.7-Flash 发布并开源：30B-A3B 混合思考模型，接替上一代供免费调用",
+    summary:
+      "2026 年 12 月 20 日，智谱正式发布并开源混合思考模型 GLM-4.7-Flash：总参数量 30B、激活参数量 3B，即日起替代 GLM-4.5-Flash 在智谱开放平台 BigModel.cn 上线并供免费调用；权重同步开源至 Hugging Face（zai-org/GLM-4.7-Flash）与魔搭社区（ZhipuAI/GLM-4.7-Flash），支持 vLLM、SGLang 本地部署。官方称其在 SWE-bench Verified、τ²-Bench 等主流基准上综合表现超过 gpt-oss-20b 与 Qwen3-30B-A3B-Thinking-2507，在相同及近似尺寸模型系列中取得开源 SOTA 分数（厂商自测口径）；官方还推荐中文写作、翻译、长文本、情感/角色扮演等通用场景，官方文档标注 200K 上下文窗口、最大输出 128K。财联社 12-20 08:25 援引科创板日报报道该发布，第一财经同步。",
+    keyPoints: [
+      "12-20 智谱正式发布并开源 GLM-4.7-Flash：混合思考模型，总参数 30B、激活 3B",
+      "即日起替代 GLM-4.5-Flash 在 BigModel.cn 上线并供免费调用，上一代下线后请求自动路由至新版",
+      "权重开源至 Hugging Face 与魔搭社区，支持 vLLM、SGLang 本地部署；官方文档标 200K 上下文、128K 最大输出",
+      "官方称 SWE-bench Verified、τ²-Bench 等超过 gpt-oss-20b 与 Qwen3-30B-A3B-Thinking-2507，同尺寸开源 SOTA（厂商自测口径）",
+      "官方推荐中文写作、翻译、长文本、角色扮演等场景；财联社 08:25、第一财经同日报道",
+    ],
+    org: "智谱（Zhipu AI / Z.ai）",
+    category: "模型发布",
+    date: "2026-12-20",
+    heat: 68,
+    authority: "verified",
+    precision: "exact",
+    sourceName: "智谱《GLM-4.7-Flash 开源、免费》（2026-12-20）",
+    sourceUrl: "https://www.zhipuai.cn/zh/news/148",
+    refs: [
+      { name: "财联社·科创板日报《智谱GLM-4.7-Flash正式发布并开源》（2026-12-20 08:25）", url: "https://m.cls.cn/share/article/2262942" },
+      { name: "第一财经《GLM-4.7-Flash发布并开源》（2026-12-20）", url: "https://www.yicai.com/news/103014081.html" },
+      { name: "智谱开放文档《GLM-4.7-Flash》（200K 上下文、128K 最大输出）", url: "https://docs.bigmodel.cn/cn/guide/models/free/glm-4.7-flash" },
+    ],
+  },
+  {
+    id: "ubtech-thinker-rsi-1220",
+    title: "优必选发布人形机器人自进化框架 Thinker-RSI：真机抓放成功率从 6% 提到 44%",
+    summary:
+      "2026 年 12 月 20 日下午，优必选发布人形机器人自进化框架 Thinker-RSI，把递归自我改进（RSI）引入全身控制：机器人在动作前用世界模型预测结果，执行中按实测画面纠错，任务结束后把经验证的成功片段写进记忆、把失败轨迹变成训练数据。框架分三层：S2 智能体负责规划、记忆与检查，S1 技能层包含 VLA、世界模型 Thinker-WM、Text2Motion 等，S0 负责底层全身控制；双环机制中 Harness RSI 迭代校验标准与恢复策略，Policy RSI 用子任务片段再训练技能模型。Thinker-WM 以「动作到视频」方式把候选动作解码成未来 6 个时刻的多视角 RGB-D 画面，供 S2 判断先执行几步、何时停下复查，官方称结合多模态记忆可削减约 90% 上下文 Token 消耗。官方公布（厂商自测口径）：叠加世界模型后 RoboDojo 成功率 29%→33%（加入深度预测 45%）、RoboColiseum 14%→32%、DexJoCo 55%→65%；真机 Walker C1 使用 Thinker-VLA 抓放，加入 S2 调度与在线纠错后成功率 6%→44%；Cruzr S2 从不同位置出发 20 次导航与工件放置成功 17 次；仿真下蹲测试手腕平均位置误差 36.33 厘米降至 3.41 厘米，Walker C1 真机 10 次测试中 7 次完成「桌面抓放—走近篮子—提篮起身」连续动作。官方称其为行业首个统一「上肢桌面操作」与「双足全身移动操作」的通用框架，技术报告 arXiv:2612.18668。",
+    keyPoints: [
+      "12-20 下午优必选发布 Thinker-RSI：把递归自我改进（RSI）引入人形机器人全身控制，三层架构 S2 智能体 / S1 技能层 / S0 控制器",
+      "Thinker-WM 以动作到视频预测未来 6 个时刻多视角画面供 S2 预判与中途复查；Harness RSI 存成功片段、Policy RSI 用失败轨迹再训练",
+      "官方自测：RoboDojo 29%→33%（加深度预测 45%）、RoboColiseum 14%→32%、DexJoCo 55%→65%；双闭环测试中叠碗与倒球每种配置 10 次，从单独 VLA 成功 5 次升至 18/20",
+      "真机 Walker C1 抓放加入 S2 调度与在线纠错后成功率 6%→44%；Cruzr S2 20 次导航与工件放置成功 17 次",
+      "官方称可削减约 90% 上下文 Token 消耗，称是首个统一上肢桌面操作与双足全身移动操作的通用框架；技术报告 arXiv:2612.18668",
+    ],
+    org: "优必选（UBTECH）",
+    category: "产品发布",
+    date: "2026-12-20",
+    heat: 66,
+    authority: "verified",
+    precision: "exact",
+    sourceName: "优必选 Thinker Cosmos《Thinker-RSI》项目页与 arXiv 技术报告（arXiv:2612.18668，2026-12-20）",
+    sourceUrl: "https://thinkercosmos.ubtrobot.com/thinker-rsi",
+    refs: [
+      { name: "新浪科技《优必选发布Thinker-RSI：机器人边干边改，抓放成功率从6%到44%》（2026-12-20 17:48）", url: "https://finance.sina.com.cn/jjxw/2026-12-20/doc-inkeuryi9606372.shtml" },
+      { name: "量子位《从世界预测到自主进化，优必选 Thinker-RSI 构建机器人持续学习与自我进化新范式》（2026-12-20 15:04）", url: "https://www.qbitai.com/2026/12/518015.html" },
+    ],
+  },
+  {
     id: "faa-smart-ai-whistleblower-1219",
     title: "美空管员向国会举报：FAA 强推的 AI 空管工具 SMART 让一线「困惑又沮丧」",
     summary:
