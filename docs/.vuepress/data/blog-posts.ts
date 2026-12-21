@@ -13,6 +13,16 @@ export interface BlogPost {
 /** 全部文章，按日期降序（最新在最前） */
 export const blogPosts: BlogPost[] = [
   {
+    title: "AI 巨头开 48.5 万美元年薪，抢电力工程师",
+    date: "2026-12-22",
+    url: "/blog/2026-12-22-ai-energy-jobs.html",
+  },
+  {
+    title: "OpenAI 把新 AI 锁进小圈子：AMD 能用，你不行",
+    date: "2026-12-22",
+    url: "/blog/2026-12-22-openai-voyager-gpt-ada.html",
+  },
+  {
     title: "DeepSeek 要收费了，这次不卖会员卡",
     date: "2026-12-21",
     url: "/blog/2026-12-21-deepseek-pay-per-use.html",
