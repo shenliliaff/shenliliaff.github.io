@@ -60,10 +60,88 @@ export interface HotItem {
   article?: string;
 }
 
-export const hotRankingUpdatedAt = "2026-12-21";
+export const hotRankingUpdatedAt = "2026-12-22";
 
 /** 榜单数据：组件按 date 降序（最新在上）渲染，同日按 heat 降序 */
 export const hotRanking: HotItem[] = [
+  {
+    id: "openai-voyager-gpt-ada-1221",
+    title: "OpenAI 推出 Voyager：最强新模型 GPT-Ada 只给挑中的企业用，1 亿美元硬件账单可砍到 2800 万",
+    summary:
+      "2026 年 12 月 21 日，OpenAI 发布定向合作计划 Voyager，把尚未公开发布的内部模型开放给经过筛选的企业与研究机构，首个模型 GPT-Ada 以 19 世纪数学家 Ada Lovelace 命名。合作按具体用例授予权限：部分伙伴直接用模型，另一些由 OpenAI 研究人员用仍在研发的模型代为跑实验；伙伴可通过 Codex、OpenAI API 与合作平台使用。官方披露，GPT-Ada 从书面规格从零设计 64 位 RISC-V CPU 核、合格设计平均估算吞吐量为参考核 5 倍，仿真中启动 Linux 并通过内存测试；一名工程师两天写出 37.5 万行代码的 JavaScript 引擎；改写 Kimi K3.1-Pro 内核后，同样流量下硬件开支可从 1 亿美元降到最低 2800 万美元（经 SemiAnalysis 验证）。安全方面，GPT-Ada 通过含第三方的安全对齐测试，在 OpenAI 准备框架下网络安全达「严重」、生物化学与 AI 自我改进达「高」。首批公开参与者有 AMD、Shopify、Epic Games、马自达、Higgsfield、Diode Computers、Datadog。彭博与 Axios 另报道，OpenAI 与 Anthropic 正洽谈付费开放未发布模型的访问权，部分潜在交易达九位数美元，OpenAI 可能按使用方式收费或收入分成；官方博客未公布具体价格，也暂不打算广泛公开发布。",
+    keyPoints: [
+      "12-21 OpenAI 上线 Voyager：未公开的前沿模型只给筛选过的企业和研究机构用，GPT-Ada 是第一款",
+      "官方称同样流量下，GPT-Ada 改写的软件可把 1 亿美元硬件账单压到最低 2800 万美元，经 SemiAnalysis 验证",
+      "GPT-Ada 从零设计 64 位 RISC-V 核，合格设计平均吞吐量达参考核 5 倍，仿真中启动 Linux",
+      "安全评级：网络安全达「严重」、生物化学与 AI 自我改进达「高」，已通过含第三方的对齐测试",
+      "据 Axios/彭博，部分付费访问洽谈涉及九位数美元；官方未公布价格，称暂不广泛开放、以后会把部分能力下放给大众模型",
+    ],
+    org: "OpenAI",
+    category: "行业动态",
+    date: "2026-12-21",
+    heat: 92,
+    authority: "official",
+    precision: "exact",
+    sourceName: "OpenAI 官方博客《Introducing OpenAI Voyager》（2026-12-21）",
+    sourceUrl: "https://openai.com/index/voyager/",
+    refs: [
+      { name: "路透社/CNA《OpenAI offers select firms access to powerful internal AI models》（2026-12-21）", url: "https://www.channelnewsasia.com/business/openai-offers-select-firms-access-powerful-internal-ai-models-days-after-agents-go-script-6730046" },
+      { name: "财联社《OpenAI向部分客户开放未发布的AI模型 考虑引入收入分成机制》（2026-12-21）", url: "https://www.cls.cn/detail/2568217" },
+      { name: "腾讯新闻《OpenAI与Anthropic拟向企业出售未公开前沿AI模型访问权限》（2026-12-21）", url: "https://news.qq.com/rain/a/20261221A0HBFF00" },
+    ],
+    article: "2026-12-22-openai-voyager-gpt-ada.html",
+  },
+  {
+    id: "anthropic-claude-opus-sonnet-5-6-1221",
+    title: "Anthropic 发布 Claude 5.6 双模型：价格不变，Sonnet 5.6 成免费用户默认模型，文字描述就能生成 3D 打印件",
+    summary:
+      "2026 年 12 月 21 日，Anthropic 发布 Claude Opus 5.6 与 Sonnet 5.6，定价与上一代持平。官方称 Opus 5.6 在编程、分析、视觉与空间感知上明显提升，Terminal-Bench 4.1 得 73.0%、FrontierCode 2.0 得 57.6%，多项指标高于 GPT-6.3 Astra 与 Gemini Helium；Sonnet 5.6 成为 claude.ai 免费档的默认模型。两款模型同步进入主动式智能体 Claude Duet，并支撑新的 Claude 3D Builds：用户用自然语言描述物件即可生成、修改 3D 模型，做受力测试后导出用于 3D 打印。Anthropic 称曾为加强高风险领域防护推迟 Opus 5.6 发布，新模型在生物、网络安全、小范围的 LLM 预训练与密码学上设了保守护栏，必要时把请求转给早期模型；12-21 至 2027-01-03 符合条件的付费用户用量上限最高翻倍。",
+    keyPoints: [
+      "12-21 Anthropic 发布 Opus 5.6 与 Sonnet 5.6，价格不变；Sonnet 5.6 成为 claude.ai 免费档默认模型",
+      "官方基准：Opus 5.6 的 Terminal-Bench 4.1 得 73.0%，FrontierCode 2.0 得 57.6%，多项超过 GPT-6.3 Astra 与 Gemini Helium",
+      "Claude 3D Builds 支持用自然语言生成、修改 3D 模型，做仿真与受力测试后导出用于 3D 打印",
+      "Opus 5.6 曾为加强防护推迟发布，生物/网络安全/LLM 预训练/密码学设保守护栏，必要时转给老模型",
+      "12-21 至 2027-01-03，符合条件的付费用户用量上限最高翻倍",
+    ],
+    org: "Anthropic",
+    category: "模型发布",
+    date: "2026-12-21",
+    heat: 85,
+    authority: "official",
+    precision: "exact",
+    sourceName: "Anthropic 官方《Claude Opus 5.6 and Claude Sonnet 5.6》（2026-12-21）",
+    sourceUrl: "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+    refs: [
+      { name: "Claude 官方更新日志（2026-12-21，含 3D Builds 与用量上限翻倍）", url: "https://claude.com/changelog/better-time-estimates" },
+    ],
+  },
+  {
+    id: "ai-giants-hire-energy-experts-1221",
+    title: "AI 巨头抢电力人才：Anthropic 开 48.5 万美元年薪招数据中心能源负责人，七家公司同时在招",
+    summary:
+      "2026 年 12 月 21 日彭博社报道，近几周英伟达、甲骨文、Anthropic、OpenAI、Alphabet、亚马逊与微软密集发布能源相关岗位，涵盖能源交易员、合同谈判专家、电力与天然气工程师，部分岗位专门为 AI 数据中心配套建电厂。Anthropic 为「数据中心能源负责人」开出最高 48.5 万美元年薪，负责电力采购并与公用事业和电网运营商建立关系；另以 40.5 万美元招数据中心发电与微电网工程师，高于电力企业与公用事业同类岗位通常水平。英伟达投资的 Nscale 招天然气供应经理，年薪 12 万至 20 万美元，要求熟悉阿巴拉契亚页岩气田与州际管网，为西弗吉尼亚 Monarch 园区等电厂做交易与对冲。背景是美国数据中心接入电网常要等数年，BNEF 预计 2030 年美国数据中心用电需求将翻倍以上；PwC 预计全球数据中心支出到 2050 年达 31.6 万亿美元。Anthropic、英伟达、微软拒绝置评。此为媒体报道，非公司公告。",
+    keyPoints: [
+      "12-21 彭博报道：英伟达、甲骨文、Anthropic、OpenAI、谷歌、亚马逊、微软七家公司同期在招能源交易员和电力工程师",
+      "Anthropic 数据中心能源负责人年薪最高 48.5 万美元，另以 40.5 万美元招发电与微电网工程师",
+      "Nscale 天然气供应经理年薪 12 万至 20 万美元，要懂阿巴拉契亚页岩气与州际管网、负责交易对冲",
+      "美国数据中心接电网常要等数年，招聘信息直接写明要为 AI 设施自建配套电厂",
+      "BNEF 预计 2030 年美国数据中心用电翻倍以上，PwC 预计全球数据中心支出到 2050 年达 31.6 万亿美元",
+    ],
+    org: "多家科技公司",
+    category: "行业动态",
+    date: "2026-12-21",
+    heat: 82,
+    authority: "verified",
+    precision: "exact",
+    sourceName: "华尔街见闻《AI巨头又开始抢人了，这次是能源专家，年薪最高近50万美元！》（2026-12-21，援引彭博社，媒体报道非官方公告）",
+    sourceUrl: "https://wallstreetcn.com/articles/3788603",
+    refs: [
+      { name: "钜亨网《电力成AI最大瓶颈！Anthropic开48.5万美元年薪挖人》（2026-12-21）", url: "https://news.cnyes.com/news/id/6701069" },
+      { name: "中国能源网《美AI巨头争抢电力采购人才》（2026-12-21）", url: "https://www.cnenergynews.cn/article/4UWTyC62R9K" },
+      { name: "Quartz《Nvidia, Amazon and other tech giants race to hire energy traders for AI》（2026-12-21）", url: "https://qz.com/tech-giants-hire-energy-traders-ai-data-centers-122126" },
+    ],
+    article: "2026-12-22-ai-energy-jobs.html",
+  },
   {
     id: "deepseek-consumer-pay-per-use-1221",
     title: "DeepSeek 首次向普通用户收费：不包月，按量计费，用多少算多少",
