@@ -13,6 +13,11 @@ export interface BlogPost {
 /** 全部文章，按日期降序（最新在最前） */
 export const blogPosts: BlogPost[] = [
   {
+    title: "DeepSeek 要收费了，这次不卖会员卡",
+    date: "2026-12-21",
+    url: "/blog/2026-12-21-deepseek-pay-per-use.html",
+  },
+  {
     title: "英伟达最先进的芯片，美国不许卖中国了",
     date: "2026-12-21",
     url: "/blog/2026-12-21-senate-chip-export-bill.html",
