@@ -1,0 +1,25 @@
+{
+  "slug": "apps-shut-door-alibaba-amap",
+  "platform": "dy",
+  "seed": 774908910,
+  "transitions": [
+    "push-in",
+    "dip-black",
+    "dissolve",
+    "slide-up",
+    "slide-left"
+  ],
+  "statCards": {
+    "6": {
+      "big": "3000万",
+      "label": "千问公测23天下载量"
+    },
+    "5": {
+      "big": "1.7亿",
+      "label": "高德日活跃用户"
+    }
+  },
+  "voice": "zh-CN-YunxiNeural",
+  "hook": "155个App，把AI挡在门外。",
+  "cta": "硬闯屏幕，还是一家家去谈？你站哪边，评论区打1或2。"
+}

@@ -1,0 +1,29 @@
+{
+  "slug": "deepseek-pay-per-use",
+  "platform": "bili",
+  "seed": 1013590692,
+  "transitions": [
+    "dip-black",
+    "slide-left",
+    "dissolve",
+    "push-in",
+    "slide-up"
+  ],
+  "statCards": {
+    "7": {
+      "big": "待公布",
+      "label": "官网尚未发布收费细则"
+    },
+    "4": {
+      "big": "0.000528元",
+      "label": "「你好」两个字的账单"
+    },
+    "2": {
+      "big": "按量",
+      "label": "不办会员卡 · 问多少算多少"
+    }
+  },
+  "voice": "zh-CN-XiaoyiNeural",
+  "hook": "DeepSeek要把按量计费，带进普通人的聊天框了。",
+  "cta": "按量和包月你更认哪种？评论区聊聊，投币收藏。"
+}

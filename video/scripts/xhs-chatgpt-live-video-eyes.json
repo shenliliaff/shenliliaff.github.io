@@ -1,0 +1,103 @@
+{
+  "slug": "chatgpt-live-video-eyes",
+  "seed": 121901,
+  "title": "ChatGPT长了眼睛\n盯着你干活",
+  "date": "12.19",
+  "voice": "zh-CN-XiaoxiaoNeural",
+  "fps": 30,
+  "audio": "media/clips-chatgpt-live-video-eyes/r1/narration.mp3",
+  "captions": "generated/captions-chatgpt-live-video-eyes-r1.json",
+  "timeline": "generated/timeline-chatgpt-live-video-eyes-r1.json",
+  "sentences": [
+    {
+      "text": "ChatGPT开摄像头，盯上你了。",
+      "rate": "+30%"
+    },
+    {
+      "text": "上周修柜子，它只能听我说，看不见手里的板。",
+      "pauseAfterMs": 280,
+      "rate": "-2%"
+    },
+    {
+      "text": "12月18日，OpenAI给语音版装上了实时摄像头。",
+      "pauseAfterMs": 280,
+      "rate": "-2%"
+    },
+    {
+      "text": "它能边听、边看、边插话，画面一直往里送。",
+      "pauseAfterMs": 280,
+      "rate": "-2%"
+    },
+    {
+      "text": "只给付费用户，免费版只能听，不能看。",
+      "pauseAfterMs": 280,
+      "rate": "-2%"
+    },
+    {
+      "text": "开视频一分钟七美分，纯语音五美分。",
+      "pauseAfterMs": 300,
+      "rate": "-2%"
+    },
+    {
+      "text": "官方自己承认：动作太快看不清，字太小会看错。",
+      "pauseAfterMs": 300,
+      "rate": "-2%"
+    },
+    {
+      "text": "中文声音新加了十五种，一共四十一种。",
+      "pauseAfterMs": 280,
+      "rate": "-2%"
+    },
+    {
+      "text": "摄像头关了就不看，可传上云后怎么处理，只能信它。",
+      "pauseAfterMs": 300,
+      "rate": "-2%"
+    },
+    {
+      "text": "你敢让它开着摄像头干活吗？开过的评论区说说它看错了啥。",
+      "pauseAfterMs": 480,
+      "rate": "-4%",
+      "pitch": "-2Hz"
+    }
+  ],
+  "statCardCandidates": [
+    {
+      "idx": 5,
+      "big": "7美分",
+      "label": "开视频 · 每分钟"
+    },
+    {
+      "idx": 4,
+      "big": "免费版",
+      "label": "只能听 · 不能看"
+    },
+    {
+      "idx": 7,
+      "big": "15种",
+      "label": "新增中文等声音"
+    }
+  ],
+  "variants": {
+    "xhs": {
+      "hook": "ChatGPT开摄像头，盯上你了。",
+      "hookRate": "+30%",
+      "cta": "你敢让它开着摄像头干活吗？开过的评论区说说它看错了啥。",
+      "ctaPauseMs": 480,
+      "ctaRate": "-4%",
+      "ctaPitch": "-2Hz",
+      "title": "ChatGPT长了眼睛\n盯着你干活"
+    },
+    "dy": {
+      "hook": "AI开着摄像头，一分钟收你七美分。",
+      "hookRate": "+22%",
+      "cta": "让AI盯着你干活，你打1还是打2？",
+      "title": "AI盯着你干活\n一分钟七美分"
+    },
+    "bili": {
+      "hook": "ChatGPT第一次睁开了眼睛，还带收费表。",
+      "hookRate": "+16%",
+      "cta": "你会为看得见的AI付每分钟七美分吗？评论区聊，顺手投币收藏。",
+      "title": "ChatGPT长了眼睛\n还带一张收费表"
+    }
+  }
+}

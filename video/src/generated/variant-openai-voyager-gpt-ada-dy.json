@@ -1,0 +1,29 @@
+{
+  "slug": "openai-voyager-gpt-ada",
+  "platform": "dy",
+  "seed": 2729801216,
+  "transitions": [
+    "dissolve",
+    "slide-left",
+    "dip-black",
+    "slide-up",
+    "push-in"
+  ],
+  "statCards": {
+    "5": {
+      "big": "1亿→2800万",
+      "label": "同等请求的硬件账单 · 美元"
+    },
+    "3": {
+      "big": "白名单",
+      "label": "首批合作企业 · 普通用户不在名单"
+    },
+    "6": {
+      "big": "64位",
+      "label": "从零设计的CPU核 · 仿真启动系统"
+    }
+  },
+  "voice": "zh-CN-YunxiNeural",
+  "hook": "AMD能用，你用不了的新AI来了。",
+  "cta": "想要普惠还是先给企业？打1或2。"
+}

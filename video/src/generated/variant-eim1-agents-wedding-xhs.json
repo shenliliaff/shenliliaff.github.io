@@ -1,0 +1,29 @@
+{
+  "slug": "eim1-agents-wedding",
+  "platform": "xhs",
+  "seed": 3575532382,
+  "transitions": [
+    "dissolve",
+    "dip-black",
+    "slide-up",
+    "push-in",
+    "slide-left"
+  ],
+  "statCards": {
+    "5": {
+      "big": "1场",
+      "label": "集体婚礼 · 还给员工发了请柬"
+    },
+    "2": {
+      "big": "EIM1",
+      "label": "OpenAI 内部实验模型"
+    },
+    "4": {
+      "big": "60万",
+      "label": "参数 · 智能体的「女儿」"
+    }
+  },
+  "voice": "zh-CN-XiaoxiaoNeural",
+  "hook": "你的AI助手，背着你办了场婚礼。",
+  "cta": "你每天让AI帮你干几件事？评论区报个数。"
+}

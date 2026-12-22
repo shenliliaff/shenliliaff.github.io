@@ -1,0 +1,110 @@
+{
+  "slug": "deepseek-pay-per-use",
+  "seed": 122201,
+  "series": "AI夜读:01",
+  "title": "DeepSeek\n开始算账了",
+  "date": "12.21",
+  "voice": "zh-CN-XiaoxiaoNeural",
+  "fps": 30,
+  "audio": "media/clips-deepseek-pay-per-use/r1/narration.mp3",
+  "captions": "generated/captions-deepseek-pay-per-use-r1.json",
+  "timeline": "generated/timeline-deepseek-pay-per-use-r1.json",
+  "sentences": [
+    {
+      "text": "你问AI两句话，可能开始要钱了。",
+      "rate": "+40%"
+    },
+    {
+      "text": "12月21日晚，媒体报道DeepSeek要收费。",
+      "pauseAfterMs": 280,
+      "rate": "-2%"
+    },
+    {
+      "text": "它不卖会员卡，你问多少就算多少。",
+      "pauseAfterMs": 280,
+      "rate": "-2%"
+    },
+    {
+      "text": "默认还能免费用，额度用完自己决定开不开。",
+      "pauseAfterMs": 280,
+      "rate": "-2%"
+    },
+    {
+      "text": "我试了句你好，账单是零点零零零五二元。",
+      "pauseAfterMs": 300,
+      "rate": "-2%"
+    },
+    {
+      "text": "别笑，读一份长合同，钱就不是这个数了。",
+      "pauseAfterMs": 280,
+      "rate": "-2%"
+    },
+    {
+      "text": "报道说，一个月可能只花几毛，也可能花掉远超会员费的钱。",
+      "pauseAfterMs": 300,
+      "rate": "-2%"
+    },
+    {
+      "text": "包月赌你懒得算，按量是让你每次掂量。",
+      "pauseAfterMs": 300,
+      "rate": "-2%"
+    },
+    {
+      "text": "官网还没公告，额度和时间都没说。",
+      "pauseAfterMs": 280,
+      "rate": "-2%"
+    },
+    {
+      "text": "你一个月用AI花多少钱？评论区报个数。",
+      "pauseAfterMs": 480,
+      "rate": "-4%",
+      "pitch": "-2Hz"
+    }
+  ],
+  "statCardCandidates": [
+    {
+      "idx": 4,
+      "big": "0.000528元",
+      "label": "「你好」两个字的账单"
+    },
+    {
+      "idx": 2,
+      "big": "按量",
+      "label": "不办会员卡 · 问多少算多少"
+    },
+    {
+      "idx": 7,
+      "big": "待公布",
+      "label": "官网尚未发布收费细则"
+    }
+  ],
+  "variants": {
+    "xhs": {
+      "hook": "你问AI两句话，可能开始要钱了。",
+      "hookRate": "+30%",
+      "cta": "你一个月用AI花多少钱？评论区报个数。",
+      "ctaPauseMs": 480,
+      "ctaRate": "-4%",
+      "ctaPitch": "-2Hz",
+      "title": "DeepSeek\n开始算账了"
+    },
+    "dy": {
+      "hook": "AI要开始按句收你钱了。",
+      "hookRate": "+28%",
+      "cta": "包月还是按量，你选哪个？打1或2。",
+      "ctaPauseMs": 480,
+      "ctaRate": "-4%",
+      "ctaPitch": "-2Hz",
+      "title": "AI按句\n收钱了"
+    },
+    "bili": {
+      "hook": "DeepSeek要把按量计费，带进普通人的聊天框了。",
+      "hookRate": "+12%",
+      "cta": "按量和包月你更认哪种？评论区聊聊，投币收藏。",
+      "ctaPauseMs": 480,
+      "ctaRate": "-4%",
+      "ctaPitch": "-2Hz",
+      "title": "DeepSeek开始按量收费"
+    }
+  }
+}

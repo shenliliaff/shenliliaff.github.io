@@ -41,6 +41,8 @@ export interface XhsVideoProps {
   title?: string;
   date?: string;
   tag?: string;
+  /** Per-batch randomized transition order; falls back to the fixed default. */
+  transitions?: XhsTransition[];
   audioSrc?: string;
   bgmSrc?: string;
   bgmVolume?: number;
@@ -49,8 +51,6 @@ export interface XhsVideoProps {
   statCards?: Record<number, XhsStatCard>;
   quoteIdx?: number;
   crossfadeFrames?: number;
-  /** Small compliance kicker shown above the captions (e.g. "画面示意"). */
-  notice?: string;
 }
 
 const DEFAULT_CLIPS: XhsClipItem[] = [
@@ -75,12 +75,13 @@ const ClipLayer: React.FC<{
   index: number;
   durationInFrames: number;
   fadeInFrames: number;
-}> = ({ clip, index, durationInFrames, fadeInFrames }) => {
+  transitions?: XhsTransition[];
+}> = ({ clip, index, durationInFrames, fadeInFrames, transitions }) => {
   const localFrame = useCurrentFrame();
   const mode =
     clip.motion ?? (index % 3 === 0 ? "push" : index % 3 === 1 ? "pull" : "pan-left");
   const cutStyle: XhsTransition =
-    clip.cutStyle ?? DEFAULT_TRANSITIONS[index % DEFAULT_TRANSITIONS.length];
+    clip.cutStyle ?? transitions?.[index % transitions.length] ?? DEFAULT_TRANSITIONS[index % DEFAULT_TRANSITIONS.length];
 
   const progress = interpolate(localFrame, [0, Math.max(1, durationInFrames)], [0, 1], {
     extrapolateLeft: "clamp",
@@ -172,7 +173,7 @@ export const XhsVideo: React.FC<XhsVideoProps> = ({
   statCards = DEFAULT_STAT_CARDS,
   quoteIdx = 11,
   crossfadeFrames = 16,
-  notice,
+  transitions,
 }) => {
   const frame = useCurrentFrame();
   const { fps, durationInFrames } = useVideoConfig();
@@ -204,7 +205,7 @@ export const XhsVideo: React.FC<XhsVideoProps> = ({
     cursor += c.frames;
     return (
       <Sequence key={`${c.src}-${i}`} from={from} durationInFrames={seqFrames}>
-        <ClipLayer clip={c} index={i} durationInFrames={seqFrames} fadeInFrames={overlap} />
+        <ClipLayer clip={c} index={i} durationInFrames={seqFrames} fadeInFrames={overlap} transitions={transitions} />
       </Sequence>
     );
   });
@@ -318,40 +319,20 @@ export const XhsVideo: React.FC<XhsVideoProps> = ({
       )}
 
       {/* 字幕：居中偏下、大白字黑描边，兼顾小红书右侧互动栏安全区 */}
-      {(active || notice) && (
+      {active && (
         <div
           style={{
             position: "absolute",
             bottom: 305,
             left: 72,
             right: 92,
-            minHeight: notice ? 150 : undefined,
             display: "flex",
             flexDirection: "column",
             justifyContent: "flex-end",
             textAlign: "center",
           }}
         >
-          {notice && (
-            <div
-              style={{
-                position: "absolute",
-                bottom: "100%",
-                left: 0,
-                right: 0,
-                marginBottom: 22,
-                fontSize: 24,
-                fontWeight: 500,
-                letterSpacing: 2,
-                color: "rgba(255,255,255,.74)",
-                textShadow: "0 1px 10px rgba(0,0,0,.9)",
-              }}
-            >
-              {notice}
-            </div>
-          )}
-          {active && (
-            <div
+          <div
               style={{
                 opacity: capOpacity,
                 transform: `translateY(${capY}px)`,
@@ -364,8 +345,7 @@ export const XhsVideo: React.FC<XhsVideoProps> = ({
               }}
             >
               {active.text}
-            </div>
-          )}
+          </div>
         </div>
       )}
 

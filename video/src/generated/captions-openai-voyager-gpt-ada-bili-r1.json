@@ -1,0 +1,65 @@
+[
+  {
+    "text": "OpenAI把新模型锁进小圈子，AMD能用，你不行。",
+    "startMs": 190,
+    "endMs": 4748,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "12月21日，Voyager计划上线，首个模型叫GPT-Ada。",
+    "startMs": 4878,
+    "endMs": 10351,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "合作方能通过接口和平台用，普通用户没有。",
+    "startMs": 10491,
+    "endMs": 14703,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "名单里有AMD、电商、游戏公司和车企。",
+    "startMs": 14843,
+    "endMs": 19628,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "官方理由是安全，几项能力评级偏高。",
+    "startMs": 19768,
+    "endMs": 23209,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "同样请求下，硬件账单从一亿美元降到两千八百万。",
+    "startMs": 23369,
+    "endMs": 28163,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "它还照着规格书设计芯片，仿真里跑起了系统。",
+    "startMs": 28303,
+    "endMs": 32199,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "一名工程师两天，写出三十七点五万行代码的引擎。",
+    "startMs": 32339,
+    "endMs": 36985,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "前沿模型该普惠还是先设门槛？投币收藏，评论区聊聊。",
+    "startMs": 37145,
+    "endMs": 42967,
+    "timestampMs": null,
+    "confidence": null
+  }
+]

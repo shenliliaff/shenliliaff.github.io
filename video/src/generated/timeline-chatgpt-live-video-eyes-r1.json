@@ -1,0 +1,81 @@
+{
+  "title": "ChatGPT长了眼睛\n盯着你干活",
+  "date": "12.19",
+  "voice": "zh-CN-XiaoxiaoNeural",
+  "fps": 30,
+  "audio": "media/clips-chatgpt-live-video-eyes/r1/narration.mp3",
+  "audioDurationSeconds": 43.311,
+  "durationInFrames": 1309,
+  "captions": [
+    {
+      "text": "ChatGPT开摄像头，盯上你了。",
+      "startMs": 190,
+      "endMs": 2425,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "上周修柜子，它只能听我说，看不见手里的板。",
+      "startMs": 2705,
+      "endMs": 6782,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "12月18日，OpenAI给语音版装上了实时摄像头。",
+      "startMs": 6922,
+      "endMs": 11776,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "它能边听、边看、边插话，画面一直往里送。",
+      "startMs": 11916,
+      "endMs": 16252,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "只给付费用户，免费版只能听，不能看。",
+      "startMs": 16392,
+      "endMs": 20173,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "开视频一分钟七美分，纯语音五美分。",
+      "startMs": 20313,
+      "endMs": 23822,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "官方自己承认：动作太快看不清，字太小会看错。",
+      "startMs": 23982,
+      "endMs": 28432,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "中文声音新加了十五种，一共四十一种。",
+      "startMs": 28592,
+      "endMs": 32030,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "摄像头关了就不看，可传上云后怎么处理，只能信它。",
+      "startMs": 32170,
+      "endMs": 36930,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "你敢让它开着摄像头干活吗？开过的评论区说说它看错了啥。",
+      "startMs": 37090,
+      "endMs": 42903,
+      "timestampMs": null,
+      "confidence": null
+    }
+  ]
+}

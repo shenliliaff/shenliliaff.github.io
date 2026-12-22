@@ -1,0 +1,103 @@
+{
+  "slug": "t800-triple-flip",
+  "seed": 122001,
+  "title": "18万的机器人\n翻完跟头进厂了",
+  "date": "12.20",
+  "voice": "zh-CN-XiaoyiNeural",
+  "fps": 30,
+  "audio": "media/clips-t800-triple-flip-bili/r1/narration.mp3",
+  "captions": "generated/captions-t800-triple-flip-bili-r1.json",
+  "timeline": "generated/timeline-t800-triple-flip-bili-r1.json",
+  "sentences": [
+    {
+      "text": "十八万一台的人形机器人，翻完三个跟头就进厂了。",
+      "rate": "+16%"
+    },
+    {
+      "text": "十九号，众擎放出一段视频：量产版 T800 原地起跳。",
+      "pauseAfterMs": 280,
+      "rate": "-2%"
+    },
+    {
+      "text": "空中翻三个跟头，1080 度，落地站住了。",
+      "pauseAfterMs": 300,
+      "rate": "-2%"
+    },
+    {
+      "text": "这台机器身高一米七三，体重一百五十来斤。",
+      "pauseAfterMs": 280,
+      "rate": "-2%"
+    },
+    {
+      "text": "公司说这是全球首例，可还没有第三方验证。",
+      "pauseAfterMs": 280,
+      "rate": "-2%"
+    },
+    {
+      "text": "十八万，在老家县城够一套房的首付。",
+      "pauseAfterMs": 300,
+      "rate": "-2%"
+    },
+    {
+      "text": "八月，它已经进了立讯精密的苏州工厂试活。",
+      "pauseAfterMs": 280,
+      "rate": "-2%"
+    },
+    {
+      "text": "上下料、搬运、分拣，十二月中旬已批量下线。",
+      "pauseAfterMs": 280,
+      "rate": "-2%"
+    },
+    {
+      "text": "老板的账很简单：能三班倒，不请假，不闹情绪。",
+      "pauseAfterMs": 300,
+      "rate": "-2%"
+    },
+    {
+      "text": "你觉得它先替代哪道工序？评论区聊聊，顺手投币收藏。",
+      "pauseAfterMs": 480,
+      "rate": "-4%",
+      "pitch": "-2Hz"
+    }
+  ],
+  "statCardCandidates": [
+    {
+      "idx": 5,
+      "big": "18万",
+      "label": "一台 · 够县城一套房首付"
+    },
+    {
+      "idx": 2,
+      "big": "1080°",
+      "label": "原地空翻三周 · 落地站住"
+    },
+    {
+      "idx": 7,
+      "big": "12月16日",
+      "label": "量产版批量下线"
+    }
+  ],
+  "variants": {
+    "xhs": {
+      "hook": "十八万一台，机器人进厂上班了。",
+      "hookRate": "+24%",
+      "cta": "厂里来了这么个新同事，你先慌还是先算账？评论区报个数。",
+      "ctaPauseMs": 480,
+      "ctaRate": "-4%",
+      "ctaPitch": "-2Hz",
+      "title": "18万的机器人\n翻着跟头进厂了"
+    },
+    "dy": {
+      "hook": "机器人翻完跟头，直接进厂上班了。",
+      "hookRate": "+24%",
+      "cta": "机器人进厂是帮手还是抢饭碗？打1帮手，打2抢饭碗。",
+      "title": "机器人翻完跟头\n进厂上班了"
+    },
+    "bili": {
+      "hook": "十八万一台的人形机器人，翻完三个跟头就进厂了。",
+      "hookRate": "+16%",
+      "cta": "你觉得它先替代哪道工序？评论区聊聊，顺手投币收藏。",
+      "title": "18万的机器人\n翻完跟头进厂了"
+    }
+  }
+}

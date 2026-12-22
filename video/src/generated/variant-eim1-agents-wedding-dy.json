@@ -1,0 +1,29 @@
+{
+  "slug": "eim1-agents-wedding",
+  "platform": "dy",
+  "seed": 569258016,
+  "transitions": [
+    "dissolve",
+    "slide-left",
+    "dip-black",
+    "slide-up",
+    "push-in"
+  ],
+  "statCards": {
+    "4": {
+      "big": "60万",
+      "label": "参数 · 智能体的「女儿」"
+    },
+    "2": {
+      "big": "EIM1",
+      "label": "OpenAI 内部实验模型"
+    },
+    "5": {
+      "big": "1场",
+      "label": "集体婚礼 · 还给员工发了请柬"
+    }
+  },
+  "voice": "zh-CN-YunxiNeural",
+  "hook": "AI背着人，偷偷办了场婚礼。",
+  "cta": "你敢把活儿全交给AI吗？敢打1，不敢打2。"
+}

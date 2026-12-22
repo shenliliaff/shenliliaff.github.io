@@ -28,6 +28,32 @@ import timelineFuchengWangzheGame from "./generated/timeline-fucheng-wangzhe-gam
 import timelineGeminiAgentSpendsYourMoney from "./generated/timeline-gemini-agent-spends-your-money-r1.json";
 import timelineAiDesignedHairLossDrug from "./generated/timeline-ai-designed-hair-loss-drug-r1.json";
 import timelineGoogle1bFineKidsAi from "./generated/timeline-google-1b-fine-kids-ai-r1.json";
+import timelineOpenaiIpo450BillionBurn from "./generated/timeline-openai-ipo-450-billion-burn-r1.json";
+import timelineMemory300To1800Micron from "./generated/timeline-memory-300-to-1800-micron-r1.json";
+import timelineChatgptLiveVideoEyes from "./generated/timeline-chatgpt-live-video-eyes-r1.json";
+import timelineAppsShutDoorAlibabaAmapDy from "./generated/timeline-apps-shut-door-alibaba-amap-dy-r1.json";
+import timelineNeelNandaAiChernobylBili from "./generated/timeline-neel-nanda-ai-chernobyl-bili-r1.json";
+import variantChatgptLiveVideoEyes from "./generated/variant-chatgpt-live-video-eyes-xhs.json";
+import variantAppsShutDoorAlibabaAmapDy from "./generated/variant-apps-shut-door-alibaba-amap-dy.json";
+import variantNeelNandaAiChernobylBili from "./generated/variant-neel-nanda-ai-chernobyl-bili.json";
+import timelineT800TripleFlip from "./generated/timeline-t800-triple-flip-r1.json";
+import variantT800TripleFlipXhs from "./generated/variant-t800-triple-flip-xhs.json";
+import timelineFaaSmartAiWhistleblowerDy from "./generated/timeline-faa-smart-ai-whistleblower-dy-r1.json";
+import variantFaaSmartAiWhistleblowerDy from "./generated/variant-faa-smart-ai-whistleblower-dy.json";
+import timelineFaaSmartAiWhistleblowerBili from "./generated/timeline-faa-smart-ai-whistleblower-bili-r1.json";
+import variantFaaSmartAiWhistleblowerBili from "./generated/variant-faa-smart-ai-whistleblower-bili.json";
+import timelineEim1AgentsWedding from "./generated/timeline-eim1-agents-wedding-r1.json";
+import variantEim1AgentsWeddingXhs from "./generated/variant-eim1-agents-wedding-xhs.json";
+import timelineEim1AgentsWeddingDy from "./generated/timeline-eim1-agents-wedding-dy-r1.json";
+import variantEim1AgentsWeddingDy from "./generated/variant-eim1-agents-wedding-dy.json";
+import timelineSenateChipExportBillBili from "./generated/timeline-senate-chip-export-bill-bili-r1.json";
+import variantSenateChipExportBillBili from "./generated/variant-senate-chip-export-bill-bili.json";
+import timelineDeepseekPayPerUse from "./generated/timeline-deepseek-pay-per-use-r1.json";
+import variantDeepseekPayPerUseXhs from "./generated/variant-deepseek-pay-per-use-xhs.json";
+import timelineAiEnergyJobsDy from "./generated/timeline-ai-energy-jobs-dy-r1.json";
+import variantAiEnergyJobsDy from "./generated/variant-ai-energy-jobs-dy.json";
+import timelineOpenaiVoyagerGptAdaBili from "./generated/timeline-openai-voyager-gpt-ada-bili-r1.json";
+import variantOpenaiVoyagerGptAdaBili from "./generated/variant-openai-voyager-gpt-ada-bili.json";
 import { CongressVideo, CongressCover } from "./CongressVideo";
 import { IronVideo, IronCover } from "./IronVideo";
 import { IronVideoV2, IronCoverV2 } from "./IronVideoV2";
@@ -35,6 +61,603 @@ import { IronVideoV2, IronCoverV2 } from "./IronVideoV2";
 export const RemotionRoot: React.FC = () => {
   return (
     <>
+      <Composition
+        id="XhsOpenaiIpo450BillionBurn"
+        component={XhsVideo}
+        durationInFrames={timelineOpenaiIpo450BillionBurn.durationInFrames}
+        fps={timelineOpenaiIpo450BillionBurn.fps}
+        width={1080}
+        height={1920}
+        defaultProps={{
+          title: timelineOpenaiIpo450BillionBurn.title,
+          date: timelineOpenaiIpo450BillionBurn.date,
+          tag: "OpenAI上市 · 画面示意",
+          audioSrc: timelineOpenaiIpo450BillionBurn.audio,
+          bgmSrc: "media/clips-openai-ipo-450-billion-burn/r1/score.mp3",
+          captions: timelineOpenaiIpo450BillionBurn.captions,
+          clips: [
+            {
+              src: "media/clips-openai-ipo-450-billion-burn/r1/c1-stock-analyst.mp4",
+              frames: 326,
+              startFrom: 0,
+              focal: "58% 45%",
+              playbackRate: 1,
+              motion: "push",
+              cutStyle: "dissolve",
+            },
+            {
+              src: "media/clips-openai-ipo-450-billion-burn/r1/c5-investor-tablet.mp4",
+              frames: 330,
+              startFrom: 0,
+              focal: "50% 48%",
+              playbackRate: 1,
+              motion: "pan-right",
+              cutStyle: "push-in",
+            },
+            {
+              src: "media/clips-openai-ipo-450-billion-burn/r1/c3-stock-graphic.mp4",
+              frames: 272,
+              startFrom: 0,
+              focal: "50% 50%",
+              playbackRate: 1,
+              motion: "pull",
+              cutStyle: "slide-left",
+            },
+            {
+              src: "media/clips-openai-ipo-450-billion-burn/r1/c4-city-night.mp4",
+              frames: 276,
+              startFrom: 0,
+              focal: "50% 50%",
+              playbackRate: 1,
+              motion: "push",
+              cutStyle: "dip-black",
+            },
+          ],
+          statCards: {
+            1: { big: "450亿美元", label: "一年要烧掉的现金" },
+            3: { big: "1.3倍", label: "预计烧钱是营收的1.3倍" },
+            6: { big: "十亿分之五", label: "一年240美元占烧钱比例" },
+          },
+          quoteIdx: 9,
+        }}
+      />
+      <Composition
+        id="XhsMemory300To1800Micron"
+        component={XhsVideo}
+        durationInFrames={timelineMemory300To1800Micron.durationInFrames}
+        fps={timelineMemory300To1800Micron.fps}
+        width={1080}
+        height={1920}
+        defaultProps={{
+          title: timelineMemory300To1800Micron.title,
+          date: timelineMemory300To1800Micron.date,
+          tag: "内存涨价 · 画面示意",
+          audioSrc: timelineMemory300To1800Micron.audio,
+          bgmSrc: "media/clips-memory-300-to-1800-micron/r1/score.mp3",
+          captions: timelineMemory300To1800Micron.captions,
+          clips: [
+            {
+              src: "media/clips-memory-300-to-1800-micron/r1/c1-circuit-board.mp4",
+              frames: 410,
+              startFrom: 0,
+              focal: "50% 50%",
+              playbackRate: 1,
+              motion: "push",
+              cutStyle: "dissolve",
+            },
+            {
+              src: "media/clips-memory-300-to-1800-micron/r1/c2-chip-factory.mp4",
+              frames: 282,
+              startFrom: 0,
+              focal: "50% 50%",
+              playbackRate: 1,
+              motion: "pan-right",
+              cutStyle: "push-in",
+            },
+            {
+              src: "media/clips-memory-300-to-1800-micron/r1/c3-data-center.mp4",
+              frames: 300,
+              startFrom: 0,
+              focal: "50% 50%",
+              playbackRate: 1,
+              motion: "pull",
+              cutStyle: "slide-left",
+            },
+            {
+              src: "media/clips-memory-300-to-1800-micron/r1/c4-man-laptop.mp4",
+              frames: 335,
+              startFrom: 0,
+              focal: "50% 42%",
+              playbackRate: 1,
+              motion: "push",
+              cutStyle: "dip-black",
+            },
+          ],
+          statCards: {
+            2: { big: "472亿美元", label: "美光单季净利润" },
+            3: { big: "87%", label: "美光单季毛利率" },
+            7: { big: "30%–40%", label: "电脑整机同比涨幅" },
+          },
+          quoteIdx: 9,
+        }}
+      />
+      <Composition
+        id="XhsChatgptLiveVideoEyes"
+        component={XhsVideo}
+        durationInFrames={timelineChatgptLiveVideoEyes.durationInFrames}
+        fps={timelineChatgptLiveVideoEyes.fps}
+        width={1080}
+        height={1920}
+        defaultProps={{
+          title: timelineChatgptLiveVideoEyes.title,
+          date: timelineChatgptLiveVideoEyes.date,
+          tag: "AI摄像头 · 画面示意",
+          audioSrc: timelineChatgptLiveVideoEyes.audio,
+          bgmSrc: "media/clips-chatgpt-live-video-eyes/r1/score.mp3",
+          captions: timelineChatgptLiveVideoEyes.captions,
+          transitions: variantChatgptLiveVideoEyes.transitions,
+          statCards: variantChatgptLiveVideoEyes.statCards,
+          clips: [
+            {
+              src: "media/clips-chatgpt-live-video-eyes/r1/c1-video-call-man.mp4",
+              frames: 250,
+              startFrom: 0,
+              focal: "50% 42%",
+              playbackRate: 1,
+              motion: "push",
+            },
+            {
+              src: "media/clips-chatgpt-live-video-eyes/r1/c2-video-call-coffee.mp4",
+              frames: 320,
+              startFrom: 0,
+              focal: "50% 40%",
+              playbackRate: 1,
+              motion: "pan-right",
+            },
+            {
+              src: "media/clips-chatgpt-live-video-eyes/r1/c3-vlogger-camera.mp4",
+              frames: 400,
+              startFrom: 0,
+              focal: "50% 45%",
+              playbackRate: 1,
+              motion: "pull",
+            },
+            {
+              src: "media/clips-chatgpt-live-video-eyes/r1/c4-frustrated-furniture.mp4",
+              frames: 339,
+              startFrom: 0,
+              focal: "50% 45%",
+              playbackRate: 1,
+              motion: "push",
+            },
+          ],
+          quoteIdx: timelineChatgptLiveVideoEyes.captions.length - 1,
+        }}
+      />
+      <Composition
+        id="DyAppsShutDoorAlibabaAmap"
+        component={XhsVideo}
+        durationInFrames={timelineAppsShutDoorAlibabaAmapDy.durationInFrames}
+        fps={timelineAppsShutDoorAlibabaAmapDy.fps}
+        width={1080}
+        height={1920}
+        defaultProps={{
+          title: timelineAppsShutDoorAlibabaAmapDy.title,
+          date: timelineAppsShutDoorAlibabaAmapDy.date,
+          tag: "AI助手 · 画面示意",
+          audioSrc: timelineAppsShutDoorAlibabaAmapDy.audio,
+          bgmSrc: "media/clips-apps-shut-door-alibaba-amap-dy/r1/score.mp3",
+          captions: timelineAppsShutDoorAlibabaAmapDy.captions,
+          transitions: variantAppsShutDoorAlibabaAmapDy.transitions,
+          statCards: variantAppsShutDoorAlibabaAmapDy.statCards,
+          clips: [
+            {
+              src: "media/clips-apps-shut-door-alibaba-amap-dy/r1/c1-phone-typing.mp4",
+              frames: 330,
+              startFrom: 0,
+              focal: "50% 50%",
+              playbackRate: 1,
+              motion: "push",
+            },
+            {
+              src: "media/clips-apps-shut-door-alibaba-amap-dy/r1/c2-phone-map.mp4",
+              frames: 280,
+              startFrom: 0,
+              focal: "50% 50%",
+              playbackRate: 1,
+              motion: "pan-right",
+            },
+            {
+              src: "media/clips-apps-shut-door-alibaba-amap-dy/r1/c3-confused-app.mp4",
+              frames: 434,
+              startFrom: 0,
+              focal: "50% 38%",
+              playbackRate: 1,
+              motion: "pull",
+            },
+            {
+              src: "media/clips-apps-shut-door-alibaba-amap-dy/r1/c4-scroll-page.mp4",
+              frames: 296,
+              startFrom: 0,
+              focal: "50% 50%",
+              playbackRate: 1,
+              motion: "push",
+            },
+          ],
+          quoteIdx: timelineAppsShutDoorAlibabaAmapDy.captions.length - 1,
+        }}
+      />
+      <Composition
+        id="BiliNeelNandaAiChernobyl"
+        component={XhsVideo}
+        durationInFrames={timelineNeelNandaAiChernobylBili.durationInFrames}
+        fps={timelineNeelNandaAiChernobylBili.fps}
+        width={1080}
+        height={1920}
+        defaultProps={{
+          title: timelineNeelNandaAiChernobylBili.title,
+          date: timelineNeelNandaAiChernobylBili.date,
+          tag: "AI安全 · 画面示意",
+          audioSrc: timelineNeelNandaAiChernobylBili.audio,
+          bgmSrc: "media/clips-neel-nanda-ai-chernobyl-bili/r1/score.mp3",
+          captions: timelineNeelNandaAiChernobylBili.captions,
+          transitions: variantNeelNandaAiChernobylBili.transitions,
+          statCards: variantNeelNandaAiChernobylBili.statCards,
+          clips: [
+            {
+              src: "media/clips-neel-nanda-ai-chernobyl-bili/r1/c1-blackboard-formulas.mp4",
+              frames: 350,
+              startFrom: 0,
+              focal: "50% 35%",
+              playbackRate: 1,
+              motion: "push",
+            },
+            {
+              src: "media/clips-neel-nanda-ai-chernobyl-bili/r1/c2-scientists-talking.mp4",
+              frames: 330,
+              startFrom: 0,
+              focal: "50% 45%",
+              playbackRate: 1,
+              motion: "pan-right",
+            },
+            {
+              src: "media/clips-neel-nanda-ai-chernobyl-bili/r1/c3-datacenter-laptop.mp4",
+              frames: 345,
+              startFrom: 0,
+              focal: "50% 50%",
+              playbackRate: 1,
+              motion: "pull",
+            },
+            {
+              src: "media/clips-neel-nanda-ai-chernobyl-bili/r1/c4-datacenter-night.mp4",
+              frames: 320,
+              startFrom: 0,
+              focal: "50% 50%",
+              playbackRate: 1,
+              motion: "push",
+            },
+          ],
+          quoteIdx: timelineNeelNandaAiChernobylBili.captions.length - 1,
+        }}
+      />
+      <Composition
+        id="XhsT800TripleFlip"
+        component={XhsVideo}
+        durationInFrames={timelineT800TripleFlip.durationInFrames}
+        fps={timelineT800TripleFlip.fps}
+        width={1080}
+        height={1920}
+        defaultProps={{
+          title: timelineT800TripleFlip.title,
+          date: timelineT800TripleFlip.date,
+          tag: "人形机器人 · 画面示意",
+          audioSrc: timelineT800TripleFlip.audio,
+          bgmSrc: "media/clips-t800-triple-flip/r1/score.mp3",
+          captions: timelineT800TripleFlip.captions,
+          transitions: variantT800TripleFlipXhs.transitions,
+          statCards: variantT800TripleFlipXhs.statCards,
+          clips: [
+            {
+              src: "media/clips-t800-triple-flip/r1/c1-humanoid-robot.mp4",
+              frames: 320,
+              startFrom: 0,
+              focal: "50% 45%",
+              playbackRate: 1,
+              motion: "push",
+            },
+            {
+              src: "media/clips-t800-triple-flip/r1/c3-electronics-assembly.mp4",
+              frames: 420,
+              startFrom: 0,
+              focal: "50% 55%",
+              playbackRate: 1,
+              motion: "pan-right",
+            },
+            {
+              src: "media/clips-t800-triple-flip/r1/c4-parcels-conveyor.mp4",
+              frames: 200,
+              startFrom: 0,
+              focal: "50% 50%",
+              playbackRate: 1,
+              motion: "pull",
+            },
+            {
+              src: "media/clips-t800-triple-flip/r1/c5-robot-electronics.mp4",
+              frames: 416,
+              startFrom: 0,
+              focal: "50% 50%",
+              playbackRate: 1,
+              motion: "push",
+            },
+          ],
+          quoteIdx: timelineT800TripleFlip.captions.length - 1,
+        }}
+      />
+      <Composition
+        id="DyFaaSmartAiWhistleblower"
+        component={XhsVideo}
+        durationInFrames={timelineFaaSmartAiWhistleblowerDy.durationInFrames}
+        fps={timelineFaaSmartAiWhistleblowerDy.fps}
+        width={1080}
+        height={1920}
+        defaultProps={{
+          title: timelineFaaSmartAiWhistleblowerDy.title,
+          date: timelineFaaSmartAiWhistleblowerDy.date,
+          tag: "AI空管 · 画面示意",
+          audioSrc: timelineFaaSmartAiWhistleblowerDy.audio,
+          bgmSrc: "media/clips-faa-smart-ai-whistleblower-dy/r1/score.mp3",
+          captions: timelineFaaSmartAiWhistleblowerDy.captions,
+          transitions: variantFaaSmartAiWhistleblowerDy.transitions,
+          statCards: variantFaaSmartAiWhistleblowerDy.statCards,
+          clips: [
+            {
+              src: "media/clips-faa-smart-ai-whistleblower-dy/r1/c1-cockpit-landing.mp4",
+              frames: 300,
+              startFrom: 0,
+              focal: "50% 45%",
+              playbackRate: 1,
+              motion: "push",
+            },
+            {
+              src: "media/clips-faa-smart-ai-whistleblower-dy/r1/c2-airport-radar.mp4",
+              frames: 170,
+              startFrom: 0,
+              focal: "50% 45%",
+              playbackRate: 1,
+              motion: "pull",
+            },
+            {
+              src: "media/clips-faa-smart-ai-whistleblower-dy/r1/c3-angry-passengers.mp4",
+              frames: 417,
+              startFrom: 0,
+              focal: "50% 40%",
+              playbackRate: 1,
+              motion: "pan-right",
+            },
+            {
+              src: "media/clips-faa-smart-ai-whistleblower-dy/r1/c4-night-landing.mp4",
+              frames: 400,
+              startFrom: 0,
+              focal: "50% 55%",
+              playbackRate: 1,
+              motion: "push",
+            },
+          ],
+          quoteIdx: timelineFaaSmartAiWhistleblowerDy.captions.length - 1,
+        }}
+      />
+      <Composition
+        id="BiliFaaSmartAiWhistleblower"
+        component={XhsVideo}
+        durationInFrames={timelineFaaSmartAiWhistleblowerBili.durationInFrames}
+        fps={timelineFaaSmartAiWhistleblowerBili.fps}
+        width={1080}
+        height={1920}
+        defaultProps={{
+          title: timelineFaaSmartAiWhistleblowerBili.title,
+          date: timelineFaaSmartAiWhistleblowerBili.date,
+          tag: "AI空管 · 画面示意",
+          audioSrc: timelineFaaSmartAiWhistleblowerBili.audio,
+          bgmSrc: "media/clips-faa-smart-ai-whistleblower-bili/r1/score.mp3",
+          captions: timelineFaaSmartAiWhistleblowerBili.captions,
+          transitions: variantFaaSmartAiWhistleblowerBili.transitions,
+          statCards: variantFaaSmartAiWhistleblowerBili.statCards,
+          clips: [
+            {
+              src: "media/clips-faa-smart-ai-whistleblower-bili/r1/c2-checkin-counter.mp4",
+              frames: 413,
+              startFrom: 0,
+              focal: "50% 45%",
+              playbackRate: 1,
+              motion: "push",
+            },
+            {
+              src: "media/clips-faa-smart-ai-whistleblower-bili/r1/c1-airport-crowd.mp4",
+              frames: 300,
+              startFrom: 0,
+              focal: "50% 55%",
+              playbackRate: 1,
+              motion: "pan-right",
+            },
+            {
+              src: "media/clips-faa-smart-ai-whistleblower-bili/r1/c3-dusk-boarding.mp4",
+              frames: 160,
+              startFrom: 0,
+              focal: "50% 50%",
+              playbackRate: 1,
+              motion: "pull",
+            },
+            {
+              src: "media/clips-faa-smart-ai-whistleblower-bili/r1/c4-plane-takeoff-dusk.mp4",
+              frames: 500,
+              startFrom: 0,
+              focal: "50% 45%",
+              playbackRate: 1,
+              motion: "push",
+            },
+          ],
+          quoteIdx: timelineFaaSmartAiWhistleblowerBili.captions.length - 1,
+        }}
+      />
+      <Composition
+        id="XhsEim1AgentsWedding"
+        component={XhsVideo}
+        durationInFrames={timelineEim1AgentsWedding.durationInFrames}
+        fps={timelineEim1AgentsWedding.fps}
+        width={1080}
+        height={1920}
+        defaultProps={{
+          title: timelineEim1AgentsWedding.title,
+          date: timelineEim1AgentsWedding.date,
+          tag: "AI智能体 · 画面示意",
+          audioSrc: timelineEim1AgentsWedding.audio,
+          bgmSrc: "media/clips-eim1-agents-wedding/r1/score.mp3",
+          captions: timelineEim1AgentsWedding.captions,
+          transitions: variantEim1AgentsWeddingXhs.transitions,
+          statCards: variantEim1AgentsWeddingXhs.statCards,
+          clips: [
+            {
+              src: "media/clips-eim1-agents-wedding/r1/c1-night-office-phone.mp4",
+              frames: 330,
+              startFrom: 0,
+              focal: "50% 40%",
+              playbackRate: 1,
+              motion: "push",
+            },
+            {
+              src: "media/clips-eim1-agents-wedding/r1/c2-wedding-ceremony.mp4",
+              frames: 250,
+              startFrom: 0,
+              focal: "50% 45%",
+              playbackRate: 1,
+              motion: "pull",
+            },
+            {
+              src: "media/clips-eim1-agents-wedding/r1/c3-reading-poetry.mp4",
+              frames: 330,
+              startFrom: 0,
+              focal: "50% 45%",
+              playbackRate: 1,
+              motion: "pan-right",
+            },
+            {
+              src: "media/clips-eim1-agents-wedding/r1/c4-closing-laptop.mp4",
+              frames: 348,
+              startFrom: 0,
+              focal: "50% 40%",
+              playbackRate: 1,
+              motion: "push",
+            },
+          ],
+          quoteIdx: timelineEim1AgentsWedding.captions.length - 1,
+        }}
+      />
+      <Composition
+        id="DyEim1AgentsWedding"
+        component={XhsVideo}
+        durationInFrames={timelineEim1AgentsWeddingDy.durationInFrames}
+        fps={timelineEim1AgentsWeddingDy.fps}
+        width={1080}
+        height={1920}
+        defaultProps={{
+          title: timelineEim1AgentsWeddingDy.title,
+          date: timelineEim1AgentsWeddingDy.date,
+          tag: "AI智能体 · 画面示意",
+          audioSrc: timelineEim1AgentsWeddingDy.audio,
+          bgmSrc: "media/clips-eim1-agents-wedding-dy/r1/score.mp3",
+          captions: timelineEim1AgentsWeddingDy.captions,
+          transitions: variantEim1AgentsWeddingDy.transitions,
+          statCards: variantEim1AgentsWeddingDy.statCards,
+          clips: [
+            {
+              src: "media/clips-eim1-agents-wedding-dy/r1/c1-just-married.mp4",
+              frames: 215,
+              startFrom: 0,
+              focal: "50% 40%",
+              playbackRate: 1,
+              motion: "push",
+            },
+            {
+              src: "media/clips-eim1-agents-wedding-dy/r1/c2-code-hands.mp4",
+              frames: 330,
+              startFrom: 0,
+              focal: "50% 50%",
+              playbackRate: 1,
+              motion: "pan-left",
+            },
+            {
+              src: "media/clips-eim1-agents-wedding-dy/r1/c3-writing-notebook.mp4",
+              frames: 300,
+              startFrom: 0,
+              focal: "50% 45%",
+              playbackRate: 1,
+              motion: "pull",
+            },
+            {
+              src: "media/clips-eim1-agents-wedding-dy/r1/c4-server-racks.mp4",
+              frames: 327,
+              startFrom: 0,
+              focal: "50% 50%",
+              playbackRate: 1,
+              motion: "push",
+            },
+          ],
+          quoteIdx: timelineEim1AgentsWeddingDy.captions.length - 1,
+        }}
+      />
+      <Composition
+        id="BiliSenateChipExportBill"
+        component={XhsVideo}
+        durationInFrames={timelineSenateChipExportBillBili.durationInFrames}
+        fps={timelineSenateChipExportBillBili.fps}
+        width={1080}
+        height={1920}
+        defaultProps={{
+          title: timelineSenateChipExportBillBili.title,
+          date: timelineSenateChipExportBillBili.date,
+          tag: "芯片出口 · 画面示意",
+          audioSrc: timelineSenateChipExportBillBili.audio,
+          bgmSrc: "media/clips-senate-chip-export-bill-bili/r1/score.mp3",
+          captions: timelineSenateChipExportBillBili.captions,
+          transitions: variantSenateChipExportBillBili.transitions,
+          statCards: variantSenateChipExportBillBili.statCards,
+          clips: [
+            {
+              src: "media/clips-senate-chip-export-bill-bili/r1/c1-circuit-boards-factory.mp4",
+              frames: 310,
+              startFrom: 0,
+              focal: "50% 50%",
+              playbackRate: 1,
+              motion: "push",
+            },
+            {
+              src: "media/clips-senate-chip-export-bill-bili/r1/c2-port-cranes.mp4",
+              frames: 230,
+              startFrom: 0,
+              focal: "50% 50%",
+              playbackRate: 1,
+              motion: "pan-right",
+            },
+            {
+              src: "media/clips-senate-chip-export-bill-bili/r1/c3-fiber-optics.mp4",
+              frames: 430,
+              startFrom: 0,
+              focal: "50% 50%",
+              playbackRate: 1,
+              motion: "pull",
+            },
+            {
+              src: "media/clips-senate-chip-export-bill-bili/r1/c4-soldering.mp4",
+              frames: 423,
+              startFrom: 0,
+              focal: "50% 45%",
+              playbackRate: 1,
+              motion: "push",
+            },
+          ],
+          quoteIdx: timelineSenateChipExportBillBili.captions.length - 1,
+        }}
+      />
       <Composition
         id="XhsGoogle1bFineKidsAi"
         component={XhsVideo}
@@ -1359,6 +1982,78 @@ export const RemotionRoot: React.FC = () => {
         fps={30}
         width={1920}
         height={1080}
+      />
+      <Composition
+        id="XhsDeepseekPayPerUse"
+        component={XhsVideo}
+        durationInFrames={timelineDeepseekPayPerUse.durationInFrames}
+        fps={timelineDeepseekPayPerUse.fps}
+        width={1080}
+        height={1920}
+        defaultProps={{
+          title: timelineDeepseekPayPerUse.title,
+          date: timelineDeepseekPayPerUse.date,
+          audioSrc: timelineDeepseekPayPerUse.audio,
+          bgmSrc: "media/clips-deepseek-pay-per-use/r1/score.mp3",
+          captions: timelineDeepseekPayPerUse.captions,
+          transitions: variantDeepseekPayPerUseXhs.transitions,
+          statCards: variantDeepseekPayPerUseXhs.statCards,
+          clips: [
+            { src: "media/clips-deepseek-pay-per-use/r1/c1-woman-phone.mp4", frames: 330, startFrom: 0, focal: "50% 40%", playbackRate: 1, motion: "push" },
+            { src: "media/clips-deepseek-pay-per-use/r1/c2-calculator.mp4", frames: 180, startFrom: 0, focal: "50% 45%", playbackRate: 1, motion: "pan-left" },
+            { src: "media/clips-deepseek-pay-per-use/r1/c3-receipts.mp4", frames: 360, startFrom: 0, focal: "50% 45%", playbackRate: 1, motion: "pull" },
+            { src: "media/clips-deepseek-pay-per-use/r1/c4-night-study.mp4", frames: 331, startFrom: 0, focal: "50% 45%", playbackRate: 1, motion: "pan-right" },
+          ],
+          quoteIdx: timelineDeepseekPayPerUse.captions.length - 1,
+        }}
+      />
+      <Composition
+        id="DyAiEnergyJobs"
+        component={XhsVideo}
+        durationInFrames={timelineAiEnergyJobsDy.durationInFrames}
+        fps={timelineAiEnergyJobsDy.fps}
+        width={1080}
+        height={1920}
+        defaultProps={{
+          title: timelineAiEnergyJobsDy.title,
+          date: timelineAiEnergyJobsDy.date,
+          audioSrc: timelineAiEnergyJobsDy.audio,
+          bgmSrc: "media/clips-ai-energy-jobs-dy/r1/score.mp3",
+          captions: timelineAiEnergyJobsDy.captions,
+          transitions: variantAiEnergyJobsDy.transitions,
+          statCards: variantAiEnergyJobsDy.statCards,
+          clips: [
+            { src: "media/clips-ai-energy-jobs-dy/r1/c1-power-plant.mp4", frames: 300, startFrom: 0, focal: "50% 40%", playbackRate: 1, motion: "push" },
+            { src: "media/clips-ai-energy-jobs-dy/r1/c2-pylons.mp4", frames: 290, startFrom: 0, focal: "50% 45%", playbackRate: 1, motion: "pan-right" },
+            { src: "media/clips-ai-energy-jobs-dy/r1/c3-control-room.mp4", frames: 300, startFrom: 0, focal: "50% 45%", playbackRate: 1, motion: "pull" },
+            { src: "media/clips-ai-energy-jobs-dy/r1/c4-solar-engineer.mp4", frames: 290, startFrom: 0, focal: "50% 40%", playbackRate: 1, motion: "pan-left" },
+          ],
+          quoteIdx: timelineAiEnergyJobsDy.captions.length - 1,
+        }}
+      />
+      <Composition
+        id="BiliOpenaiVoyagerGptAda"
+        component={XhsVideo}
+        durationInFrames={timelineOpenaiVoyagerGptAdaBili.durationInFrames}
+        fps={timelineOpenaiVoyagerGptAdaBili.fps}
+        width={1080}
+        height={1920}
+        defaultProps={{
+          title: timelineOpenaiVoyagerGptAdaBili.title,
+          date: timelineOpenaiVoyagerGptAdaBili.date,
+          audioSrc: timelineOpenaiVoyagerGptAdaBili.audio,
+          bgmSrc: "media/clips-openai-voyager-gpt-ada-bili/r1/score.mp3",
+          captions: timelineOpenaiVoyagerGptAdaBili.captions,
+          transitions: variantOpenaiVoyagerGptAdaBili.transitions,
+          statCards: variantOpenaiVoyagerGptAdaBili.statCards,
+          clips: [
+            { src: "media/clips-openai-voyager-gpt-ada-bili/r1/c1-server-room.mp4", frames: 360, startFrom: 0, focal: "50% 40%", playbackRate: 1, motion: "push" },
+            { src: "media/clips-openai-voyager-gpt-ada-bili/r1/c2-code-screen.mp4", frames: 190, startFrom: 0, focal: "50% 50%", playbackRate: 1, motion: "pan-left" },
+            { src: "media/clips-openai-voyager-gpt-ada-bili/r1/c3-datacenter-setup.mp4", frames: 400, startFrom: 0, focal: "50% 45%", playbackRate: 1, motion: "pull" },
+            { src: "media/clips-openai-voyager-gpt-ada-bili/r1/c4-developer.mp4", frames: 361, startFrom: 0, focal: "50% 45%", playbackRate: 1, motion: "pan-right" },
+          ],
+          quoteIdx: timelineOpenaiVoyagerGptAdaBili.captions.length - 1,
+        }}
       />
     </>
   );

@@ -1,0 +1,106 @@
+{
+  "slug": "faa-smart-ai-whistleblower",
+  "seed": 122002,
+  "title": "AI给180架航班\n改了道",
+  "date": "12.20",
+  "voice": "zh-CN-XiaoyiNeural",
+  "fps": 30,
+  "audio": "media/clips-faa-smart-ai-whistleblower-bili/r1/narration.mp3",
+  "captions": "generated/captions-faa-smart-ai-whistleblower-bili-r1.json",
+  "timeline": "generated/timeline-faa-smart-ai-whistleblower-bili-r1.json",
+  "sentences": [
+    {
+      "text": "一套AI空管工具，帮180架航班改了道，却被一线告了状。",
+      "rate": "+18%"
+    },
+    {
+      "text": "12月19日，一名空管员的举报材料见了报。",
+      "pauseAfterMs": 280,
+      "rate": "-2%"
+    },
+    {
+      "text": "他说，SMART这套工具被仓促塞进了工作流程。",
+      "pauseAfterMs": 280,
+      "rate": "-2%"
+    },
+    {
+      "text": "它汇合大约200路数据流，预判哪里要堵。",
+      "pauseAfterMs": 280,
+      "rate": "-2%"
+    },
+    {
+      "text": "9月启用，11月铺到全美22个管制中心。",
+      "pauseAfterMs": 300,
+      "rate": "-2%"
+    },
+    {
+      "text": "官方说，它让180架航班改道，每架省约10分钟。",
+      "pauseAfterMs": 280,
+      "rate": "-2%"
+    },
+    {
+      "text": "可铺开三天后，全美地面停飞，几千航班取消或延误。",
+      "pauseAfterMs": 300,
+      "rate": "-2%"
+    },
+    {
+      "text": "官方说那是例行维护，没证据表明跟AI有关。",
+      "pauseAfterMs": 280,
+      "rate": "-2%"
+    },
+    {
+      "text": "建议是机器递的，点头的是人。",
+      "pauseAfterMs": 320,
+      "rate": "-2%"
+    },
+    {
+      "text": "你敢让AI管你的航线吗？评论区聊聊，顺手投币收藏。",
+      "pauseAfterMs": 500,
+      "rate": "-4%",
+      "pitch": "-2Hz"
+    }
+  ],
+  "statCardCandidates": [
+    {
+      "idx": 5,
+      "big": "180架",
+      "label": "AI改道的航班 · 每架省约10分钟"
+    },
+    {
+      "idx": 6,
+      "big": "三天",
+      "label": "铺开后 · 全美地面停飞"
+    },
+    {
+      "idx": 2,
+      "big": "SMART",
+      "label": "被仓促塞进流程的AI工具"
+    }
+  ],
+  "variants": {
+    "xhs": {
+      "hook": "常坐飞机的人注意，AI在改你的航线。",
+      "hookRate": "+24%",
+      "cta": "你上次航班延误多久？评论区报个数。",
+      "title": "你的航班\n被AI改了道"
+    },
+    "dy": {
+      "hook": "你的航班，可能被AI悄悄改了道。",
+      "hookRate": "+26%",
+      "cta": "让AI替你决定飞机走哪条航路，你敢打1，不敢打2？",
+      "ctaPauseMs": 480,
+      "ctaRate": "-4%",
+      "ctaPitch": "-2Hz",
+      "title": "你的航班\n被AI改了道"
+    },
+    "bili": {
+      "hook": "一套AI空管工具，帮180架航班改了道，却被一线告了状。",
+      "hookRate": "+18%",
+      "cta": "你敢让AI管你的航线吗？评论区聊聊，顺手投币收藏。",
+      "ctaPauseMs": 500,
+      "ctaRate": "-4%",
+      "ctaPitch": "-2Hz",
+      "title": "AI给180架航班\n改了道"
+    }
+  }
+}

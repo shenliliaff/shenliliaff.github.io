@@ -1,0 +1,105 @@
+{
+  "slug": "openai-voyager-gpt-ada",
+  "seed": 122203,
+  "series": "AI夜读:01",
+  "title": "OpenAI把新模型锁进小圈子：AMD能用，你不行",
+  "date": "12.22",
+  "voice": "zh-CN-XiaoyiNeural",
+  "fps": 30,
+  "audio": "media/clips-openai-voyager-gpt-ada-bili/r1/narration.mp3",
+  "captions": "generated/captions-openai-voyager-gpt-ada-bili-r1.json",
+  "timeline": "generated/timeline-openai-voyager-gpt-ada-bili-r1.json",
+  "sentences": [
+    {
+      "text": "OpenAI把新模型锁进小圈子，AMD能用，你不行。",
+      "rate": "+8%"
+    },
+    {
+      "text": "12月21日，Voyager计划上线，首个模型叫GPT-Ada。",
+      "pauseAfterMs": 280,
+      "rate": "-2%"
+    },
+    {
+      "text": "合作方能通过接口和平台用，普通用户没有。",
+      "pauseAfterMs": 280,
+      "rate": "-2%"
+    },
+    {
+      "text": "名单里有AMD、电商、游戏公司和车企。",
+      "pauseAfterMs": 280,
+      "rate": "-2%"
+    },
+    {
+      "text": "官方理由是安全，几项能力评级偏高。",
+      "pauseAfterMs": 300,
+      "rate": "-2%"
+    },
+    {
+      "text": "同样请求下，硬件账单从一亿美元降到两千八百万。",
+      "pauseAfterMs": 280,
+      "rate": "-2%"
+    },
+    {
+      "text": "它还照着规格书设计芯片，仿真里跑起了系统。",
+      "pauseAfterMs": 280,
+      "rate": "-2%"
+    },
+    {
+      "text": "一名工程师两天，写出三十七点五万行代码的引擎。",
+      "pauseAfterMs": 300,
+      "rate": "-2%"
+    },
+    {
+      "text": "前沿模型该普惠还是先设门槛？投币收藏，评论区聊聊。",
+      "pauseAfterMs": 480,
+      "rate": "-4%",
+      "pitch": "-2Hz"
+    }
+  ],
+  "statCardCandidates": [
+    {
+      "idx": 5,
+      "big": "1亿→2800万",
+      "label": "同等请求的硬件账单 · 美元"
+    },
+    {
+      "idx": 6,
+      "big": "64位",
+      "label": "从零设计的CPU核 · 仿真启动系统"
+    },
+    {
+      "idx": 3,
+      "big": "白名单",
+      "label": "首批合作企业 · 普通用户不在名单"
+    }
+  ],
+  "variants": {
+    "xhs": {
+      "hook": "好用的新AI，先给名单上的人用。",
+      "hookRate": "+24%",
+      "cta": "你用过挺省钱的AI工具是哪个？评论区报个名。",
+      "ctaPauseMs": 480,
+      "ctaRate": "-4%",
+      "ctaPitch": "-2Hz",
+      "title": "新AI\n先给名单上的人"
+    },
+    "dy": {
+      "hook": "AMD能用，你用不了的新AI来了。",
+      "hookRate": "+26%",
+      "cta": "想要普惠还是先给企业？打1或2。",
+      "ctaPauseMs": 480,
+      "ctaRate": "-4%",
+      "ctaPitch": "-2Hz",
+      "title": "AMD能用\n你不能用"
+    },
+    "bili": {
+      "hook": "OpenAI把新模型锁进小圈子，AMD能用，你不行。",
+      "hookRate": "+8%",
+      "cta": "前沿模型该普惠还是先设门槛？投币收藏，评论区聊聊。",
+      "ctaPauseMs": 480,
+      "ctaRate": "-4%",
+      "ctaPitch": "-2Hz",
+      "title": "OpenAI把新模型锁进小圈子：AMD能用，你不行"
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "slug": "chatgpt-live-video-eyes",
+  "platform": "dy",
+  "seed": 3181062044,
+  "transitions": [
+    "slide-up",
+    "dissolve",
+    "dip-black",
+    "slide-left",
+    "push-in"
+  ],
+  "statCards": {
+    "7": {
+      "big": "15种",
+      "label": "新增中文等声音"
+    },
+    "4": {
+      "big": "免费版",
+      "label": "只能听 · 不能看"
+    }
+  },
+  "voice": "zh-CN-YunxiNeural",
+  "hook": "AI开着摄像头，一分钟收你七美分。",
+  "cta": "让AI盯着你干活，你打1还是打2？"
+}

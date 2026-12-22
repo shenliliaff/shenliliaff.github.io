@@ -1,0 +1,98 @@
+{
+  "slug": "neel-nanda-ai-chernobyl",
+  "seed": 121903,
+  "title": "谷歌AI大牛\n递了辞呈",
+  "date": "12.19",
+  "voice": "zh-CN-XiaoxiaoNeural",
+  "fps": 30,
+  "audio": "media/clips-neel-nanda-ai-chernobyl/r1/narration.mp3",
+  "captions": "generated/captions-neel-nanda-ai-chernobyl-r1.json",
+  "timeline": "generated/timeline-neel-nanda-ai-chernobyl-r1.json",
+  "sentences": [
+    {
+      "text": "谷歌最懂AI的人，递了辞呈。",
+      "rate": "+22%"
+    },
+    {
+      "text": "他叫尼尔·南达，DeepMind可解释性负责人。",
+      "pauseAfterMs": 280,
+      "rate": "-3%"
+    },
+    {
+      "text": "他的工作，是把AI的脑子拆开看它在想什么。",
+      "pauseAfterMs": 280,
+      "rate": "-3%"
+    },
+    {
+      "text": "最领先的AI公司，也不真懂自己造的东西。",
+      "pauseAfterMs": 300,
+      "rate": "-3%"
+    },
+    {
+      "text": "他算了笔账：AI一个月的数学发现，抵人类高产十年。",
+      "pauseAfterMs": 300,
+      "rate": "-3%"
+    },
+    {
+      "text": "从第一代ChatGPT到今天，自动化后只要两周。",
+      "pauseAfterMs": 320,
+      "rate": "-3%"
+    },
+    {
+      "text": "他去了加州一家给前沿模型做体检的机构。",
+      "pauseAfterMs": 280,
+      "rate": "-3%"
+    },
+    {
+      "text": "他说，超人级AI要么最好，要么最糟。",
+      "pauseAfterMs": 300,
+      "rate": "-3%"
+    },
+    {
+      "text": "每次有人走，讨论三天，下一款模型照常发布。",
+      "pauseAfterMs": 340,
+      "rate": "-4%"
+    },
+    {
+      "text": "你每天交给AI的活儿占几成？评论区报个数。",
+      "pauseAfterMs": 480,
+      "rate": "-4%",
+      "pitch": "-2Hz"
+    }
+  ],
+  "statCardCandidates": [
+    {
+      "idx": 4,
+      "big": "十年",
+      "label": "AI一个月抵人类高产十年"
+    },
+    {
+      "idx": 5,
+      "big": "两周",
+      "label": "AI研究自动化后的速度"
+    }
+  ],
+  "variants": {
+    "xhs": {
+      "hook": "谷歌最懂AI的人，递了辞呈。",
+      "hookRate": "+22%",
+      "cta": "你每天交给AI的活儿占几成？评论区报个数。",
+      "title": "谷歌AI大牛\n递了辞呈"
+    },
+    "dy": {
+      "hook": "谷歌最懂AI的人，突然辞职了。",
+      "hookRate": "+22%",
+      "cta": "AI该慢下来还是继续冲？评论区打1或2。",
+      "title": "谷歌AI大牛\n突然辞职"
+    },
+    "bili": {
+      "hook": "谷歌最懂AI的人辞职，警告AI切尔诺贝利。",
+      "hookRate": "+16%",
+      "cta": "你会把工作里哪部分留给AI？评论区聊聊，顺手投币收藏。",
+      "ctaPauseMs": 480,
+      "ctaRate": "-4%",
+      "ctaPitch": "-2Hz",
+      "title": "谷歌顶尖研究员辞职\n警告AI切尔诺贝利"
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "slug": "apps-shut-door-alibaba-amap",
+  "platform": "xhs",
+  "seed": 2163211656,
+  "transitions": [
+    "dissolve",
+    "dip-black",
+    "slide-left",
+    "push-in",
+    "slide-up"
+  ],
+  "statCards": {
+    "6": {
+      "big": "3000万",
+      "label": "千问公测23天下载量"
+    },
+    "3": {
+      "big": "155款",
+      "label": "App明确不配合代操作"
+    }
+  },
+  "voice": "zh-CN-XiaoxiaoNeural",
+  "hook": "155个App一起说：不让你碰我屏幕。",
+  "cta": "你手机里有几个这类App？评论区报个数。"
+}

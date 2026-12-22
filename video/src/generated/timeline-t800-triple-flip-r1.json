@@ -1,0 +1,81 @@
+{
+  "title": "18万的机器人\n翻着跟头进厂了",
+  "date": "12.20",
+  "voice": "zh-CN-XiaoxiaoNeural",
+  "fps": 30,
+  "audio": "media/clips-t800-triple-flip/r1/narration.mp3",
+  "audioDurationSeconds": 44.878,
+  "durationInFrames": 1356,
+  "captions": [
+    {
+      "text": "十八万一台，机器人进厂上班了。",
+      "startMs": 190,
+      "endMs": 2438,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "十九号，众擎放出一段视频：量产版 T800 原地起跳。",
+      "startMs": 2718,
+      "endMs": 7923,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "空中翻三个跟头，1080 度，落地站住了。",
+      "startMs": 8063,
+      "endMs": 12202,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "这台机器身高一米七三，体重一百五十来斤。",
+      "startMs": 12362,
+      "endMs": 16556,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "公司说这是全球首例，可还没有第三方验证。",
+      "startMs": 16696,
+      "endMs": 20716,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "十八万，在老家县城够一套房的首付。",
+      "startMs": 20856,
+      "endMs": 24340,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "八月，它已经进了立讯精密的苏州工厂试活。",
+      "startMs": 24500,
+      "endMs": 28352,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "上下料、搬运、分拣，十二月中旬已批量下线。",
+      "startMs": 28492,
+      "endMs": 33378,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "老板的账很简单：能三班倒，不请假，不闹情绪。",
+      "startMs": 33518,
+      "endMs": 38081,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "厂里来了这么个新同事，你先慌还是先算账？评论区报个数。",
+      "startMs": 38241,
+      "endMs": 44474,
+      "timestampMs": null,
+      "confidence": null
+    }
+  ]
+}

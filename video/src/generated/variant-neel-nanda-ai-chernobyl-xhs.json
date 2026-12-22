@@ -1,0 +1,21 @@
+{
+  "slug": "neel-nanda-ai-chernobyl",
+  "platform": "xhs",
+  "seed": 4026963459,
+  "transitions": [
+    "push-in",
+    "slide-left",
+    "slide-up",
+    "dip-black",
+    "dissolve"
+  ],
+  "statCards": {
+    "4": {
+      "big": "十年",
+      "label": "AI一个月抵人类高产十年"
+    }
+  },
+  "voice": "zh-CN-XiaoxiaoNeural",
+  "hook": "谷歌最懂AI的人，递了辞呈。",
+  "cta": "你每天交给AI的活儿占几成？评论区报个数。"
+}

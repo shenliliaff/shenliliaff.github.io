@@ -1,0 +1,29 @@
+{
+  "slug": "ai-energy-jobs",
+  "platform": "xhs",
+  "seed": 2581093619,
+  "transitions": [
+    "slide-left",
+    "dissolve",
+    "dip-black",
+    "slide-up",
+    "push-in"
+  ],
+  "statCards": {
+    "5": {
+      "big": "好几年",
+      "label": "新数据中心接入电网的等待"
+    },
+    "1": {
+      "big": "48.5万美元",
+      "label": "数据中心能源负责人年薪"
+    },
+    "2": {
+      "big": "7家",
+      "label": "近期密集招聘能源岗位"
+    }
+  },
+  "voice": "zh-CN-XiaoxiaoNeural",
+  "hook": "AI公司开始高薪抢电工了。",
+  "cta": "你身边有人在电力行业吗？评论区报个岗位。"
+}

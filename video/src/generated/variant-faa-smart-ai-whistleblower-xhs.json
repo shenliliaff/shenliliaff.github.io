@@ -1,0 +1,29 @@
+{
+  "slug": "faa-smart-ai-whistleblower",
+  "platform": "xhs",
+  "seed": 4198797982,
+  "transitions": [
+    "dissolve",
+    "slide-left",
+    "slide-up",
+    "dip-black",
+    "push-in"
+  ],
+  "statCards": {
+    "2": {
+      "big": "SMART",
+      "label": "被仓促塞进流程的AI工具"
+    },
+    "5": {
+      "big": "180架",
+      "label": "AI改道的航班 · 每架省约10分钟"
+    },
+    "6": {
+      "big": "三天",
+      "label": "铺开后 · 全美地面停飞"
+    }
+  },
+  "voice": "zh-CN-XiaoxiaoNeural",
+  "hook": "常坐飞机的人注意，AI在改你的航线。",
+  "cta": "你上次航班延误多久？评论区报个数。"
+}

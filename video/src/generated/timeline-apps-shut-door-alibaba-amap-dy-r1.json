@@ -1,0 +1,74 @@
+{
+  "title": "155个App\n把AI挡在门外",
+  "date": "12.18",
+  "voice": "zh-CN-YunxiNeural",
+  "fps": 30,
+  "audio": "media/clips-apps-shut-door-alibaba-amap-dy/r1/narration.mp3",
+  "audioDurationSeconds": 44.356,
+  "durationInFrames": 1340,
+  "captions": [
+    {
+      "text": "155个App，把AI挡在门外。",
+      "startMs": 190,
+      "endMs": 2332,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "12月14日，豆包手机助手上午通知，晚上就下线。",
+      "startMs": 2612,
+      "endMs": 7068,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "它靠系统权限直接读屏幕、点屏幕，不跟谁商量。",
+      "startMs": 7208,
+      "endMs": 12013,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "10月一份名单里，155款App说不配合代操作。",
+      "startMs": 12173,
+      "endMs": 17048,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "微信、淘宝、支付宝、美团、小红书，全在上面。",
+      "startMs": 17208,
+      "endMs": 22407,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "四天后阿里出手：千问接入高德，路况、店铺卡片直接给。",
+      "startMs": 22567,
+      "endMs": 28253,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "高德日活超1.7亿，千问公测23天，下载破3000万。",
+      "startMs": 28413,
+      "endMs": 33545,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "可阿里也只开了自家的门，外卖支付还在陆续接入。",
+      "startMs": 33705,
+      "endMs": 37827,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "硬闯屏幕，还是一家家去谈？你站哪边，评论区打1或2。",
+      "startMs": 37987,
+      "endMs": 43958,
+      "timestampMs": null,
+      "confidence": null
+    }
+  ]
+}

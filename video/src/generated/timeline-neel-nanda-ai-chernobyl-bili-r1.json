@@ -1,0 +1,81 @@
+{
+  "title": "谷歌顶尖研究员辞职\n警告AI切尔诺贝利",
+  "date": "12.19",
+  "voice": "zh-CN-XiaoyiNeural",
+  "fps": 30,
+  "audio": "media/clips-neel-nanda-ai-chernobyl-bili/r1/narration.mp3",
+  "audioDurationSeconds": 44.513,
+  "durationInFrames": 1345,
+  "captions": [
+    {
+      "text": "谷歌最懂AI的人辞职，警告AI切尔诺贝利。",
+      "startMs": 190,
+      "endMs": 4053,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "他叫尼尔·南达，DeepMind可解释性负责人。",
+      "startMs": 4183,
+      "endMs": 8260,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "他的工作，是把AI的脑子拆开看它在想什么。",
+      "startMs": 8400,
+      "endMs": 12411,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "最领先的AI公司，也不真懂自己造的东西。",
+      "startMs": 12551,
+      "endMs": 16292,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "他算了笔账：AI一个月的数学发现，抵人类高产十年。",
+      "startMs": 16452,
+      "endMs": 20966,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "从第一代ChatGPT到今天，自动化后只要两周。",
+      "startMs": 21126,
+      "endMs": 25614,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "他去了加州一家给前沿模型做体检的机构。",
+      "startMs": 25794,
+      "endMs": 29293,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "他说，超人级AI要么最好，要么最糟。",
+      "startMs": 29433,
+      "endMs": 33613,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "每次有人走，讨论三天，下一款模型照常发布。",
+      "startMs": 33773,
+      "endMs": 38117,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "你会把工作里哪部分留给AI？评论区聊聊，顺手投币收藏。",
+      "startMs": 38317,
+      "endMs": 44113,
+      "timestampMs": null,
+      "confidence": null
+    }
+  ]
+}

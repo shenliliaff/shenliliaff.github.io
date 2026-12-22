@@ -1,0 +1,25 @@
+{
+  "slug": "openai-voyager-gpt-ada",
+  "platform": "bili",
+  "seed": 2449143066,
+  "transitions": [
+    "dip-black",
+    "dissolve",
+    "slide-left",
+    "push-in",
+    "slide-up"
+  ],
+  "statCards": {
+    "6": {
+      "big": "64位",
+      "label": "从零设计的CPU核 · 仿真启动系统"
+    },
+    "5": {
+      "big": "1亿→2800万",
+      "label": "同等请求的硬件账单 · 美元"
+    }
+  },
+  "voice": "zh-CN-XiaoyiNeural",
+  "hook": "OpenAI把新模型锁进小圈子，AMD能用，你不行。",
+  "cta": "前沿模型该普惠还是先设门槛？投币收藏，评论区聊聊。"
+}

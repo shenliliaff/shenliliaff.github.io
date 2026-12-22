@@ -1,0 +1,25 @@
+{
+  "slug": "neel-nanda-ai-chernobyl",
+  "platform": "dy",
+  "seed": 4083343755,
+  "transitions": [
+    "dip-black",
+    "dissolve",
+    "slide-up",
+    "slide-left",
+    "push-in"
+  ],
+  "statCards": {
+    "4": {
+      "big": "十年",
+      "label": "AI一个月抵人类高产十年"
+    },
+    "5": {
+      "big": "两周",
+      "label": "AI研究自动化后的速度"
+    }
+  },
+  "voice": "zh-CN-YunxiNeural",
+  "hook": "谷歌最懂AI的人，突然辞职了。",
+  "cta": "AI该慢下来还是继续冲？评论区打1或2。"
+}

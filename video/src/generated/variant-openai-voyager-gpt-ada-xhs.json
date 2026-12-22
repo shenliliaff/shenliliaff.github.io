@@ -1,0 +1,21 @@
+{
+  "slug": "openai-voyager-gpt-ada",
+  "platform": "xhs",
+  "seed": 1002424843,
+  "transitions": [
+    "dissolve",
+    "push-in",
+    "slide-up",
+    "dip-black",
+    "slide-left"
+  ],
+  "statCards": {
+    "6": {
+      "big": "64位",
+      "label": "从零设计的CPU核 · 仿真启动系统"
+    }
+  },
+  "voice": "zh-CN-XiaoxiaoNeural",
+  "hook": "好用的新AI，先给名单上的人用。",
+  "cta": "你用过挺省钱的AI工具是哪个？评论区报个名。"
+}

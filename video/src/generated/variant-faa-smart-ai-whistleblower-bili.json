@@ -1,0 +1,25 @@
+{
+  "slug": "faa-smart-ai-whistleblower",
+  "platform": "bili",
+  "seed": 1339013289,
+  "transitions": [
+    "slide-up",
+    "slide-left",
+    "dip-black",
+    "push-in",
+    "dissolve"
+  ],
+  "statCards": {
+    "2": {
+      "big": "SMART",
+      "label": "被仓促塞进流程的AI工具"
+    },
+    "5": {
+      "big": "180架",
+      "label": "AI改道的航班 · 每架省约10分钟"
+    }
+  },
+  "voice": "zh-CN-XiaoyiNeural",
+  "hook": "一套AI空管工具，帮180架航班改了道，却被一线告了状。",
+  "cta": "你敢让AI管你的航线吗？评论区聊聊，顺手投币收藏。"
+}

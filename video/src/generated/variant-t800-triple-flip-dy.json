@@ -1,0 +1,29 @@
+{
+  "slug": "t800-triple-flip",
+  "platform": "dy",
+  "seed": 2225222682,
+  "transitions": [
+    "push-in",
+    "slide-up",
+    "dip-black",
+    "dissolve",
+    "slide-left"
+  ],
+  "statCards": {
+    "7": {
+      "big": "12月16日",
+      "label": "量产版批量下线"
+    },
+    "5": {
+      "big": "18万",
+      "label": "一台 · 够县城一套房首付"
+    },
+    "2": {
+      "big": "1080°",
+      "label": "原地空翻三周 · 落地站住"
+    }
+  },
+  "voice": "zh-CN-YunxiNeural",
+  "hook": "机器人翻完跟头，直接进厂上班了。",
+  "cta": "机器人进厂是帮手还是抢饭碗？打1帮手，打2抢饭碗。"
+}

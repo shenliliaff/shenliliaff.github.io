@@ -1,0 +1,25 @@
+{
+  "slug": "apps-shut-door-alibaba-amap",
+  "platform": "bili",
+  "seed": 55662946,
+  "transitions": [
+    "dissolve",
+    "push-in",
+    "dip-black",
+    "slide-left",
+    "slide-up"
+  ],
+  "statCards": {
+    "6": {
+      "big": "3000万",
+      "label": "千问公测23天下载量"
+    },
+    "3": {
+      "big": "155款",
+      "label": "App明确不配合代操作"
+    }
+  },
+  "voice": "zh-CN-XiaoyiNeural",
+  "hook": "155个App说不，AI助手为什么点不动你的微信？",
+  "cta": "AI代操作该硬闯还是谈接口？评论区聊，顺手投币收藏。"
+}

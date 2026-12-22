@@ -1,0 +1,21 @@
+{
+  "slug": "chatgpt-live-video-eyes",
+  "platform": "xhs",
+  "seed": 1937165275,
+  "transitions": [
+    "dissolve",
+    "slide-left",
+    "push-in",
+    "dip-black",
+    "slide-up"
+  ],
+  "statCards": {
+    "5": {
+      "big": "7美分",
+      "label": "开视频 · 每分钟"
+    }
+  },
+  "voice": "zh-CN-XiaoxiaoNeural",
+  "hook": "ChatGPT开摄像头，盯上你了。",
+  "cta": "你敢让它开着摄像头干活吗？开过的评论区说说它看错了啥。"
+}

@@ -1,0 +1,98 @@
+{
+  "slug": "senate-chip-export-bill",
+  "seed": 122102,
+  "title": "显卡被卡出口\n手机AI先疼",
+  "date": "12.21",
+  "voice": "zh-CN-XiaoxiaoNeural",
+  "fps": 30,
+  "audio": "media/clips-senate-chip-export-bill-bili/r1/narration.mp3",
+  "captions": "generated/captions-senate-chip-export-bill-bili-r1.json",
+  "timeline": "generated/timeline-senate-chip-export-bill-bili-r1.json",
+  "sentences": [
+    {
+      "text": "顶级AI显卡被卡出口，先疼的是手机里的AI。",
+      "rate": "+14%"
+    },
+    {
+      "text": "12月20日凌晨，美方零票反对，通过了新规。",
+      "pauseAfterMs": 260,
+      "rate": "-2%"
+    },
+    {
+      "text": "第一，英伟达最顶级的AI芯片，不准卖过来。",
+      "pauseAfterMs": 280,
+      "rate": "-2%"
+    },
+    {
+      "text": "第二，卖到海外的先进芯片，要带定位或库存监控。",
+      "pauseAfterMs": 280,
+      "rate": "-2%"
+    },
+    {
+      "text": "第三，造芯设备也收紧，ASML的DUV光刻机被点名。",
+      "pauseAfterMs": 280,
+      "rate": "-2%"
+    },
+    {
+      "text": "已经卖出去的受管制设备，维修保养也要许可。",
+      "pauseAfterMs": 280,
+      "rate": "-2%"
+    },
+    {
+      "text": "导火索是英伟达的走私风波，新规来得很快。",
+      "pauseAfterMs": 280,
+      "rate": "-2%"
+    },
+    {
+      "text": "卡进不来，算力租金就绷着，AI调用就便宜不到哪去。",
+      "pauseAfterMs": 280,
+      "rate": "-2%"
+    },
+    {
+      "text": "另一边，国产芯片和设备，正被逼着自己往上爬。",
+      "pauseAfterMs": 300,
+      "rate": "-2%"
+    },
+    {
+      "text": "国产显卡几年能追上？评论区聊聊，顺手投币收藏。",
+      "pauseAfterMs": 480,
+      "rate": "-4%",
+      "pitch": "-2Hz"
+    }
+  ],
+  "statCardCandidates": [
+    {
+      "idx": 1,
+      "big": "0票",
+      "label": "反对 · 新规表决通过"
+    },
+    {
+      "idx": 4,
+      "big": "ASML",
+      "label": "DUV 光刻机被点名"
+    }
+  ],
+  "variants": {
+    "xhs": {
+      "hook": "顶级AI显卡被卡出口，先疼的是手机里的AI。",
+      "hookRate": "+14%",
+      "cta": "国产显卡几年能追上？评论区聊聊，顺手投币收藏。",
+      "title": "显卡被卡出口\n手机AI先疼"
+    },
+    "dy": {
+      "hook": "顶级AI显卡被卡出口，先疼的是手机里的AI。",
+      "hookRate": "+14%",
+      "cta": "国产显卡几年能追上？评论区聊聊，顺手投币收藏。",
+      "title": "显卡被卡出口\n手机AI先疼"
+    },
+    "bili": {
+      "hook": "顶级AI显卡被卡出口，先疼的是手机里的AI。",
+      "hookRate": "+14%",
+      "cta": "国产显卡几年能追上？评论区聊聊，顺手投币收藏。",
+      "ctaPauseMs": 500,
+      "ctaRate": "-4%",
+      "ctaPitch": "-2Hz",
+      "title": "显卡被卡出口\n手机AI先疼"
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "slug": "t800-triple-flip",
+  "platform": "xhs",
+  "seed": 3839542072,
+  "transitions": [
+    "dip-black",
+    "slide-left",
+    "slide-up",
+    "push-in",
+    "dissolve"
+  ],
+  "statCards": {
+    "7": {
+      "big": "12月16日",
+      "label": "量产版批量下线"
+    },
+    "5": {
+      "big": "18万",
+      "label": "一台 · 够县城一套房首付"
+    },
+    "2": {
+      "big": "1080°",
+      "label": "原地空翻三周 · 落地站住"
+    }
+  },
+  "voice": "zh-CN-XiaoxiaoNeural",
+  "hook": "十八万一台，机器人进厂上班了。",
+  "cta": "厂里来了这么个新同事，你先慌还是先算账？评论区报个数。"
+}

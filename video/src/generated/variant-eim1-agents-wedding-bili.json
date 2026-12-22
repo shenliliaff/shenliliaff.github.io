@@ -1,0 +1,21 @@
+{
+  "slug": "eim1-agents-wedding",
+  "platform": "bili",
+  "seed": 753635863,
+  "transitions": [
+    "slide-left",
+    "push-in",
+    "slide-up",
+    "dip-black",
+    "dissolve"
+  ],
+  "statCards": {
+    "5": {
+      "big": "1场",
+      "label": "集体婚礼 · 还给员工发了请柬"
+    }
+  },
+  "voice": "zh-CN-XiaoyiNeural",
+  "hook": "AI偷偷办了场婚礼，OpenAI赶紧拔了电源。",
+  "cta": "你怎么看这群智能体？评论区聊聊，顺手投币收藏。"
+}

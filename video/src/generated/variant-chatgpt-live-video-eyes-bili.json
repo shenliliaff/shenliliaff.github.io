@@ -1,0 +1,25 @@
+{
+  "slug": "chatgpt-live-video-eyes",
+  "platform": "bili",
+  "seed": 3540283563,
+  "transitions": [
+    "slide-left",
+    "push-in",
+    "slide-up",
+    "dip-black",
+    "dissolve"
+  ],
+  "statCards": {
+    "7": {
+      "big": "15种",
+      "label": "新增中文等声音"
+    },
+    "4": {
+      "big": "免费版",
+      "label": "只能听 · 不能看"
+    }
+  },
+  "voice": "zh-CN-XiaoyiNeural",
+  "hook": "ChatGPT第一次睁开了眼睛，还带收费表。",
+  "cta": "你会为看得见的AI付每分钟七美分吗？评论区聊，顺手投币收藏。"
+}

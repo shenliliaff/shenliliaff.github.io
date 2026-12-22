@@ -1,0 +1,105 @@
+{
+  "slug": "ai-energy-jobs",
+  "seed": 122202,
+  "series": "AI夜读:01",
+  "title": "AI高薪\n抢电工",
+  "date": "12.22",
+  "voice": "zh-CN-XiaoxiaoNeural",
+  "fps": 30,
+  "audio": "media/clips-ai-energy-jobs/r1/narration.mp3",
+  "captions": "generated/captions-ai-energy-jobs-r1.json",
+  "timeline": "generated/timeline-ai-energy-jobs-r1.json",
+  "sentences": [
+    {
+      "text": "AI公司开始高薪抢电工了。",
+      "rate": "+26%"
+    },
+    {
+      "text": "48.5万美元年薪，招的是买电的人。",
+      "pauseAfterMs": 280,
+      "rate": "-2%"
+    },
+    {
+      "text": "12月21日报道，七家科技公司都在招。",
+      "pauseAfterMs": 280,
+      "rate": "-2%"
+    },
+    {
+      "text": "岗位有能源交易员、合同谈判、电力工程师。",
+      "pauseAfterMs": 280,
+      "rate": "-2%"
+    },
+    {
+      "text": "甚至要给AI机房专门建配套电厂。",
+      "pauseAfterMs": 300,
+      "rate": "-2%"
+    },
+    {
+      "text": "新数据中心并网，常常要等好几年。",
+      "pauseAfterMs": 280,
+      "rate": "-2%"
+    },
+    {
+      "text": "等不起，就自己发电、买气、算价格波动。",
+      "pauseAfterMs": 280,
+      "rate": "-2%"
+    },
+    {
+      "text": "懂电的人，工资开始追上写代码的人。",
+      "pauseAfterMs": 300,
+      "rate": "-2%"
+    },
+    {
+      "text": "你身边有人在电力行业吗？评论区报个岗位。",
+      "pauseAfterMs": 480,
+      "rate": "-4%",
+      "pitch": "-2Hz"
+    }
+  ],
+  "statCardCandidates": [
+    {
+      "idx": 1,
+      "big": "48.5万美元",
+      "label": "数据中心能源负责人年薪"
+    },
+    {
+      "idx": 2,
+      "big": "7家",
+      "label": "近期密集招聘能源岗位"
+    },
+    {
+      "idx": 5,
+      "big": "好几年",
+      "label": "新数据中心接入电网的等待"
+    }
+  ],
+  "variants": {
+    "xhs": {
+      "hook": "AI公司开始高薪抢电工了。",
+      "hookRate": "+26%",
+      "cta": "你身边有人在电力行业吗？评论区报个岗位。",
+      "ctaPauseMs": 480,
+      "ctaRate": "-4%",
+      "ctaPitch": "-2Hz",
+      "title": "AI高薪\n抢电工"
+    },
+    "dy": {
+      "hook": "AI巨头不抢码农，改抢电工了。",
+      "hookRate": "+28%",
+      "cta": "继续写代码还是去学电力？打1或2。",
+      "ctaPauseMs": 480,
+      "ctaRate": "-4%",
+      "ctaPitch": "-2Hz",
+      "title": "AI巨头\n改抢电工了"
+    },
+    "bili": {
+      "hook": "AI公司为什么突然开始抢懂电的人？",
+      "hookRate": "+14%",
+      "cta": "这波招聘风向你怎么看？评论区聊聊，投币收藏。",
+      "ctaPauseMs": 480,
+      "ctaRate": "-4%",
+      "ctaPitch": "-2Hz",
+      "title": "AI巨头为什么开始抢电力工程师"
+    }
+  }
+}

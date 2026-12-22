@@ -1,0 +1,81 @@
+{
+  "title": "你的航班\n被AI改了道",
+  "date": "12.20",
+  "voice": "zh-CN-YunxiNeural",
+  "fps": 30,
+  "audio": "media/clips-faa-smart-ai-whistleblower-dy/r1/narration.mp3",
+  "audioDurationSeconds": 42.58,
+  "durationInFrames": 1287,
+  "captions": [
+    {
+      "text": "你的航班，可能被AI悄悄改了道。",
+      "startMs": 190,
+      "endMs": 2288,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "12月19日，美国空管员的举报材料见了报。",
+      "startMs": 2568,
+      "endMs": 6236,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "他说，叫SMART的AI工具，是被仓促塞进流程的。",
+      "startMs": 6376,
+      "endMs": 10688,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "今年秋天，它的判断好几次和当地专家对不上。",
+      "startMs": 10828,
+      "endMs": 14747,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "律师说得克制：不否认有用，可乘客风险跟着涨了。",
+      "startMs": 14887,
+      "endMs": 19068,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "官方账本漂亮：180架航班改道，每架省约10分钟。",
+      "startMs": 19228,
+      "endMs": 24006,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "可全国铺开三天后，全美突然停飞，几千航班取消延误。",
+      "startMs": 24146,
+      "endMs": 29153,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "官方说那是例行维护，没证据跟AI有关。",
+      "startMs": 29313,
+      "endMs": 33254,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "建议是机器递的，点头的却是人。",
+      "startMs": 33394,
+      "endMs": 36383,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "让AI替你决定飞机走哪条航路，你敢打1，不敢打2？",
+      "startMs": 36563,
+      "endMs": 42181,
+      "timestampMs": null,
+      "confidence": null
+    }
+  ]
+}

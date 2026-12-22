@@ -1,0 +1,21 @@
+{
+  "slug": "neel-nanda-ai-chernobyl",
+  "platform": "bili",
+  "seed": 2117898766,
+  "transitions": [
+    "push-in",
+    "dip-black",
+    "slide-up",
+    "dissolve",
+    "slide-left"
+  ],
+  "statCards": {
+    "5": {
+      "big": "两周",
+      "label": "AI研究自动化后的速度"
+    }
+  },
+  "voice": "zh-CN-XiaoyiNeural",
+  "hook": "谷歌最懂AI的人辞职，警告AI切尔诺贝利。",
+  "cta": "你会把工作里哪部分留给AI？评论区聊聊，顺手投币收藏。"
+}

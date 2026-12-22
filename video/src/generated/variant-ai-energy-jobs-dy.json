@@ -1,0 +1,21 @@
+{
+  "slug": "ai-energy-jobs",
+  "platform": "dy",
+  "seed": 2575262629,
+  "transitions": [
+    "slide-left",
+    "dip-black",
+    "dissolve",
+    "slide-up",
+    "push-in"
+  ],
+  "statCards": {
+    "1": {
+      "big": "48.5万美元",
+      "label": "数据中心能源负责人年薪"
+    }
+  },
+  "voice": "zh-CN-YunxiNeural",
+  "hook": "AI巨头不抢码农，改抢电工了。",
+  "cta": "继续写代码还是去学电力？打1或2。"
+}

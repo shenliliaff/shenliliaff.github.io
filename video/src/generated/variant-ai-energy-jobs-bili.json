@@ -1,0 +1,25 @@
+{
+  "slug": "ai-energy-jobs",
+  "platform": "bili",
+  "seed": 748507009,
+  "transitions": [
+    "push-in",
+    "slide-up",
+    "dissolve",
+    "slide-left",
+    "dip-black"
+  ],
+  "statCards": {
+    "2": {
+      "big": "7家",
+      "label": "近期密集招聘能源岗位"
+    },
+    "5": {
+      "big": "好几年",
+      "label": "新数据中心接入电网的等待"
+    }
+  },
+  "voice": "zh-CN-XiaoyiNeural",
+  "hook": "AI公司为什么突然开始抢懂电的人？",
+  "cta": "这波招聘风向你怎么看？评论区聊聊，投币收藏。"
+}

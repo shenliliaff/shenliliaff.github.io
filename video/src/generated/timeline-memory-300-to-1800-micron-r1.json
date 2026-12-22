@@ -1,0 +1,81 @@
+{
+  "title": "内存条300变1800\n电脑跟着涨",
+  "date": "12.18",
+  "voice": "zh-CN-XiaoxiaoNeural",
+  "fps": 30,
+  "audio": "media/clips-memory-300-to-1800-micron/r1/narration.mp3",
+  "audioDurationSeconds": 43.912,
+  "durationInFrames": 1327,
+  "captions": [
+    {
+      "text": "内存条涨到一千八，电脑要跟涨。",
+      "startMs": 190,
+      "endMs": 2566,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "上周深圳电脑城，一根16G内存条报价1800块。",
+      "startMs": 2846,
+      "endMs": 8053,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "卖内存的美光，一个季度净赚472亿美元，是去年的九倍。",
+      "startMs": 8193,
+      "endMs": 13925,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "毛利率干到87%，做软件的看了都摇头。",
+      "startMs": 14085,
+      "endMs": 18296,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "为什么涨？AI建数据中心，把最好的产能先搬走了。",
+      "startMs": 18456,
+      "endMs": 23545,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "同样容量，高端内存要吃掉三倍晶圆。",
+      "startMs": 23685,
+      "endMs": 27303,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "剩下的，才轮到我们的电脑和手机。",
+      "startMs": 27443,
+      "endMs": 30446,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "电脑整机同比涨三到四成，游戏本卖到一万七。",
+      "startMs": 30606,
+      "endMs": 35126,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "苹果笔记本也从8499涨到了9999。",
+      "startMs": 35266,
+      "endMs": 40256,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "你会现在咬牙换机，还是再撑一年？",
+      "startMs": 40416,
+      "endMs": 43510,
+      "timestampMs": null,
+      "confidence": null
+    }
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "title": "AI巨头\n改抢电工了",
+  "date": "12.22",
+  "voice": "zh-CN-YunxiNeural",
+  "fps": 30,
+  "audio": "media/clips-ai-energy-jobs-dy/r1/narration.mp3",
+  "audioDurationSeconds": 39.027,
+  "durationInFrames": 1180,
+  "captions": [
+    {
+      "text": "AI巨头不抢码农，改抢电工了。",
+      "startMs": 190,
+      "endMs": 2447,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "48.5万美元年薪，招的是买电的人。",
+      "startMs": 2727,
+      "endMs": 6011,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "12月21日报道，七家科技公司都在招。",
+      "startMs": 6151,
+      "endMs": 9575,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "岗位有能源交易员、合同谈判、电力工程师。",
+      "startMs": 9815,
+      "endMs": 14458,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "甚至要给AI机房专门建配套电厂。",
+      "startMs": 14598,
+      "endMs": 18072,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "新数据中心并网，常常要等好几年。",
+      "startMs": 18312,
+      "endMs": 21438,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "以前买气、管道和价格波动，都是发电企业和贸易商的活。",
+      "startMs": 21578,
+      "endMs": 27145,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "等不起，就自己发电、买气、算价格波动。",
+      "startMs": 27385,
+      "endMs": 31698,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "懂电的人，工资开始追上写代码的人。",
+      "startMs": 31838,
+      "endMs": 34737,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "继续写代码还是去学电力？打1或2。",
+      "startMs": 34897,
+      "endMs": 38620,
+      "timestampMs": null,
+      "confidence": null
+    }
+  ]
+}

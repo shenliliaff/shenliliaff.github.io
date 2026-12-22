@@ -1,0 +1,98 @@
+{
+  "slug": "apps-shut-door-alibaba-amap",
+  "seed": 121902,
+  "title": "155个App\n不让AI进门",
+  "date": "12.18",
+  "voice": "zh-CN-XiaoxiaoNeural",
+  "fps": 30,
+  "audio": "media/clips-apps-shut-door-alibaba-amap/r1/narration.mp3",
+  "captions": "generated/captions-apps-shut-door-alibaba-amap-r1.json",
+  "timeline": "generated/timeline-apps-shut-door-alibaba-amap-r1.json",
+  "sentences": [
+    {
+      "text": "155个App一起说：不让你碰我屏幕。",
+      "rate": "+22%"
+    },
+    {
+      "text": "12月14日，豆包手机助手上午通知，晚上就下线。",
+      "pauseAfterMs": 280,
+      "rate": "-2%"
+    },
+    {
+      "text": "它靠系统权限直接读屏幕、点屏幕，不跟谁商量。",
+      "pauseAfterMs": 300,
+      "rate": "-2%"
+    },
+    {
+      "text": "10月一份名单里，155款App说不配合代操作。",
+      "pauseAfterMs": 300,
+      "rate": "-2%"
+    },
+    {
+      "text": "微信、淘宝、支付宝、美团、小红书，全在上面。",
+      "pauseAfterMs": 300,
+      "rate": "-2%"
+    },
+    {
+      "text": "四天后阿里出手：千问接入高德，路况、店铺卡片直接给。",
+      "pauseAfterMs": 300,
+      "rate": "-2%"
+    },
+    {
+      "text": "高德日活超1.7亿，千问公测23天，下载破3000万。",
+      "pauseAfterMs": 300,
+      "rate": "-2%"
+    },
+    {
+      "text": "可阿里也只开了自家的门，外卖支付还在陆续接入。",
+      "pauseAfterMs": 300,
+      "rate": "-2%"
+    },
+    {
+      "text": "你手机里有几个这类App？评论区报个数。",
+      "pauseAfterMs": 480,
+      "rate": "-4%",
+      "pitch": "-2Hz"
+    }
+  ],
+  "statCardCandidates": [
+    {
+      "idx": 3,
+      "big": "155款",
+      "label": "App明确不配合代操作"
+    },
+    {
+      "idx": 6,
+      "big": "3000万",
+      "label": "千问公测23天下载量"
+    },
+    {
+      "idx": 5,
+      "big": "1.7亿",
+      "label": "高德日活跃用户"
+    }
+  ],
+  "variants": {
+    "xhs": {
+      "hook": "155个App一起说：不让你碰我屏幕。",
+      "hookRate": "+22%",
+      "cta": "你手机里有几个这类App？评论区报个数。",
+      "title": "155个App\n不让AI进门"
+    },
+    "dy": {
+      "hook": "155个App，集体把AI挡在门外。",
+      "hookRate": "+24%",
+      "cta": "硬闯屏幕，还是一家家去谈？你站哪边，评论区打1或2。",
+      "ctaPauseMs": 480,
+      "ctaRate": "-4%",
+      "ctaPitch": "-2Hz",
+      "title": "155个App\n把AI挡在门外"
+    },
+    "bili": {
+      "hook": "155个App说不，AI助手为什么点不动你的微信？",
+      "hookRate": "+16%",
+      "cta": "AI代操作该硬闯还是谈接口？评论区聊，顺手投币收藏。",
+      "title": "155个App的门禁\n阿里先开自家门"
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "slug": "senate-chip-export-bill",
+  "platform": "bili",
+  "seed": 3347816757,
+  "transitions": [
+    "push-in",
+    "dip-black",
+    "slide-left",
+    "slide-up",
+    "dissolve"
+  ],
+  "statCards": {
+    "4": {
+      "big": "ASML",
+      "label": "DUV 光刻机被点名"
+    },
+    "1": {
+      "big": "0票",
+      "label": "反对 · 新规表决通过"
+    }
+  },
+  "voice": "zh-CN-XiaoyiNeural",
+  "hook": "顶级AI显卡被卡出口，先疼的是手机里的AI。",
+  "cta": "国产显卡几年能追上？评论区聊聊，顺手投币收藏。"
+}
