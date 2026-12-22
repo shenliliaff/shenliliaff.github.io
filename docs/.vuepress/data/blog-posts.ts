@@ -13,6 +13,16 @@ export interface BlogPost {
 /** 全部文章，按日期降序（最新在最前） */
 export const blogPosts: BlogPost[] = [
   {
+    title: "Meta 让 AI 替你约饭，却被告偷读加密消息",
+    date: "2026-12-23",
+    url: "/blog/2026-12-23-meta-muse-network-privacy.html",
+  },
+  {
+    title: "黄仁勋写信道歉：我让你们失望了",
+    date: "2026-12-23",
+    url: "/blog/2026-12-23-huang-yearend-apology-letter.html",
+  },
+  {
     title: "AI 数字人「小海」卖惨，30 万条视频被端了",
     date: "2026-12-22",
     url: "/blog/2026-12-22-xiaohai-ai-digital-human.html",
