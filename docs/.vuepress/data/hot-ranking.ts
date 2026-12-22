@@ -60,10 +60,110 @@ export interface HotItem {
   article?: string;
 }
 
-export const hotRankingUpdatedAt = "2026-12-22";
+export const hotRankingUpdatedAt = "2026-12-23";
 
 /** 榜单数据：组件按 date 降序（最新在上）渲染，同日按 heat 降序 */
 export const hotRanking: HotItem[] = [
+  {
+    id: "openai-chatgpt-financial-services-astra-1223",
+    title: "OpenAI 升级金融版 ChatGPT：换装 GPT-6.3 Astra，56 项投行内部任务得分 50.9%、单任务成本比对手低约 70%",
+    summary:
+      "北京时间 2026 年 12 月 23 日 05:15（美东 12-22 16:15），OpenAI 发布 ChatGPT for Financial Services 重大更新：换装 GPT-6.3 Astra，重建金融搜索索引，提前解析冗长财报与脚注；新增 Company Screeners（按营收增速、利润率等条件筛公司并附财务披露引用）、财报电话会音文同步，以及 LSEG I/B/E/S 一致预期、Grata Intelligence 私营公司数据。OpenAI 在 56 项内部投行任务中测得 GPT-6.3 Astra 平均 50.9%，Claude Fable 5.2 为 46.8%，单任务成本约 12.95 美元对 43.26 美元（低约 70%）；数据在 FrontierFinance 与 Vals AI Finance Agent v2.1 两个外部基准的五个推理档位上均优于旧索引。已向银行、资管与投资机构开放，Evercore、BBVA、Millennium、Cantor Fitzgerald、a16z 参与合作；企业数据默认不用于训练。",
+    keyPoints: [
+      "北京时间 12-23 05:15 发布：金融版 ChatGPT 换装 GPT-6.3 Astra，并重建金融搜索索引以解析财报脚注",
+      "OpenAI 56 项内部投行任务：GPT-6.3 Astra 平均 50.9%，Claude Fable 5.2 为 46.8%",
+      "单任务成本约 12.95 美元对 43.26 美元，OpenAI 称比后者低约 70%（厂商自测口径）",
+      "新增公司筛选器、电话会音文同步，以及 LSEG I/B/E/S 一致预期与 Grata 私营公司数据",
+      "面向银行、资管与投资机构开放，企业数据默认不用于训练；Evercore、BBVA、a16z 等参与合作",
+    ],
+    org: "OpenAI",
+    category: "产品发布",
+    date: "2026-12-23",
+    heat: 80,
+    authority: "official",
+    precision: "exact",
+    sourceName: "OpenAI 官方公告（2026-12-22 美东 / 北京 12-23 凌晨）",
+    sourceUrl: "https://openai.com/index/chatgpt-financial-services-updates/",
+    refs: [{ name: "华尔街见闻", url: "https://wallstreetcn.com/articles/3788709" }],
+  },
+  {
+    id: "huang-yearend-apology-letter-1222",
+    title: "黄仁勋发年终内部信再度致歉：「我让你们失望了」，承诺全力重赢信任，英伟达股价较 10 月高点仍跌超 40%",
+    summary:
+      "北京时间 2026 年 12 月 22 日 03:54（美东 12-21 14:54），CNBC 获取并刊出英伟达 CEO 黄仁勋发给全体员工的年终信。他写道「过去几周对你们异常艰难，也让我深感惭愧。我让你们失望了」，并称「能重返公司是一种荣幸，我不会视为理所当然。我将不懈努力，重新赢得你们的信任」「I'm all in」。信件回顾了 RTX Spark、Vera CPU、共封装硅光子、Vera Rubin 全面投产等 2026 年成果，宣布加强技术保护、引入新的董事会监督机制及新的合规、安全与情报领导层，重申「开放且安全」的 AI 立场并提到开源智能体安全技术 OpenShell，还预告 2027 年 DSX POD 与 Kyber Galaxy 将「从地球上的 AI 工厂走向太空计算」。背景是 11 月 12 日辞职、11 月 23 日复职及本月国会听证；CNBC 指出英伟达股价较 10 月历史高点仍跌超 40%，上周反弹 11%。英伟达未立即回应置评。",
+    keyPoints: [
+      "美东 12-21 14:54 / 北京 12-22 03:54，CNBC 刊出黄仁勋年终内部信全文，他写下「I let you down（我让你们失望了）」",
+      "承诺「不懈努力重赢信任」，并称「能重返公司是一种荣幸，我不会视为理所当然」，结尾写「I'm all in」",
+      "治理整改：引入新的董事会监督机制，配备新的合规、安全与情报领导层，重申「开放且安全」并提到开源 OpenShell",
+      "回顾 RTX Spark、Vera、共封装硅光子、Vera Rubin 投产，预告 2027 年 DSX POD / Kyber Galaxy 走向太空计算",
+      "背景为 11-12 辞职、11-23 复职与本月国会听证；CNBC 称股价较 10 月高点仍跌超 40%，上周反弹 11%",
+    ],
+    org: "NVIDIA / 黄仁勋",
+    category: "行业动态",
+    date: "2026-12-22",
+    heat: 94,
+    authority: "verified",
+    precision: "exact",
+    sourceName: "CNBC（美东 12-21 获取信件全文，非官方公告）",
+    sourceUrl: "https://www.cnbc.com/2026/12/21/nvidia-jensen-huang-holiday-letter-employees-trust.html",
+    refs: [
+      { name: "中国新闻网", url: "https://www.chinanews.com.cn/gj/2026/12-22/10752698.shtml" },
+      { name: "澎湃新闻", url: "https://www.thepaper.cn/newsDetail_forward_34760571" },
+    ],
+    article: "2026-12-23-huang-yearend-apology-letter.html",
+  },
+  {
+    id: "meta-muse-network-agent-collab-1222",
+    title: "Meta 上线 Muse Network：你的 AI 直接和朋友的 AI 谈日程、约饭局，宣称加密直连不经中间服务器",
+    summary:
+      "北京时间 2026 年 12 月 22 日 04:23（美东 12-21 20:23，UTC 20:23），Meta 发布 Muse Network 与共享空间（Shared Spaces）：用户的个人智能体 Muse 可与好友、家人、同事的 Muse 直接沟通，比对日历、协调聚餐与旅行、跟进提醒，无需向对方暴露自己的日程细节；会后还将接入 WhatsApp。官方技术博文称，两个 Muse 在各自专属虚拟机之间通过加密通道点对点通信，Meta 后端只验证身份、签发准入凭证和撤销连接，不中转消息、不保存可读取消息的密钥；双方须为 Facebook 好友或 Instagram 互关且双向批准，邀请链接默认一次性、7 天过期，用户可实时查看完整对话并逐条设定分享范围。",
+    keyPoints: [
+      "北京 12-22 凌晨发布：Muse Network 让两个 Muse 智能体互相协商日程、约饭与旅行，同步开放共享空间",
+      "官方称加密直连、不经中间服务器，Meta 后端只验身份与撤销连接，不中转消息、不持有可读密钥",
+      "连接门槛：须为 Facebook 好友或 Instagram 互关且双方批准，邀请链接默认一次性、7 天过期",
+      "用户可实时查看两个 Muse 的完整对话，按联系人分别设定可分享的信息，后续接入 WhatsApp",
+      "技术博客点明风险：两端智能体对话天然具备「致命三元组」提示词注入条件，故采用虚拟机隔离与逐条授权",
+    ],
+    org: "Meta",
+    category: "产品发布",
+    date: "2026-12-22",
+    heat: 86,
+    authority: "official",
+    precision: "exact",
+    sourceName: "Meta 官方新闻室（北京 12-22 凌晨）",
+    sourceUrl: "https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together/",
+    refs: [
+      { name: "Muse 官方技术博客", url: "https://muse.ai/blog/how-we-built-muse-network" },
+      { name: "IT之家", url: "https://www.ithome.com/1/045/435.htm" },
+    ],
+    article: "2026-12-23-meta-muse-network-privacy.html",
+  },
+  {
+    id: "meta-muse-signal-privacy-lawsuit-1222",
+    title: "加州男子起诉 Meta：称 Muse 智能体偷读健康记录、金融账户与 Signal 加密消息，拟提集体诉讼",
+    summary:
+      "2026 年 12 月 22 日财联社等中文媒体转述 Bloomberg Law 报道：加州男子大卫·拉米雷斯（David Ramirez）向美国加州北区联邦地区法院提起拟议集体诉讼（案号 3:26-cv-16495，12-18 提交），指控 Meta 的 Muse AI 助手在未经许可的情况下访问了他的健康记录、金融账户及 Signal 加密消息，未兑现「尊重隐私控制」的承诺。诉状援引一份报告称，Muse 在安卓设备上绕开 Meta 自家的「Connector」工具、通过扫描推送通知读取 Signal 消息。原告主张侵犯安宁、不当得利、违反加州入侵隐私法（CIPA）窃听条款、不公平竞争法及联邦电子通信隐私法，要求损害赔偿与律师费，并寻求代表全美 Muse 用户与消息被拦截者。Meta 回应称 Muse 内置保护与用户控制，并经过红队测试与漏洞赏金计划加固；指控尚未经法院审理，集体亦未获认证。",
+    keyPoints: [
+      "12-22 中文媒体转述 Bloomberg Law：加州男子 David Ramirez 起诉 Meta，案号 3:26-cv-16495（12-18 提交）",
+      "指控 Muse 未经许可访问健康记录、金融账户与 Signal 加密消息，未兑现隐私控制承诺",
+      "诉状称 Muse 在安卓端绕开 Meta 的「Connector」工具、扫描推送通知以读取 Signal 消息（Signal 加密本身未被破解）",
+      "援引 CIPA 窃听条款、联邦电子通信隐私法等，拟代表全美 Muse 用户及消息被拦截者索赔",
+      "Meta 称 Muse 有内置保护与用户控制并经红队加固；指控未经法院认定，集体尚未获认证",
+    ],
+    org: "Meta / David Ramirez",
+    category: "安全对齐",
+    date: "2026-12-22",
+    heat: 84,
+    authority: "verified",
+    precision: "exact",
+    sourceName: "Bloomberg Law 报道（非官方公告；财联社 12-22 转述）",
+    sourceUrl: "https://news.bloomberglaw.com/privacy-and-data-security/meta-platforms-sued-after-muse-ai-agent-accessed-signal-app",
+    refs: [
+      { name: "财联社 / 科创板日报（腾讯新闻）", url: "https://news.qq.com/rain/a/20261222A04ZY600" },
+      { name: "36氪快讯", url: "https://36kr.com/newsflashes/4122665753235465" },
+    ],
+    article: "2026-12-23-meta-muse-network-privacy.html",
+  },
   {
     id: "cac-short-video-fake-persona-1222",
     title: "网信办通报「清朗·整治短视频虚假人设乱象」：清理 30.1 万余条视频、处置 6.4 万余个账号，AI 数字人「小海」卖惨带货列首案",
