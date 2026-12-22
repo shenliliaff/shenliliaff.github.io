@@ -13,6 +13,11 @@ export interface BlogPost {
 /** 全部文章，按日期降序（最新在最前） */
 export const blogPosts: BlogPost[] = [
   {
+    title: "AI 数字人「小海」卖惨，30 万条视频被端了",
+    date: "2026-12-22",
+    url: "/blog/2026-12-22-xiaohai-ai-digital-human.html",
+  },
+  {
     title: "AI 巨头开 48.5 万美元年薪，抢电力工程师",
     date: "2026-12-22",
     url: "/blog/2026-12-22-ai-energy-jobs.html",
