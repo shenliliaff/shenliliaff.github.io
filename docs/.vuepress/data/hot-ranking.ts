@@ -60,10 +60,110 @@ export interface HotItem {
   article?: string;
 }
 
-export const hotRankingUpdatedAt = "2026-12-23";
+export const hotRankingUpdatedAt = "2026-12-24";
 
 /** 榜单数据：组件按 date 降序（最新在上）渲染，同日按 heat 降序 */
 export const hotRanking: HotItem[] = [
+  {
+    id: "tesla-cybercab-first-private-delivery-1223",
+    title: "特斯拉首次把没方向盘、没踏板的 Cybercab 卖给个人：售价 29990 美元，每月再交 299 美元才能开，NHTSA 调查未结",
+    summary:
+      "美国当地时间 2026 年 12 月 23 日，马斯克在 X 上宣布「首辆 Cybercab 交付外部客户」，并转发奥斯汀特斯拉车主俱乐部主席 Matt Holm 的视频：一辆金色双座 Cybercab 自己开到他家门前，他在餐桌上签完交付文件后用 App 召回车辆。该车无方向盘、无刹车踏板、无外后视镜，2024 年亮相、2026 年 9 月起在奥斯汀商业运营，此前全部归属特斯拉自营车队。受邀买家需付 29990 美元（约 20.1 万元人民币）购车，另付每月 299 美元（约 2007 元）自动驾驶订阅费，不订阅车辆就无法行驶；仅限奥斯汀、达拉斯、迈阿密部分获批区域，不得接入 Robotaxi 网络接单，特斯拉还保留按公允市场价值回购的权利。美国国家公路交通安全管理局（NHTSA）9 月 3 日启动调查，核查其在缺少方向盘、刹车踏板与后视镜情况下的合规认证依据，涉及约 1000 辆车；截至 12 月 23 日尚未公布结论，也未认定违规。",
+    keyPoints: [
+      "12-23 马斯克在 X 宣布首辆 Cybercab 交付外部客户，车主为奥斯汀特斯拉车主俱乐部主席 Matt Holm",
+      "车自己开到车主门前交付；无方向盘、无踏板、无后视镜，双座纯电，2026 年 9 月起在奥斯汀商业运营",
+      "售价 29990 美元（约 20.1 万元），另需每月 299 美元（约 2007 元）订阅费，不订阅就开不了",
+      "仅限奥斯汀、达拉斯、迈阿密部分区域，禁止接单赚钱，特斯拉保留按公允市价回购权",
+      "NHTSA 9 月启动合规调查、涉及约 1000 辆车，截至 12-23 未出结论，也未认定违规",
+    ],
+    org: "特斯拉（Tesla）",
+    category: "行业动态",
+    date: "2026-12-23",
+    heat: 94,
+    authority: "verified",
+    precision: "exact",
+    sourceName: "路透社报道（经《海峡时报》转载，非官方公告）",
+    sourceUrl: "https://www.straitstimes.com/world/united-states/tesla-delivers-first-cybercab-to-private-customer-amid-us-scrutiny",
+    refs: [
+      { name: "财联社（12-24，含 NHTSA 调查与订阅细节）", url: "https://www.cls.cn/detail/2571039" },
+      { name: "IT之家（12-24，含交付流程与虚拟摇杆细节）", url: "https://www.ithome.com/1/046/610.htm" },
+      { name: "中新经纬（12-24）", url: "https://m.chinanews.com/wap/detail/chs/zw/jw701797.shtml" },
+    ],
+    article: "2026-12-24-tesla-cybercab-private-delivery.html",
+  },
+  {
+    id: "cover-notion-ai-fireworks-leak-784-1223",
+    title: "hololive 运营方 COVER 披露：784 条个人信息可能因 Notion AI 外包商 Fireworks AI 遭入侵而泄露",
+    summary:
+      "2026 年 12 月 23 日，hololive 母公司 COVER 发布官方公告，称员工在 Notion AI 中处理的内容可能因 Notion 委托的 Fireworks AI 环境遭第三方未授权访问而外泄。涉及 2026 年 10 月 5 日至 24 日业务中处理的文本，合计 784 条个人信息：772 条涉及公司关系者与交易方，12 条涉及客户，可能包括姓名、邮箱、公司及所属、正文内容。COVER 解释，泄露的不是按字段整理的名单而是日常工作文本，需由少数授权人员逐条与内部记录比对才能确定涉及谁，因此公告延迟；已向日本个人信息保护委员会报告，并自 12 月 23 日起向能确认联系方式的人逐一发邮件。Notion 此前（11 月）披露 Fireworks AI 事件影响不到 1% 工作区，主要涉及 Insights 功能的 AI 聊天记录，已于 11 月 3 日断连、11 月 4 日删除数据。COVER 称目前未收到二次受害报告，也未发现关联服务遭未授权访问。",
+    keyPoints: [
+      "12-23 COVER 官方公告：Notion AI 处理外包商 Fireworks AI 环境遭入侵，可能波及 784 条个人信息",
+      "其中 772 条为公司关系者与交易方、12 条为客户；涉及 10 月 5 日至 24 日业务文本，含姓名、邮箱、所属与正文",
+      "不是结构化名册而是工作正文，需少数人逐条比对内部记录，导致通知与公告延迟，公司致歉",
+      "已报告日本个人信息保护委员会，12-23 起逐个发邮件；暂未发现二次受害或关联服务被入侵",
+      "Notion 称事件影响不到 1% 工作区、限于 Insights 功能，11-03 断连、11-04 删除 Fireworks 侧数据",
+    ],
+    org: "COVER 株式会社 / Notion",
+    category: "安全对齐",
+    date: "2026-12-23",
+    heat: 88,
+    authority: "official",
+    precision: "exact",
+    sourceName: "COVER 官方公告《当社が利用するサービスの委託先への不正アクセスによる情報漏えいの可能性について》（2026-12-23）",
+    sourceUrl: "https://cover-corp.com/news/detail/c2026122301",
+    refs: [
+      { name: "Notion 官方安全通告（Fireworks AI 事件）", url: "https://www.notion.com/security/advisories/security-incident-involving-a-third-party-ai-vendor" },
+      { name: "GameBusiness.jp（12-23 21:15）", url: "https://img.gamebusiness.jp/" },
+    ],
+  },
+  {
+    id: "kimi-quota-weekly-limit-removed-1223",
+    title: "Kimi 取消老订阅套餐周额度限制，承认「考虑不周」，给全体会员重置一周额度（回退月额度 25%）",
+    summary:
+      "2026 年 12 月 23 日，月之暗面在 Kimi 官微及官方帮助中心发布《关于套餐额度调整的说明》：取消 Andante、Moderato、Allegretto、Allegro 等老套餐的周频限，官方承认「对老套餐的周额度设计考虑不周」，将老用户规则向新套餐（Go/Plus/Pro/Max/Ultra，49–1399 元/月）对齐；同期为所有新老订阅用户统一重置一周额度，按回退当期月额度的 25% 计算，已用不足 25% 的直接归零，无需手动领取。调整发生在首款 Flash 模型 K3.2 Flash（12-22 发布，100 万 token 上下文、输入 2 元/输出 8 元每百万 token）上线次日。官方说明，新老套餐仍保留滚动 5 小时频率窗口与月度共享额度池，下一步是逐步增加新用户额度而非削减老用户额度，老套餐无需强制迁移。",
+    keyPoints: [
+      "12-23 月之暗面宣布取消老订阅套餐周额度限制，官方承认此前「对老套餐的周额度设计考虑不周」",
+      "全体新老订阅用户统一重置一周额度：回退当期月额度的 25%，已用不足 25% 的直接归零",
+      "调整紧跟 12-22 首款 Flash 模型 K3.2 Flash 上线；该模型 100 万 token 上下文，输入 2 元/输出 8 元每百万 token",
+      "滚动 5 小时频限与月度共享额度池仍在；老套餐不强制迁移，档位名与自动续费不变",
+      "官方承诺长期向统一方向调整，靠逐步增加新用户额度而非削减老用户额度",
+    ],
+    org: "月之暗面（Moonshot AI）",
+    category: "产品发布",
+    date: "2026-12-23",
+    heat: 84,
+    authority: "official",
+    precision: "section",
+    sourceName: "Kimi 官方帮助中心·会员权益（12-23 更新，周频率窗口已改为「无」；含官微公告补充说明）",
+    sourceUrl: "https://www.kimi.com/help/kimi-code/benefits",
+    refs: [
+      { name: "IT之家（12-23，援引《关于套餐额度调整的说明》）", url: "https://m.ithome.com/html/1046596.htm" },
+      { name: "凤凰网科技（12-23 15:11，援引月之暗面官微）", url: "https://tech.ifeng.com/c/8z5gZSdvAsW" },
+    ],
+    article: "2026-12-24-kimi-weekly-quota-removed.html",
+  },
+  {
+    id: "openai-animating-worlds-gpt-ada-1223",
+    title: "OpenAI 发布「Animating worlds」：Voyager 首款模型 GPT-Ada 用代码搭出可逐项编辑的 3D 动画世界",
+    summary:
+      "当地时间 2026 年 12 月 23 日，OpenAI 发布 Animating worlds 技术预览，展示 GPT-Ada 如何写代码并操作专业 3D 工具，生成角色、环境与镜头运动各自独立可编辑的动画场景，而非直接输出不可改的视频成片。示例包括：在 900 万个网格单元上模拟水下水流与气泡、以 0.14 毫米分辨率模拟雨滴脱离叶片时的重力与表面张力、计算超过 1200 万条模拟光路渲染木星云层闪电；恐龙主题场景通过 11 条对话指令反复改灯光、天气、造型，艺术家也可直接手工接管。模型还能按画面动作时序生成音效。GPT-Ada 仍只通过邀请制 OpenAI Voyager 向精选企业与研究机构开放，未公布价格与公开发布日期。",
+    keyPoints: [
+      "12-23 OpenAI 发布 Animating worlds：GPT-Ada 用代码和专业 3D 工具搭出可独立编辑的动画场景",
+      "水下水流模拟 900 万个网格单元；雨滴脱离叶片模拟分辨率 0.14 毫米；木星云层闪电计算超 1200 万条光路",
+      "恐龙场景用 11 条文字指令逐次改灯光、天气、角色造型，艺术家也能手工接管任一元素",
+      "可按画面动作时序生成音效，并将同一 3D 世界改编为可玩游戏",
+      "GPT-Ada 仅限邀请制 Voyager 计划，未公布价格与公开发布日期",
+    ],
+    org: "OpenAI",
+    category: "产品发布",
+    date: "2026-12-23",
+    heat: 82,
+    authority: "official",
+    precision: "exact",
+    sourceName: "OpenAI 官方文章《Animating worlds》（2026-12-23，见官方 Research 索引）",
+    sourceUrl: "https://openai.com/index/animating-worlds/",
+    refs: [{ name: "财联社（12-24）", url: "https://www.cls.cn/detail/2571033" }],
+  },
   {
     id: "cnnic-58th-report-1223",
     title: "CNNIC 第58次报告：生成式 AI 用户 7.11 亿、普及率 50.6% 首次过半，1.91 亿人让 AI 当「数字买手」",
