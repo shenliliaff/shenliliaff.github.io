@@ -20,7 +20,7 @@
 - 站点：https://ai.upcloudtech.cn 。仓库：https://github.com/shenliliaff/shenliliaff.github.io 。线上内容未在此次迁移中验证。
 - 技术栈：VuePress 2、vuepress-theme-hope、Vue 3；包名 fengskb。实际版本读取 package.json 和锁文件。
 - 本机工作目录 C:/Code/shenliliaff.github.io；执行前确认目录和仓库身份。不使用旧用户 anfeng 下的路径或临时克隆。
-- 博客位于 docs/blog，热点数据位于 docs/.vuepress/data/hot-ranking.ts，读书原稿位于 docs/reading，公开引流课程位于 docs/course（线上仅公开各合集前 3 讲免费课，第 4 讲起如 `04-*.md` 由 `.gitignore` 排除，仅留本地）。
+- 博客位于 docs/blog，热点数据位于 docs/.vuepress/data/hot-ranking.ts，读书原稿位于 docs/reading；课程已整体迁出公开站点，docs/course 由 `.gitignore` 忽略并独立推送到私有仓库 AICourse，不再公开展示。
 - 历史架构：页面 GitHub Pages；评论 Vercel + Supabase；音乐外链展示。关于头像、登录和音乐播放的历史结论须结合代码或实际行为复核，不擅自修复。
 - 公众号仍由用户通过已有同步方式半自动处理；不读取浏览器 cookie、操作登录账户或自动发布公众号。
 
