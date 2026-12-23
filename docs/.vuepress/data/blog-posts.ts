@@ -13,6 +13,16 @@ export interface BlogPost {
 /** 全部文章，按日期降序（最新在最前） */
 export const blogPosts: BlogPost[] = [
   {
+    title: "Kimi 认错：老会员不用再等 7 天了",
+    date: "2026-12-24",
+    url: "/blog/2026-12-24-kimi-weekly-quota-removed.html",
+  },
+  {
+    title: "特斯拉把没方向盘的车卖了，每月另收 2000 块",
+    date: "2026-12-24",
+    url: "/blog/2026-12-24-tesla-cybercab-private-delivery.html",
+  },
+  {
     title: "1.91 亿人，已经把挑东西交给 AI 了",
     date: "2026-12-23",
     url: "/blog/2026-12-23-ai-digital-shopper.html",
