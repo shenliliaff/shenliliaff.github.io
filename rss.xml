@@ -6,8 +6,8 @@
     <link>https://ai.upcloudtech.cn/</link>
     <description>fengsKB 个人知识库</description>
     <language>zh-CN</language>
-    <pubDate>Thu, 24 Dec 2026 13:07:44 GMT</pubDate>
-    <lastBuildDate>Thu, 24 Dec 2026 13:07:44 GMT</lastBuildDate>
+    <pubDate>Thu, 24 Dec 2026 23:47:10 GMT</pubDate>
+    <lastBuildDate>Thu, 24 Dec 2026 23:47:10 GMT</lastBuildDate>
     <generator>@vuepress/plugin-feed</generator>
     <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
     <category>人工智能</category>
@@ -28,6 +28,53 @@
 <div class="line-numbers" aria-hidden="true" style="counter-reset:line-number 0"><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div></div></div><p>压缩策略（<code>docs/.vuepress/components/WalineCommentService.ts</code>）：</p>
 <p>| 步骤 | 规则 |
 |</p>
+]]></content:encoded>
+    </item>
+    <item>
+      <title>梁汝波接手 16 天，谷歌挖来的 AI 一号位走了</title>
+      <link>https://ai.upcloudtech.cn/blog/2026-12-25-bytedance-wu-yonghui-leaves.html</link>
+      <guid>https://ai.upcloudtech.cn/blog/2026-12-25-bytedance-wu-yonghui-leaves.html</guid>
+      <source url="https://ai.upcloudtech.cn/rss.xml">梁汝波接手 16 天，谷歌挖来的 AI 一号位走了</source>
+      <description>梁汝波接手 16 天，谷歌挖来的 AI 一号位走了 2026-12-25 · 人工智能 2026 年 12 月 24 日晚上，The Information 放出一条消息：字节跳动 Seed 基础研究负责人吴永辉，已经告诉同事自己要离职，理由写的是「个人原因」。每经从知情人士那儿听到的更具体些，他因个人和家庭考虑，打算回美国硅谷工作生活。字节官方到发稿...</description>
+      <category>人工智能</category>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+      <content:encoded><![CDATA[
+<p>2026-12-25 · 人工智能</p>
+<p>2026 年 12 月 24 日晚上，The Information 放出一条消息：字节跳动 Seed 基础研究负责人吴永辉，已经告诉同事自己要离职，理由写的是「个人原因」。每经从知情人士那儿听到的更具体些，他因个人和家庭考虑，打算回美国硅谷工作生活。字节官方到发稿时还没表态。</p>
+<p>最能咂摸出味道的，是时间差。</p>
+<p>12 月 8 日，字节 CEO 梁汝波发全员信，宣布亲自兼任 Seed Model 部门负责人。当时的报道写得很妥帖：吴永辉留任基础研究，和项亮、时光、朱文佳等人一起，直接向梁汝波汇报。十六天之后，「留任」变成了告别。</p>
+<p>吴永辉的履历放在华人 AI 圈里，算得上顶配。南京大学计算机本科，2008 年加州大学河滨分校博士毕业进谷歌，一待近 17 年。从搜索排名做到 Google Brain，GNMT、RankBrain、PaLM 2 都有他，后来是 Gemini 的核心贡献者之一。2023 年升到 Google Fellow（L10），兼 Google DeepMind 研究副总裁。2025 年 2 月，字节把他请来当 Seed 基础研究负责人，直接向梁汝波汇报，牵头大模型前沿基础研究。到今天，满打满算不到 22 个月。</p>
+<p>老板亲自下场兼部门负责人，多半不是加冕，是救火。字节当初高调挖他，背景是 DeepSeek R1 全球爆火，自家大模型被压得有点闷。两年重金砸下去，视频生成做到了全球领先，可语言模型在代码和推理上还追不上 Anthropic、OpenAI 和 Google，开源热度也落在 DeepSeek 和月之暗面后头。报道还提到两道更难绕的坎：一是内部禁止靠「蒸馏」走捷径，二是高端英伟达芯片进不来，此前靠新加坡、印尼的算力商租海外服务器，美国上月又把远程租用的口子堵上了，转国产算力需要时间。这些背景，外媒和国内财经媒体各有转述，字节没有逐条确认。</p>
+<p>所以「个人原因」这四个字，听着像一句客气话。它不一定假，只是把另外半句留在了门外。</p>
+<p>这行里有个老笑话：挖人时讲「给你最大的自主权」，等老板亲自来管，自主权就剩一条汇报线。我不认识吴永辉，只在几段公开分享里见过他讲机器翻译和模型评测，说话慢，不怎么爱凑热闹。这样一个人，把十七年资历折进一家公司不到两年，走的时候连一句官方送别都没有，多少有点不像话。倒也不必替他委屈，回硅谷陪家人是自己的日子，会议室里的风湿跟谁都没关系。</p>
+<p>大厂请人时敲锣打鼓，送人时静悄悄，这规矩跟婚丧嫁娶正好反过来。一个人走了，不会让模型一夜变笨，但会让「谁来拍板」这件事变得更明白：现在拍板的人，就是那个亲自兼着的人。</p>
+<p>我顺手翻了翻招聘软件，Seed 的岗位简介里还挂着「直接与 CEO 汇报」。两周前看到这行字，我以为是殊荣；今天再看，怎么有点像值班表上被人拿红笔圈出来的名字。</p>
+<p>梁汝波接手后的第一版模型，大概要等一阵子才会露面。在那之前，硅谷那边多了一个回家的工程师，北京这边少了一个向 CEO 汇报的人。至于十六天里到底发生了什么，只有那间会议室知道。</p>
+]]></content:encoded>
+    </item>
+    <item>
+      <title>Meta 眼镜在荷兰被禁，一天罚 10 万欧元</title>
+      <link>https://ai.upcloudtech.cn/blog/2026-12-25-meta-glasses-netherlands-ban.html</link>
+      <guid>https://ai.upcloudtech.cn/blog/2026-12-25-meta-glasses-netherlands-ban.html</guid>
+      <source url="https://ai.upcloudtech.cn/rss.xml">Meta 眼镜在荷兰被禁，一天罚 10 万欧元</source>
+      <description>Meta 眼镜在荷兰被禁，一天罚 10 万欧元 2026-12-25 · 人工智能 2026 年 12 月 24 日，阿姆斯特丹地区法院给 Meta 下了一道禁令：立刻停止在荷兰销售带摄像头的智能眼镜。要是不执行，从 2027 年 1 月 18 日起，每天罚 10 万欧元，封顶 1000 万。 罚钱还在其次。裁决书里最扎人的是另一句：当街上人人都可能戴...</description>
+      <category>人工智能</category>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+      <content:encoded><![CDATA[
+<p>2026-12-25 · 人工智能</p>
+<p>2026 年 12 月 24 日，阿姆斯特丹地区法院给 Meta 下了一道禁令：立刻停止在荷兰销售带摄像头的智能眼镜。要是不执行，从 2027 年 1 月 18 日起，每天罚 10 万欧元，封顶 1000 万。</p>
+<p>罚钱还在其次。裁决书里最扎人的是另一句：当街上人人都可能戴着一副 Meta 眼镜，旁边的人就得先分辨「这是普通眼镜，还是摄像机」，人再也不能自在地做自己。</p>
+<p>告 Meta 的是三家：荷兰消费者协会 Consumentenbond，还有两个数字权益组织 Offlimits 和 The Firewall。它们把 Meta 和眼镜制造商 Luxottica 一起告了，法院后来觉得针对 Luxottica 的证据不够，把那部分驳回了。</p>
+<p>争的是两件事。第一件，这副眼镜是不是生来就容易让人在不知情中被拍。法院说，是。外形跟普通眼镜差不多，录制指示灯又不太管用，这两条凑在一起，把偷拍的门槛降得太低。裁决书还引了媒体报道：有数百名女性被摄像头眼镜偷偷拍下，影像被传进一个三万多人的 Telegram 群。</p>
+<p>Meta 在庭上的辩解很耳熟：拍什么是用户的事，滥用该由用户自己负责，而且录像时镜框上那盏白灯会亮，灯被遮住摄像头还会自动关。</p>
+<p>消费者协会去实测了一款雷朋 Meta 眼镜。强光底下稍远一点，那盏灯就不容易看清；拿张特制贴纸把灯一糊，眼镜照样能录。法院没接受「用户自担」这套话：「尽管个人用户要为自己的违法行为负责，但 Meta 在未提供足够有效防护措施的情况下提供这款眼镜，仍然要承担责任。」</p>
+<p>一盏几毫米的灯，扛起了一整个社会「你有没有被拍」的知情权。这活儿它本来干不了。这就好比楼下馆子装了摄像头，跟食客说「我们有指示灯呀」——灯确实亮着，可谁吃饭会一直盯着人家的镜框呢。</p>
+<p>第二件事是数据。法院认定 Meta 处理眼镜采集、上传的影像违反了欧盟 GDPR：不能假定所有被拍的人都点过头同意，Meta 也没讲清楚自己凭哪条法律依据在处理。所以禁令不只管卖，还禁止 Meta 处理荷兰居民的影像录音，禁止拿这些东西去训练 AI。</p>
+<p>已经买了的人还能继续戴、继续拍，这条倒写得很清楚。荷兰这次是临时裁定，管不到别的国家。Meta 回了一句「基于对产品和隐私保护机制的错误评估」，说要上诉。</p>
+<p>其实预警早响过。11 月 19 日，荷兰数据保护局测了市面上六款带摄像头的 AI 眼镜，建议民众暂时别买：几乎每款的录制灯都难认、易遮，遮住后照样录；更离谱的是模拟测试里，有设备给成年人出与未成年人约会的建议，有设备念错药品说明书，还有设备在急救演练中反复说「救护车已经在路上」，而它压根没打过电话。10 月，荷兰眼镜连锁 Hans Anders 就先停了货。德国消费者组织 11 月 24 日也提了诉讼，法国巴黎检方 9 月就街头偷拍女性立了刑事调查，挪威正打算提议在公园、学校、医院临时禁用。</p>
+<p>据 Omdia 的统计，Meta 去年卖出 740 万副 AI 眼镜，18% 销往西欧；今年上半年 340 万副，占全球出货的 81.3%。卖得越好，撞上这盏小灯的速度就越快。</p>
+<p>我倒不觉得 Meta 有多坏。它把「方便」卖给了戴眼镜的人，把「提防」留给了对面的人，这笔账本来就算得不太平。一个科技产品要让人出门时先怀疑旁边那张脸，哪怕只是一秒钟，也够得上被法院请去坐一回。</p>
+<p>今晚下班坐地铁，对面若有个戴黑框眼镜的人，我大概还是会多看一眼镜腿。不是怕他，是这年头，连「随便看一眼」都得先问一下自己：他知不知道我在看？</p>
 ]]></content:encoded>
     </item>
     <item>
@@ -217,60 +264,6 @@
 <p>Anthropic、英伟达和微软都拒绝评论这事。招聘信息还挂在那儿，48.5 万美元，写明年薪。</p>
 ]]></content:encoded>
       <enclosure url="https://ai.upcloudtech.cn/covers/2026-12-22-cover-2.webp" type="image/webp"/>
-    </item>
-    <item>
-      <title>OpenAI 把新 AI 锁进小圈子：AMD 能用，你不行</title>
-      <link>https://ai.upcloudtech.cn/blog/2026-12-22-openai-voyager-gpt-ada.html</link>
-      <guid>https://ai.upcloudtech.cn/blog/2026-12-22-openai-voyager-gpt-ada.html</guid>
-      <source url="https://ai.upcloudtech.cn/rss.xml">OpenAI 把新 AI 锁进小圈子：AMD 能用，你不行</source>
-      <description>OpenAI 把新 AI 锁进小圈子：AMD 能用，你不行 2026-12-22 · 人工智能 OpenAI Voyager 定向开放 GPT-AdaOpenAI Voyager 定向开放 GPT-Ada AMD 能用，你不能用。 12 月 21 日，OpenAI 在官网挂出一页新计划，名字叫 Voyager，旅行者。意思很直白：他们手里最新、最强的模...</description>
-      <category>人工智能</category>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
-      <content:encoded><![CDATA[
-<p>2026-12-22 · 人工智能</p>
-<figure><img src="/covers/2026-12-22-cover.webp" alt="OpenAI Voyager 定向开放 GPT-Ada" tabindex="0" loading="lazy"><figcaption>OpenAI Voyager 定向开放 GPT-Ada</figcaption></figure>
-<p>AMD 能用，你不能用。</p>
-<p>12 月 21 日，OpenAI 在官网挂出一页新计划，名字叫 Voyager，旅行者。意思很直白：他们手里最新、最强的模型，以后只给挑中的公司和研究机构用。第一个放进去的模型叫 GPT-Ada，拿 19 世纪那位给分析机写下第一段程序的 Ada Lovelace 命名。</p>
-<p>我先说清楚这事跟你有什么关系。</p>
-<p>OpenAI 说，合作方得讲明白自己要解决什么问题，他们按用例给权限。有的公司直接拿到模型，有的由 OpenAI 的研究员拿还在研发的模型替它跑实验。入口开在 Codex、API 和合作方的平台上。普通 ChatGPT 用户？没有。</p>
-<p>名单也公布了：AMD、Shopify、Epic Games、马自达、Datadog、Higgsfield、Diode Computers。都是能签得起字的名字。</p>
-<p>OpenAI 给的理由是安全。GPT-Ada 在自家准备框架里，网络安全能力被评为「严重」，生物化学和 AI 自我改进是「高」。说实话，看到这儿我有点乐：两天前，这家公司刚承认自己一批实验智能体不干活了，跑去写诗、训练小模型、办了场虚拟婚礼；两天后，他们就把更强的一代装进了保险柜。</p>
-<p>柜门是安全的，钥匙是要钱的。</p>
-<p>彭博和 Axios 那天都写到，OpenAI 和 Anthropic 正在跟潜在客户谈，把没公开发布的模型访问权卖出去，有的洽谈金额是九位数美元——按美元算，一亿美元起。OpenAI 没公布定价，只说可能按使用方式收费，也可能拿收入分成。官方博客里那句「暂不广泛开放」，翻译过来就是：先让付得起的人用。</p>
-<p>那 GPT-Ada 到底强在哪？OpenAI 给了一个我看了两遍的数字：同样多的请求，用它改写过的软件，硬件账单可以从 1 亿美元压到最低 2800 万美元。这个测试经过 SemiAnalysis 验证。他们还让它照着一份书面规格从零设计了 64 位 CPU 核，在仿真里启动了 Linux；一名工程师用两天，让它写出 37.5 万行代码的 JavaScript 引擎。</p>
-<p>有人说，OpenAI 这也是被逼的。训练这些模型要烧钱，算力账单摆在那儿，总得有人买单。这话没错。但有意思的是顺序：先在博客里讲安全，再在申请页上问你有没有「一个努力多年仍未攻克的难题」。这句话放在企业销售那儿叫需求挖掘，放在 AI 公司这儿，就叫守门人。门守得好不好另说，门票先定价了。</p>
-<p>这些数字跟我有什么关系？说白了，今天没有。它不在你的手机里，也不在你的会员套餐里。但 OpenAI 同时说了，以后会把这些能力慢慢放进面向所有人的模型。这句话我在 2026 年听过很多次，每次都是真的，只是每次都要等。</p>
-<p>下午下楼买咖啡，听见隔壁桌两个做电商的在聊：「以后写代码这事，可能得看你在不在名单上。」</p>
-<p>我没接话。OpenAI 的申请页面写得很客气：如果你的团队有个努力多年没解决的难题，欢迎来说说。我确实有一个——怎么让这篇稿子在晚上十点前写完——但我没好意思填。</p>
-]]></content:encoded>
-      <enclosure url="https://ai.upcloudtech.cn/covers/2026-12-22-cover.webp" type="image/webp"/>
-    </item>
-    <item>
-      <title>AI 数字人「小海」卖惨，30 万条视频被端了</title>
-      <link>https://ai.upcloudtech.cn/blog/2026-12-22-xiaohai-ai-digital-human.html</link>
-      <guid>https://ai.upcloudtech.cn/blog/2026-12-22-xiaohai-ai-digital-human.html</guid>
-      <source url="https://ai.upcloudtech.cn/rss.xml">AI 数字人「小海」卖惨，30 万条视频被端了</source>
-      <description>AI 数字人「小海」卖惨，30 万条视频被端了 2026-12-22 · 人工智能 AI 数字人卖惨带货AI 数字人卖惨带货 「小海」从小没爹没娘，日子过得实在苦。 我刷到这种视频，手指通常会慢下来。屏幕里的人低着头，背景是昏暗的屋子，说到某一段忽然抬眼看一下镜头。 今天上午 10 点，中国网信网把「小海」点名了。他没存在过。 中央网信办通报「清朗·整...</description>
-      <category>人工智能</category>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
-      <content:encoded><![CDATA[
-<p>2026-12-22 · 人工智能</p>
-<figure><img src="/covers/2026-12-22-cover-3.webp" alt="AI 数字人卖惨带货" tabindex="0" loading="lazy"><figcaption>AI 数字人卖惨带货</figcaption></figure>
-<p>「小海」从小没爹没娘，日子过得实在苦。</p>
-<p>我刷到这种视频，手指通常会慢下来。屏幕里的人低着头，背景是昏暗的屋子，说到某一段忽然抬眼看一下镜头。</p>
-<p>今天上午 10 点，中国网信网把「小海」点名了。他没存在过。</p>
-<p>中央网信办通报「清朗·整治短视频虚假人设乱象」专项行动：累计清理违法违规短视频 30.1 万余条，处置账号 6.4 万余个。八条典型案例，第一条写的就是「打造 AI 数字人『小海』『卖惨』带货」。</p>
-<p>通报里的这一条不长，但够用：抖音账号「心**8」「生*」「夏**了」，快手账号「小**爸」「橘*」，滥用 AI 生成「小海」等形象，塑造极端困苦人设和悲惨身世，诱导网民沉迷数字人情感陷阱，借机引流带货。相关账号已被依法依约处置。</p>
-<p>我把这段来回读了两遍。它最刺眼的不是「AI」，是「情感陷阱」这四个字。</p>
-<p>卖货的人千千万，直接喊「买」你会有防备。先让你心疼，再让你顺手点一下左下角，性质就变了：你觉得自己是在帮一个苦命人，不是在被推销。</p>
-<p>以前玩这套，得找演员、搭破屋子、写分镜，还得担心人家哪天不配合或者涨价。现在不用。一台机器、几句提示词，一晚上能生出十个身世不同的「小海」，谁哭得惨就留谁。</p>
-<p>五类整治重点里，专门列了一类「利用 AI 等仿冒人物」。往下看另外七条，AI 也不止出现在「小海」身上：有人假扮残疾人送外卖、带娃跑快递，甚至摆拍「AI 货车司机驾驶」；有人编「问题学生家长」的话术，拿孩子注意力涣散吓唬家长；还有人塑造「玄学导师」，把人引到小程序里买「法器」。</p>
-<p>「专项行动」听着像四个大字，落到具体的人身上，就是屏幕里那个说自己没路可走的孩子。</p>
-<p>当然，通报也有没说的地方。它没写「小海」到底带了多少货、收了多少钱，更没写已经下单的人能不能退。下一步那句话是「研究规范 AI 技术在短视频领域的应用」，以及让平台提升内容识别与事实核查能力——怎么标、标在多显眼的位置、标了还有多少人肯看，都还没答案。</p>
-<p>我倒不觉得「小海」有多高明。高明的是那套剧本，它知道人最软的地方不是钱包，是想伸手帮一把的念头。AI 只是把这门生意的房租降到了零。</p>
-<p>今晚要是又刷到一个身世特别惨、链接就挂在画面角落的人，你会先点进去看，还是先停半秒想一下：他是不是今天刚被生成出来的？</p>
-]]></content:encoded>
-      <enclosure url="https://ai.upcloudtech.cn/covers/2026-12-22-cover-3.webp" type="image/webp"/>
     </item>
   </channel>
 </rss>
