@@ -13,6 +13,11 @@ export interface BlogPost {
 /** 全部文章，按日期降序（最新在最前） */
 export const blogPosts: BlogPost[] = [
   {
+    title: "腾讯关掉微信「小龙虾」，3 个月后删光你的记忆",
+    date: "2026-12-24",
+    url: "/blog/2026-12-24-qclaw-shutdown.html",
+  },
+  {
     title: "Kimi 认错：老会员不用再等 7 天了",
     date: "2026-12-24",
     url: "/blog/2026-12-24-kimi-weekly-quota-removed.html",
