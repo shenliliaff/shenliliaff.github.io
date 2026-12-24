@@ -13,6 +13,16 @@ export interface BlogPost {
 /** 全部文章，按日期降序（最新在最前） */
 export const blogPosts: BlogPost[] = [
   {
+    title: "梁汝波接手 16 天，谷歌挖来的 AI 一号位走了",
+    date: "2026-12-25",
+    url: "/blog/2026-12-25-bytedance-wu-yonghui-leaves.html",
+  },
+  {
+    title: "Meta 眼镜在荷兰被禁，一天罚 10 万欧元",
+    date: "2026-12-25",
+    url: "/blog/2026-12-25-meta-glasses-netherlands-ban.html",
+  },
+  {
     title: "腾讯关掉微信「小龙虾」，3 个月后删光你的记忆",
     date: "2026-12-24",
     url: "/blog/2026-12-24-qclaw-shutdown.html",
