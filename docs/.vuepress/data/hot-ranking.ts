@@ -60,10 +60,89 @@ export interface HotItem {
   article?: string;
 }
 
-export const hotRankingUpdatedAt = "2026-12-24";
+export const hotRankingUpdatedAt = "2026-12-25";
 
 /** 榜单数据：组件按 date 降序（最新在上）渲染，同日按 heat 降序 */
 export const hotRanking: HotItem[] = [
+  {
+    id: "meta-glasses-netherlands-sales-ban-1224",
+    title: "荷兰法院禁售 Meta 智能眼镜：偷拍指示灯不管用，一天不整改罚 10 万欧元",
+    summary:
+      "2026 年 12 月 24 日，阿姆斯特丹地区法院作出临时裁定，立即禁止 Meta 在荷兰销售带摄像头的 Meta 眼镜，并禁止其处理荷兰境内居民的影像录音或用于训练 AI 模型。法院认定，眼镜外形隐蔽、录制指示灯效果不足，使旁人容易在不知情下被拍摄，可能引发大规模、持续性的隐私侵权；裁决书援引媒体报道称有数百名女性被摄像头眼镜偷拍，影像被传进一个超过 3 万人的 Telegram 群。法院还指出，当街上人人都可能是 Meta 眼镜时，旁人反而得先辨别对方戴的是不是摄像头，人无法再自在地做自己，这触及隐私权的核心；并驳回 Meta 关于「滥用责任应由用户自负」的抗辩。Meta 处理眼镜采集并上传的个人数据违反欧盟 GDPR，因不能假定所有被拍者都已同意，Meta 也未给出其他合法依据。若 Meta 不遵守，自 2027 年 1 月 18 日起每日罚款 10 万欧元，上限 1000 万欧元。对眼镜制造商 Luxottica 的诉求因证据不足被驳回。已购用户仍可继续佩戴使用。Meta 称裁决「基于对产品及隐私保护机制的错误评估」，将提起上诉。此前 11 月 19 日荷兰数据保护局已建议消费者不要购买带摄像头的 AI 眼镜，10 月荷兰眼镜连锁 Hans Anders 暂停销售，德国消费者组织 11 月 24 日也提起了诉讼。",
+    keyPoints: [
+      "12-24 阿姆斯特丹地区法院临时裁定：Meta 立即停止在荷兰销售带摄像头智能眼镜",
+      "法院禁止 Meta 处理荷兰居民影像录音、禁止用于训练 AI；自 2027-01-18 起每日罚 10 万欧元，上限 1000 万欧元",
+      "裁决援引数百名女性被偷拍、影像流入 3 万多人 Telegram 群的报道，认定指示灯提醒不足",
+      "法院驳回「责任在用户」抗辩，称 Meta 未提供足够防护；并认定数据处理违反欧盟 GDPR",
+      "已买的人仍可继续戴；Meta 称裁决评估错误将上诉，德国、法国、挪威也在收紧审查",
+    ],
+    org: "阿姆斯特丹地区法院 / Meta",
+    category: "安全对齐",
+    date: "2026-12-24",
+    heat: 96,
+    authority: "official",
+    precision: "exact",
+    sourceName: "荷兰司法系统官网·阿姆斯特丹地区法院公告《Verkoop Meta-bril in Nederland verboden》（2026-12-24）",
+    sourceUrl: "https://www.rechtspraak.nl/organisatie-en-contact/organisatie/rechtbanken/rechtbank-amsterdam/nieuws/2026/12/verkoop-meta-bril-in-nederland-verboden",
+    refs: [
+      { name: "新华社英文（12-24）", url: "https://english.news.cn/europe/20261225/f912bafb7803476e9dccc004d8b9784b/c.html" },
+      { name: "BBC（12-24）", url: "https://www.bbc.co.uk/news/articles/cqdrrd642v36o" },
+      { name: "财联社（12-24 21:14）", url: "https://www.163.com/dy/article/LEUNCKCF05198CJN.html" },
+    ],
+    article: "2026-12-25-meta-glasses-netherlands-ban.html",
+  },
+  {
+    id: "bytedance-wu-yonghui-departure-1224",
+    title: "字节 Seed 原一号位吴永辉被曝离职：梁汝波亲自接管 16 天后，谷歌 17 年老将回硅谷",
+    summary:
+      "2026 年 12 月 24 日，The Information 援引三位知情人士独家报道，字节跳动 Seed 基础研究负责人、原 AI 部门一号位吴永辉已向员工告知即将离职，理由为「个人原因」，字节官方尚未发布正式公告。每经从知情人士处获悉，吴永辉出于个人与家庭考虑将回美国硅谷工作生活。时间线颇具戏剧性：12 月 8 日字节 CEO 梁汝波刚发全员信亲自兼任 Seed Model 部门负责人，吴永辉与项亮、时光、朱文佳等转为直接向梁汝波汇报，当时报道称他留任基础研究；仅 16 天后便传出告别。吴永辉 2008 年博士毕业后加入谷歌近 17 年，2023 年晋升 Google Fellow（L10）并任 Google DeepMind 研究副总裁，参与 GNMT、RankBrain、PaLM 2 与 Gemini 研发；2025 年 2 月加入字节，任 Seed 基础研究负责人、直接向梁汝波汇报，在字节不到 22 个月。报道称字节大语言模型在代码与推理上落后于 Anthropic、OpenAI 与 Google，开源热度也落后于 DeepSeek 与月之暗面，视频生成则保持领先。",
+    keyPoints: [
+      "12-24 The Information 援引三名知情人士：吴永辉已告知员工将因「个人原因」离职，字节未正式公告",
+      "12-08 梁汝波刚亲自兼任 Seed Model 负责人，吴永辉改向梁汇报，16 天后传出离职",
+      "吴永辉在谷歌近 17 年，任 Google Fellow 与 DeepMind 研究副总裁，参与 Gemini 核心研发",
+      "2025 年 2 月加入字节任 Seed 基础研究负责人，至今不到 22 个月；每经称其将回硅谷照顾家庭",
+      "报道称字节视频生成领先，但大语言模型在代码、推理与开源热度上仍落后于国内外对手",
+    ],
+    org: "字节跳动（Seed）",
+    category: "行业动态",
+    date: "2026-12-24",
+    heat: 92,
+    authority: "verified",
+    precision: "exact",
+    sourceName: "每日经济新闻《每经早参》报道（非官方公告，2026-12-25 07:13）",
+    sourceUrl: "https://www.nbd.com.cn/articles/2026-12-25/4687032.html",
+    refs: [
+      { name: "PYMNTS（12-24，引 The Information 独家）", url: "https://www.pymnts.com/news/artificial-intelligence/2026/bytedance-ai-chief-leave-2-weeks-after-ceo-takes-over-division" },
+      { name: "腾讯新闻（12-24，转述 The Information 独家）", url: "https://news.qq.com/rain/a/20261224A0IP7800" },
+      { name: "DoNews（12-24）", url: "https://www.donews.com/news/detail/1/6839360.html" },
+    ],
+    article: "2026-12-25-bytedance-wu-yonghui-leaves.html",
+  },
+  {
+    id: "tencent-youtu-lab-dissolved-1224",
+    title: "腾讯撤销成立 14 年的优图实验室，同日否认「混元裁员 40%」",
+    summary:
+      "2026 年 12 月 24 日，上海证券报从腾讯方面获悉，腾讯决定调整优图实验室业务，撤销该组织并将相关业务整合进 CSIG（云与智慧产业事业群）其他部门。腾讯回应称，大模型技术快速发展对 AI 研发效率和业务经营提出新要求，优图相关研究和业务将融入业务组织体系，加强研究与产品协同。优图实验室成立于 2012 年，主攻计算机视觉与产业落地，负责人为腾讯云副总裁吴运声，此前与 AI Lab、WeChat AI 实验室并称腾讯三大 AI 实验室；今年 3 月 AI Lab 已撤销，部分人员并入混元团队，7 月大语言模型部与多模态模型部合并为基础模型部，由首席 AI 科学家姚顺雨统一管理。同日针对「混元团队裁员 40% 以上」的网传消息，腾讯方面回应称与事实不符，近期仅对组织架构优化、涉及少量岗位调整，团队仍在持续加大人才和研发投入并继续招聘。",
+    keyPoints: [
+      "12-24 腾讯撤销优图实验室，相关业务与团队并入 CSIG 其他部门；腾讯回应称意在加强研产协同",
+      "优图 2012 年成立，主攻计算机视觉与产业落地，是腾讯三大 AI 实验室之一，负责人为吴运声",
+      "今年 3 月 AI Lab 已撤销，7 月语言与多模态部门合并，混元团队承担探索 AI 前沿的主要任务",
+      "同日腾讯否认「混元裁员 40%」，称仅涉及少量岗位调整、仍在持续招聘",
+      "组织架构调整与 QClaw 停运、Hy4.1 flash 开源同日发生，反映腾讯 AI 资源向基础模型与办公智能体集中",
+    ],
+    org: "腾讯",
+    category: "行业动态",
+    date: "2026-12-24",
+    heat: 84,
+    authority: "verified",
+    precision: "exact",
+    sourceName: "上海证券报·中国证券网《腾讯AI业务密集调整》（含腾讯官方回应，12-24 20:19）",
+    sourceUrl: "https://www.cnstock.com/commonDetail/847242",
+    refs: [
+      { name: "南方都市报（12-24）", url: "https://so.html5.qq.com/page/real/search_news?docid=70000021_1316b2d0c1481852" },
+      { name: "观察者网（12-24）", url: "https://so.html5.qq.com/page/real/search_news?docid=70000021_1696b2d3c3382952" },
+    ],
+  },
   {
     id: "tencent-qclaw-shutdown-1224",
     title: "腾讯 QClaw 凌晨零点停运：微信里的「小龙虾」退场，留 3 个月备份，2027 年 3 月 24 日删光数据",
