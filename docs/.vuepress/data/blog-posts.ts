@@ -13,6 +13,16 @@ export interface BlogPost {
 /** 全部文章，按日期降序（最新在最前） */
 export const blogPosts: BlogPost[] = [
   {
+    title: "马斯克圣诞许愿：半年的活，20天干完",
+    date: "2026-12-26",
+    url: "/blog/2026-12-26-musk-christmas-grok-training.html",
+  },
+  {
+    title: "850吨书被切掉书脊，扫完就扔",
+    date: "2026-12-26",
+    url: "/blog/2026-12-26-anthropic-850-tons-books.html",
+  },
+  {
     title: "三段录音仿出你的口音，谁来证明不是你唱的",
     date: "2026-12-25",
     url: "/blog/2026-12-25-three-clips-your-accent.html",
