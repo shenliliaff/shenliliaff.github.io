@@ -60,10 +60,112 @@ export interface HotItem {
   article?: string;
 }
 
-export const hotRankingUpdatedAt = "2026-12-25";
+export const hotRankingUpdatedAt = "2026-12-26";
 
 /** 榜单数据：组件按 date 降序（最新在上）渲染，同日按 heat 降序 */
 export const hotRanking: HotItem[] = [
+  {
+    id: "anthropic-east-asia-850t-book-scanning-1225",
+    title: "Anthropic 东亚收书超 850 吨，切脊扫描后销毁：「巴拿马计划」冲上热搜第一",
+    summary:
+      "2026 年 12 月 25 日，「Anthropic 收书 85 万公斤」登上微博热搜榜首。澎湃新闻据国际货运记录、美国加州北区联邦地区法院裁定书与韩国出版文化协会 12 月 23 日调查报告梳理：负责为 Anthropic 采购运送图书的美国二手书商 Better World Books，先后接收东亚三地运往美国的 31 批图书，合计约 851 吨，其中中国台湾地区 16 批约 563.14 吨、韩国 7 批约 165.69 吨、日本 8 批约 122.16 吨；按每本 400 克估算仅韩国发出就约 41 万册。图书运抵美国后由服务商用液压切割机切掉书脊、散页高速扫描成 PDF，纸页由回收公司取走。韩国出版文化协会调查 121 家出版社，28 家近三年收到陌生客户大宗购书请求，学术与专业类出版社占比 55.6%，22 家实际供货、仅 8 家当时猜到用于训练 AI。2025 年 6 月 23 日，联邦法官威廉·阿尔苏普在版权案裁定书中认定「纸质原件被销毁、数字副本取代原书」是格式转换属合理使用的依据之一；Anthropic 另因从盗版网站下载超 700 万份电子书，以 15 亿美元与作家和解，2026 年 7 月 20 日获法院批准。Anthropic 发言人回应称不涉及购买并销毁珍稀或古旧书籍；网传销毁大量孤本，公开货运记录无法证实。",
+    keyPoints: [
+      "12-25「Anthropic 收书 85 万公斤」登热搜第一，核心是代号「巴拿马计划」的破坏性扫描",
+      "东亚三地 31 批约 851 吨运往美国：中国台湾地区 563.14 吨、韩国 165.69 吨、日本 122.16 吨",
+      "液压机切掉书脊、散页高速扫描成 PDF，纸页交回收公司；原书销毁成为法院认定合理使用的依据之一",
+      "韩国 121 家出版社中 28 家接到大宗陌生订单、22 家供货，仅 8 家当时猜到用于训练 AI",
+      "Anthropic 曾因盗版电子书赔偿 15 亿美元和解；官方称不涉及珍稀古旧书籍，孤本销毁说法无公开记录证实",
+    ],
+    org: "Anthropic",
+    category: "安全对齐",
+    date: "2026-12-25",
+    heat: 96,
+    authority: "verified",
+    precision: "exact",
+    sourceName: "澎湃新闻（2026-12-25，据法院裁定书与韩国出版文化协会调查报告，非官方公告）",
+    sourceUrl: "https://www.thepaper.cn/newsDetail_forward_34785703",
+    refs: [
+      { name: "环球时报（12-25，韩国出版文化协会调查）", url: "https://3w.huanqiu.com/a/de583b/4UZrjWgSZHb?agt=23" },
+      { name: "上观新闻早读（12-25）", url: "https://www.jfdaily.com/staticsg/res/html/web/newsDetail.html?id=1236544&sid=11" },
+    ],
+    article: "2026-12-26-anthropic-850-tons-books.html",
+  },
+  {
+    id: "musk-spacex-220k-gb300-20days-1225",
+    title: "马斯克圣诞许愿：22 万块 GB300 齐上阵，半年训练压到 20 天，Grok 4.8 提前换模型",
+    summary:
+      "2026 年 12 月 25 日（北京时间 12 月 26 日凌晨），马斯克在社交平台 X 发文称「我圣诞节唯一的愿望，就是让 Grok 来一次出色的训练」，并披露 SpaceX 如今用约 22 万块英伟达 GB300 GPU、自研 C/C++ 训练技术栈，约 20 天即可训练一个 3.6 万亿参数、循环次数 k=2 的模型，训练量约 130 万亿 token；旧版基于谷歌 JAX 的软件最多只能调动约 4.5 万块 GPU，同样任务要 6 个多月。此前 12 月 24 日他宣布把原本给 Grok 4.9 的 1.8 万亿参数循环模型提前用于 Grok 4.8，圣诞节后不久推出测试版；3.6 万亿参数模型太大，不适合直接对外服务，主要当「老师模型」和强化学习评估器。面对「为何还没领先 Anthropic」的追问，马斯克答「我们成立时间只有 Anthropic 的一半，OpenAI 的四分之一」。第三方评测（Artificial Analysis）显示，已正式发布的 Grok 4.7 智能指数最高 34 分，Anthropic、OpenAI 和谷歌最强模型均在 59 分及以上。",
+    keyPoints: [
+      "12-25 马斯克在 X 许下圣诞愿望，披露 SpaceX 用 22 万块 GB300 约 20 天训完 3.6 万亿参数循环模型",
+      "自研 C/C++ 技术栈替代 JAX：旧栈最多调动约 4.5 万块 GPU，同样训练需 6 个多月，训练量约 130 万亿 token",
+      "原定 Grok 4.9 的 1.8 万亿参数循环模型提前用于 Grok 4.8，测试版圣诞节后不久推出",
+      "3.6 万亿参数模型不直接对外服务，主要当教师模型与强化学习评估器",
+      "第三方评测（Artificial Analysis）中 Grok 4.7 最高 34 分，落后头部模型 59 分以上；马斯克以「成立晚」回应",
+    ],
+    org: "SpaceX / xAI",
+    category: "行业动态",
+    date: "2026-12-25",
+    heat: 90,
+    authority: "verified",
+    precision: "exact",
+    sourceName: "财联社（2026-12-26 02:47，据马斯克 X 帖文，非官方公告）",
+    sourceUrl: "https://www.cls.cn/detail/2573358",
+    refs: [
+      { name: "华尔街见闻（12-26 04:28）", url: "https://wallstreetcn.com/articles/3788952" },
+      { name: "IT之家（12-26）", url: "https://m.ithome.com/html/1047767.htm" },
+    ],
+    article: "2026-12-26-musk-christmas-grok-training.html",
+  },
+  {
+    id: "trump-chip-export-bill-signing-mfa-1225",
+    title: "特朗普称将签署芯片出口管制法案，外交部：不得推动落地实施，否则中方必将坚决反制",
+    summary:
+      "2026 年 12 月 25 日，外交部发言人郭嘉昆主持例行记者会。针对路透社记者关于美国总统特朗普称将签署美国芯片出口限制法案、是否影响中美经贸休战延期的提问，郭嘉昆表示，有关法案严重背离两国元首重要共识和双方经贸磋商安排，严重损害两国关系，一旦落地实施将严重破坏国际经贸秩序、冲击全球半导体产供链稳定、影响国际人工智能合作；中方再次敦促美方停止将经贸和科技问题政治化、武器化，不得推动法案落地实施，否则中方必将坚决反制。此前特朗普 12 月 24 日接受 NBC 电话采访时称「我认为这项法案可能引发诸多问题，但我会签」「我不会否决」，同时暗示会在执行层面有所保留，只保护 Blackwell 及未来先进芯片。美国国会 12 月 21 日通过的《2026 年出口管制现代化法案》涵盖五项独立法案，其中 MATCH 法案要求盟友对齐对华半导体设备出口限制，已遭中国、欧盟、日本反对。",
+    keyPoints: [
+      "12-25 外交部例行记者会：有关法案一旦落地将严重冲击全球半导体产供链，中方必将坚决反制",
+      "特朗普 12-24 对 NBC 称「可能引发诸多问题，但我会签，不会否决」，同时暗示执行层面留余地",
+      "美国国会 12-21 通过《2026 年出口管制现代化法案》，打包五项法案，含 MATCH 盟友对齐条款",
+      "中国、欧盟、日本一致反对；东京电子 12-22 股价一度跌约 3%，美股半导体板块同日普跌",
+      "特朗普称只保护 Blackwell 及未来顶级芯片、其余希望继续出口，实际执行细则仍待行政部门确定",
+    ],
+    org: "中国外交部 / 美国白宫",
+    category: "行业动态",
+    date: "2026-12-25",
+    heat: 88,
+    authority: "verified",
+    precision: "exact",
+    sourceName: "澎湃新闻转外交部例行记者会实录（2026-12-25，非官方公告）",
+    sourceUrl: "https://www.thepaper.cn/newsDetail_forward_34786300",
+    refs: [
+      { name: "人民日报客户端（12-25）", url: "https://www.peopleapp.com/column/30053850648-500007845390" },
+      { name: "财联社（12-25）", url: "https://www.cls.cn/detail/2572451" },
+    ],
+  },
+  {
+    id: "startlux-prism-mitnc-no-claude-1225",
+    title: "中国公司原点星辉给开源引擎加上「不准 Claude 用」条款，成为国内首个公开反封杀 Anthropic 的 AI 企业",
+    summary:
+      "2026 年 12 月 25 日，观察者网、每日经济新闻等报道：中国 AI 公司原点星辉（StartLux）于 12 月 24 日发布并开源决策模型专用推理引擎 StartLux-Prism v1.1，首次把「MIT + NO CLAUDE License」（MITNC-1.0）核心排除条款写进自家许可证，明确拒绝向 Anthropic 及其关联方授权，覆盖代码抓取、模型训练、知识蒸馏、模型评估与文本数据挖掘，且衍生作品必须保留该排除条款。MITNC-1.0 于 12 月 19 日由开源社区推出，截至 12 月 25 日相关项目在 GitHub 已获约 2.44 万颗星标。背景是 Anthropic 12 月 18 日发布迄今最严格护栏，禁止外部用户借助 Claude 开展大语言模型预训练研究，覆盖预训练数据、分词器、模型架构、优化器与规模扩展五项，内部模型不受此限；英伟达、马斯克、杨立昆等公开反对，杨立昆发起「DeClaude」活动。原点星辉对媒体表示：「谁也没有权利在自己进门之后，把门从里面锁上。」",
+    keyPoints: [
+      "12-24 原点星辉发布开源推理引擎 StartLux-Prism v1.1，12-25 中文媒体集中报道",
+      "许可证引入 MITNC-1.0「MIT + NO CLAUDE」条款，排除 Anthropic 及其关联方的抓取、训练、蒸馏与评估",
+      "衍生作品必须继续保留排除条款；MITNC 社区项目截至 12-25 在 GitHub 约 2.44 万星标",
+      "起因是 Anthropic 12-18 禁止外部用户用 Claude 做大模型预训练研究，内部模型不受限，引发「DeClaude」抵制",
+      "原点星辉称「谁也没有权利在自己进门之后，把门从里面锁上」，为国内首个官方表态反对的 AI 公司",
+    ],
+    org: "原点星辉（StartLux）",
+    category: "开源项目",
+    date: "2026-12-25",
+    heat: 84,
+    authority: "verified",
+    precision: "exact",
+    sourceName: "观察者网（2026-12-25，据 StartLux-Prism v1.1 官方许可证，非官方公告）",
+    sourceUrl: "https://news.ifeng.com/c/8z9W5KFlRfZ",
+    refs: [
+      { name: "每日经济新闻（12-25 23:37）", url: "https://www.nbd.com.cn/articles/2026-12-25/4687955.html" },
+      { name: "21世纪经济报道（12-25，经21财经转载）", url: "https://www.sfccn.com/2026/12-25/2NMDE1MThfMjM1MTE2NQ.html" },
+    ],
+  },
   {
     id: "alibaba-happyshrimp-2-0-1225",
     title: "阿里快乐虾米 2.0 能仿你的口音唱歌，官方模型页写着「已获授权」",
