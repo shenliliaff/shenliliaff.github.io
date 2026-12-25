@@ -8,6 +8,20 @@
 
 ---
 
+## 开源与内容边界
+
+本仓库（fengsKB）**开源**：站点源码、博客日更、热点榜单、视频工程、自动化脚本与 Skills 配置均在这里公开，供复现、学习和二次改造。
+
+| 内容 | 位置 | 说明 |
+|---|---|---|
+| 站点与日更管线 | 本仓库 | 公开，README 与各模块说明见下 |
+| 付费 / 体系化课程 | 私有仓库 `AICourse` | **不在本仓库**，`.gitignore` 忽略 `docs/course/`，不随开源发布 |
+| 运营与交付重心 | B站 | 免费图文 + 视频吸粉，粉丝达到 1000 后开包月充电；不再做知识星球付费 |
+
+开源前请自行确认：评论后端密钥、FTP、Supabase、GitHub OAuth 等均通过环境变量或平台 Secrets 注入，仓库内只保留占位符，不要提交真实凭据。
+
+---
+
 ## 站点组成
 
 | 模块 | 路径 | 说明 |
@@ -121,8 +135,8 @@ Waline 的 Vercel 版有个坑：`@waline/vercel/src/service/avatar.js` 里写�
 ```nunjucks
 {%- set numExp = r/^[0-9]+$/g -%}
 {%- set qqMailExp = r/^[0-9]+@qq.com$/ig -%}
-{%- if mail == '1304610940@qq.com' -%}
-https://github.com/shenliliaff.png?size=200
+{%- if mail == '<你的管理员邮箱>' -%}
+https://github.com/<你的 GitHub 用户名>.png?size=200
 {%- elif numExp.test(nick) -%}
 https://q1.qlogo.cn/g?b=qq&nk={{nick}}&s=100
 {%- elif qqMailExp.test(mail) -%}
@@ -240,7 +254,8 @@ docs/
 ├── notes/                   # 技术笔记
 └── reading/                 # docsify 独立子站
 scripts/                     # prepare-* 预脚本、验证脚本
-video/                       # 独立 Remotion 视频工程
+video/                       # 独立 Remotion 视频工程（每日成片 + 产品介绍视频）
+.github/skills/              # 公众号编审、小红书/抖音/B站视频生成 Skills
 ```
 
 ## 文档索引

@@ -1,6 +1,17 @@
-# fengsKB 产品介绍视频
+# video · Remotion 视频工程
 
-## 第二版完整版：已选择晓伊
+这个目录承担两件事：
+
+1. **每日四轨成片**（当前主力）：`src/Root.tsx`、`src/XhsVideo.tsx` 与 `scripts/` 下的 JSON 脚本、素材抓取、BGM 合成、分段渲染脚本，把已核查的日更文章变成小红书 / 抖音 / B站三条独立成片。`scripts/render-*.sh` 负责分段渲染合并，`src/generated/` 存 `variant / timeline / captions` 中间产物，`out/` 不入库。
+2. **产品介绍视频**（历史，下述第一版 / 第二版）：45 秒介绍 fengsKB 站点，保留可复现命令与素材。
+
+两者共用本目录的配音、字幕与渲染工具链，互不影响主站构建。
+
+---
+
+## fengsKB 产品介绍视频
+
+### 第二版完整版：已选择晓伊
 
 合成 ID：`FengsKBV2`。保持晓伊自然语速，完整视频约 45.63 秒（1369 帧），1920×1080、30 fps、H.264/AAC。播放用文件和独立旁白、SRT、封面保存在 `out/v2-full`。第一版与 A/B 小样保持不变。
 
@@ -18,7 +29,7 @@ python -m http.server 58583 --bind 127.0.0.1 --directory out\v2-full
 
 整段配音一次合成；共享的 `scripts/voice_common.py` 从服务句级时间戳生成字幕并校验，`scripts/voice-full.py` 据此生成镜头时间线。过长/过短或文本不一致时明确报错，不静默截断或加速。新文案需要重新确认后生成，不能将旧时间戳直接套在新音频上。
 
-## 第二版：女声与科技博主风格小样
+### 第二版：女声与科技博主风格小样
 
 第一版保持不变。新增 `BloggerXiaoxiao` 和 `BloggerXiaoyi` 两个独立合成，约 12 秒，使用相同文案比较在线神经女声。
 
@@ -41,7 +52,7 @@ python -m http.server 58582 --bind 127.0.0.1 --directory out\v2
 
 B 站工具类搜索及具体视频页已访问，但视频播放返回网络错误 6004，未完成逐帧风格参考分析。小样是原创的科技工具分享方向，不冒充复现任何博主作品；未下载使用 B 站音频或画面。
 
-## 第一版完整视频
+### 第一版完整视频
 
 独立 Remotion 工程，不改变 VuePress 主站构建与发布流程。
 
@@ -50,7 +61,7 @@ B 站工具类搜索及具体视频页已访问，但视频播放返回网络错
 - 中文旁白、烧录字幕、独立 SRT、原创合成配乐。
 - [完整脚本](SCRIPT.md)，[可编辑时间线](script.json)。
 
-## 使用
+### 使用
 
 推荐 Node.js 22.13+ 和 npm。这个子工程使用自己的 `package-lock.json`；主站继续使用 pnpm。
 
@@ -73,7 +84,7 @@ npm run render -- --browser-executable="C:\Program Files\Google\Chrome\Applicati
 
 字体使用 Windows 已安装的 Microsoft YaHei、Georgia、SimSun；没有重新分发字体文件。其他平台需要安装合适字体并检查排版。
 
-## 配音、音乐与字幕
+### 配音、音乐与字幕
 
 ```powershell
 npm run audio
@@ -93,7 +104,7 @@ npm run audio
 
 更换真人或在线配音时，必须重新对齐字幕和镜头，不能只替换 WAV 而保留旧时间。正式商用前应确认所使用语音引擎及 Remotion 的适用许可。
 
-## 更新真实页面截图
+### 更新真实页面截图
 
 截图已保存在 `public/images`，渲染不依赖在线网站。页面内容按项目现状展示，不代表本视频已核验其中新闻事实。
 
@@ -114,7 +125,7 @@ node scripts\capture.mjs
 
 品牌 SVG 来自本仓库；书籍展示为自制文字卡片，不使用外部书封。真实页面截图中的原有封面和文章仍沿用其原有权利归属。
 
-## 检查
+### 检查
 
 ```powershell
 npm run lint
