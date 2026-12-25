@@ -13,6 +13,11 @@ export interface BlogPost {
 /** 全部文章，按日期降序（最新在最前） */
 export const blogPosts: BlogPost[] = [
   {
+    title: "三段录音仿出你的口音，谁来证明不是你唱的",
+    date: "2026-12-25",
+    url: "/blog/2026-12-25-three-clips-your-accent.html",
+  },
+  {
     title: "梁汝波接手 16 天，谷歌挖来的 AI 一号位走了",
     date: "2026-12-25",
     url: "/blog/2026-12-25-bytedance-wu-yonghui-leaves.html",
