@@ -65,6 +65,33 @@ export const hotRankingUpdatedAt = "2026-12-27";
 /** 榜单数据：组件按 date 降序（最新在上）渲染，同日按 heat 降序 */
 export const hotRanking: HotItem[] = [
   {
+    id: "cctv-focus-interview-ai-fake-health-experts-1227",
+    title: "央视《焦点访谈》起底 AI 假专家：88 岁老人被拉进 1900 个群，一条带货视频报价 29 万",
+    summary:
+      "2026 年 12 月 27 日 19:38，央视《焦点访谈》播出《戳穿伪健康科普骗局》（央视网 20:03 更新全文），集中揭露用 AI 批量制造「医学专家」诱导老人买保健品、停药的灰色链条。节目披露：账号「新*肤」冒用张伯礼院士身份带货，平台已下架并永久禁言，此前网上还流出多条伪造其形象与声音的 AI 合成视频；广东惠州一位 88 岁老人手机积攒 77 万多条微信未读消息、被拉进 1900 多个企业微信群，群内推送的「主持人」「专家」全部由 AI 生成、无一真人；江苏一位老人信磁疗产品能治高血压，把每天必吃的降压药停了，家中堆着两三万元的磁疗床垫等用品。此前沈阳两家文化传媒公司流水线制作虚假「中医专家」视频，国家中医药管理局核查全部出镜人员无一人具备医务资质，沈阳市市场监管局认定涉嫌刑事犯罪、移送公安，30 名嫌疑人被采取刑事强制措施；另一起「百万粉丝医生违规推荐处方药案」涉及 22 家医疗机构、27 名医生，MCN 报价单显示一条 20 至 60 秒视频报价 1900 元至 29 万元。张伯礼提醒：真正专家讲科普不带货，凡说「包治、根治、百分之百」基本都是骗子。",
+    keyPoints: [
+      "12-27 19:38 央视《焦点访谈》播出《戳穿伪健康科普骗局》，起底 AI 假专家带货链条",
+      "账号「新*肤」冒用张伯礼院士身份带货被永久禁言；此前已有多条伪造其形象与声音的 AI 合成视频",
+      "广东惠州 88 岁老人手机积攒 77 万多条未读消息、被拉进 1900 多个企业微信群，群内「专家」全是 AI 生成",
+      "江苏一位老人信磁疗产品能治高血压而停用降压药；沈阳虚假中医视频案 30 名嫌疑人被采取刑事强制措施",
+      "22 家医疗机构、27 名医生违规推荐处方药，MCN 报价单显示 20—60 秒视频报价 1900 元至 29 万元",
+    ],
+    org: "中央广播电视总台《焦点访谈》 / 张伯礼院士",
+    category: "安全对齐",
+    date: "2026-12-27",
+    heat: 96,
+    authority: "official",
+    precision: "exact",
+    sourceName: "央视网《焦点访谈》（2026-12-27 20:03 更新）",
+    sourceUrl: "https://tv.cctv.com/2026/12/27/VIDEwWUsvpOa2wfACsdxu9OW261227.shtml",
+    refs: [
+      { name: "央视新闻客户端经腾讯新闻（12-27）", url: "https://news.qq.com/rain/a/20261227A0DQ4H00" },
+      { name: "央视网繁体版全文（12-27）", url: "https://big5.cctv.com/gate/big5/tv.cctv.cn/2026/12/27/VIDEwWUsvpOa2wfACsdxu9OW261227.shtml" },
+    ],
+    article: "2026-12-27-ai-fake-doctors-health-scam.html",
+  },
+
+  {
     id: "softbank-sb-energy-ipo-postponed-1227",
     title: "软银搁置 SB Energy 上市：4300 亿美元 OpenAI 租约撑着的 5000 亿数据中心，融资卡住了",
     summary:
@@ -89,6 +116,108 @@ export const hotRanking: HotItem[] = [
       { name: "华尔街见闻经智通财经（12-26）", url: "https://finance.stockstar.com/IG2026122600004647.shtml" },
     ],
   },
+  {
+    id: "spf-csa-agentic-offensive-frameworks-1227",
+    title: "新加坡警方与网安局联合确认：近期多起数据泄露用了 Artex 等 AI 代理攻击框架",
+    summary:
+      "2026 年 12 月 27 日，新加坡警察部队（SPF）与新加坡网络安全局（CSA）发布联合声明，确认近期波及新加坡多家机构的数据泄露事件涉及 AI 辅助工具，尤其是代理式攻击框架（Agentic Offensive Frameworks，AOFs），点名 Artex、CyberStrikeAI 和 Cairn。声明称这些工具把 AI 模型、智能体与网络安全工具集成，可自动扫描暴露的凭据、配置错误系统及防护不足的对外应用与 API，并根据既往攻击结果动态调整策略，据信由境外威胁行为者部署；警方已锁定可能与部分攻击有关的个人身份，正寻求海外执法机构协助，调查期间不披露更多细节。两部门要求机构强制启用多因素认证、部署验证码或限流、关键数据离线备份、及时吊销并更换暴露的密钥与令牌，并提醒公众：泄露的姓名、联系方式与历史交易记录会被长期用于精准诈骗。此前 12 月 23 日 CSA 已将国家网络威胁警戒级别上调至「高度警戒」。",
+    keyPoints: [
+      "12-27 新加坡警方与网络安全局发布联合声明，确认近期数据泄露事件涉及 AI 代理攻击框架",
+      "点名 Artex、CyberStrikeAI、Cairn 三类 AOFs，可自动扫描暴露凭据、错误配置与防护不足的对外 API",
+      "工具据信由境外威胁行为者部署；警方已锁定部分涉案人员身份并寻求海外执法协助",
+      "官方要求机构强制 MFA、部署验证码或限流、关键数据离线备份、及时更换暴露的密钥与令牌",
+      "12-23 CSA 已将国家网络威胁警戒级别上调至「高度警戒」，并提醒公众警惕泄露信息被用于精准诈骗",
+    ],
+    org: "新加坡警察部队（SPF） / 新加坡网络安全局（CSA）",
+    category: "安全对齐",
+    date: "2026-12-27",
+    heat: 88,
+    authority: "verified",
+    precision: "exact",
+    sourceName: "《海峡时报》中文版（2026-12-27，据 SPF 与 CSA 联合声明）",
+    sourceUrl: "https://www.straitstimes.com/zh-hans/singapore/recent-data-breaches-involved-use-of-ai-agentic-offensive-frameworks-such-as-artex-police-csa",
+    refs: [
+      { name: "IT之家（12-27，据新加坡亚洲新闻台 CNA）", url: "https://www.ithome.com/1/048/187.htm" },
+      { name: "新浪财经 7×24（12-27）", url: "https://wap.cj.sina.cn/pc/7x24/5304465" },
+    ],
+  },
+  {
+    id: "guangzhou-internet-court-ai-defamation-1227",
+    title: "1700 字让 AI 扩写成万字「3.2 亿犯罪细节」，广州互联网法院判博主赔 1 万：AI 不是免责牌",
+    summary:
+      "2026 年 12 月 27 日 08:54，央视新闻客户端刊发《博主万字帖文造谣上市公司 「AI生成」能否成免责理由》，披露广州互联网法院已生效的一审判决。财经公众号运营者曹某标注拥有注册会计师、资产评估师资质并自称三十年从业经历，2025 年 8 月将一份 1700 字、无法核实来源的文档交给生成式 AI，指令扩写为不少于 1 万字深度长文；AI 经 7 次深度思考与联网搜索产出约 1.5 万字《某集团公司某高管的3.2亿犯罪细节曝光》，曹某未核验即标「原创」发布，累计阅读超 1.1 万次、转发超 1000 次。法院查明文中除高管因涉嫌职务犯罪被逮捕外，其余财务造假、虚增利润等指认均无依据，AI 列举的 67 个网页链接无一报道公司违规；曹某未按《人工智能生成合成内容标识办法》第十条主动声明并标注 AI 生成。法院认定使用者对素材输入、指令设置到发布的全流程负责，一审判令公开赔礼道歉并赔偿经济损失 1 万元（原告索赔 50 万元），判决已生效。",
+    keyPoints: [
+      "12-27 央视新闻客户端披露广州互联网法院已生效判决：AI 扩写造谣不能免责",
+      "曹某用 1700 字无法核实来源的文档让 AI 扩写为约 1.5 万字《3.2 亿犯罪细节曝光》，标原创发布，阅读超 1.1 万次",
+      "法院核查 AI 列出的 67 个网页链接，无一报道公司违规，唯一可印证事实仅为高管因涉嫌职务犯罪被逮捕",
+      "未依《人工智能生成合成内容标识办法》主动声明并标识 AI 生成内容，被认定有意误导读者",
+      "一审判决赔礼道歉并赔偿经济损失 1 万元（原告索赔 50 万元），使用者对输入、指令到发布全流程负责",
+    ],
+    org: "广州互联网法院 / 央视新闻客户端",
+    category: "安全对齐",
+    date: "2026-12-27",
+    heat: 86,
+    authority: "verified",
+    precision: "exact",
+    sourceName: "央视新闻客户端经云南网（2026-12-27 08:54，非法院公告原文）",
+    sourceUrl: "https://news.yunnan.cn/system/2026/12/27/034234335.shtml",
+    refs: [
+      { name: "新京报快评（12-27 19:37）", url: "https://www.163.com/dy/article/LF692FFA0512D1R0.html" },
+      { name: "中国新闻网（12-27）", url: "https://www.chinanews.com/sh/2026/12-27/10755432.shtml" },
+    ],
+  },
+  {
+    id: "skhynix-hbm4e-mass-production-1227",
+    title: "SK 海力士提前量产 8 层 HBM4E：单引脚 16Gbps、能效提升超 20%，抢在三星前面",
+    summary:
+      "2026 年 12 月 27 日，SK 海力士在韩国首尔发布官方新闻稿，宣布完成面向 AI 的下一代超高性能 DRAM 产品 HBM4E 开发并提前启动量产。首款量产产品为 8 层 32GB HBM4E（8 颗 32Gb DRAM 堆叠），单引脚速率超过 16Gbps，能效较上一代 HBM4 提升 20% 以上，采用第六代 10nm 级（1c）工艺 32Gb DRAM、12nm 基底裸片与先进 MR-MUF 封装。公司总裁兼 AI Infra 负责人 Justin Kim（金柱善）表示，提前量产是为了向多家全球客户批量提供用于认证的量产级产品并配合其上市日程；今年 6 月已向客户提供 12 层 48GB HBM4E 样品，因客户需求转向 8 层产品而提前量产时点。公司未披露客户名称与大规模出货时间表，后续将同步扩大 8 层与 12 层标准型供应并开发定制 HBM。三星电子计划 2027 年上半年量产 HBM4E。",
+    keyPoints: [
+      "12-27 SK 海力士官方宣布完成 HBM4E 开发并提前启动量产，首款为 8 层 32GB 产品",
+      "单引脚速率超 16Gbps、能效较 HBM4 提升 20% 以上，采用 1c 工艺 32Gb DRAM、12nm 基底裸片与先进 MR-MUF",
+      "公司称提前量产因客户需求从 12 层转向 8 层；今年 6 月已交付 12 层 48GB 样品",
+      "总裁 Justin Kim 表示将向多家全球客户提供量产级产品用于认证，未披露客户名与大规模出货时间表",
+      "三星计划 2027 年上半年量产 HBM4E；Omdia 预计明年 HBM 供应价将比今年高 50% 至 90%",
+    ],
+    org: "SK 海力士（SK hynix）",
+    category: "硬件航天",
+    date: "2026-12-27",
+    heat: 84,
+    authority: "official",
+    precision: "exact",
+    sourceName: "SK 海力士官方新闻中心（2026-12-27，首尔）",
+    sourceUrl: "https://news.skhynix.com/en/mass-production-hbm4e",
+    refs: [
+      { name: "SK 海力士中文新闻稿", url: "https://news.skhynix.com/cn/mass-production-hbm4e/" },
+      { name: "财联社（12-27 07:45）", url: "https://www.cls.cn/detail/2573571" },
+      { name: "证券时报（12-27 17:55）", url: "https://www.stcn.com/article/detail/4397397.html" },
+    ],
+  },
+  {
+    id: "omdia-hbm-price-nvidia-share-1227",
+    title: "Omdia：明年 HBM 供应价要涨 50%—90%，英伟达在总需求中的份额两年掉 28 个百分点",
+    summary:
+      "2026 年 12 月 27 日，财联社报道市场研究公司 Omdia 报告预测：随着 AI 芯片需求转向 AMD 与定制芯片，英伟达在 HBM 总需求中的份额将从 2025 年的 71% 降至 2026 年的 57%、2027 年进一步降至 43%，两年下降 28 个百分点；2027 年 HBM 供应价格预计比 2026 年高出 50% 至 90%，但英伟达需求不确定性可能从 2028 年起对价格形成下行压力。报告称 2026 至 2027 年 HBM 市场已由长期供应协议锁定，短期供货商收入不易受订单下滑冲击。Counterpoint 数据显示 2026 年三季度 SK 海力士 HBM 收入份额 44%、三星 35%，预计三星明年份额升至 40%；客户也在更多采用 8 层 HBM 而非 12 层，以在有限供应下生产更多 AI 加速器。",
+    keyPoints: [
+      "12-27 财联社报道 Omdia 报告：英伟达 HBM 总需求份额 71%→57%→43%，两年降 28 个百分点",
+      "2027 年 HBM 供应价预计比 2026 年高 50% 至 90%，2028 年起或面临需求不确定性带来的下行压力",
+      "2026—2027 年 HBM 市场已由长期供应协议保障，短期供货商收入不易受订单波动冲击",
+      "Counterpoint：三季度 SK 海力士 HBM 收入份额 44%、三星 35%，预计三星明年升至 40%",
+      "TrendForce 预计客户更多选用 8 层 HBM 而非 12 层，以在有限供应下生产更多 AI 加速器",
+    ],
+    org: "Omdia / Counterpoint Research / TrendForce",
+    category: "行业动态",
+    date: "2026-12-27",
+    heat: 70,
+    authority: "verified",
+    precision: "exact",
+    sourceName: "财联社（2026-12-27，据 Omdia 报告，非官方公告）",
+    sourceUrl: "https://www.cls.cn/detail/2573605",
+    refs: [
+      { name: "财联社快讯（12-27）", url: "https://www.cls.cn/detail/2573643" },
+      { name: "证券时报（12-27 17:55，含 Omdia 价格预测）", url: "https://www.stcn.com/article/detail/4397397.html" },
+    ],
+  },
+
   {
     id: "caixin-ai-hackers-50-payment-providers-1226",
     title: "黑客借 AI 攻破 50 多家支付机构银企直连端口，一家企业被盗划「大几百万元」",
