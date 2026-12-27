@@ -13,6 +13,16 @@ export interface BlogPost {
 /** 全部文章，按日期降序（最新在最前） */
 export const blogPosts: BlogPost[] = [
   {
+    title: "把没发表的想法聊给 AI，他收到了对方的邮件",
+    date: "2026-12-28",
+    url: "/blog/2026-12-28-claude-professor-email.html",
+  },
+  {
+    title: "AI 快能破密码了，谷歌先给自己上了三道锁",
+    date: "2026-12-28",
+    url: "/blog/2026-12-28-gemini-cryptanalysis-guardrails.html",
+  },
+  {
     title: "77 万条未读消息，全是 AI 假专家",
     date: "2026-12-27",
     url: "/blog/2026-12-27-ai-fake-doctors-health-scam.html",
