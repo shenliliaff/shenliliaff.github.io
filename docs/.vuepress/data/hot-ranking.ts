@@ -60,10 +60,86 @@ export interface HotItem {
   article?: string;
 }
 
-export const hotRankingUpdatedAt = "2026-12-27";
+export const hotRankingUpdatedAt = "2026-12-28";
 
 /** 榜单数据：组件按 date 降序（最新在上）渲染，同日按 heat 降序 */
 export const hotRanking: HotItem[] = [
+  {
+    id: "google-deepmind-gemini-cryptanalysis-safeguards-1227",
+    title: "谷歌给 Gemini 加装密码分析护栏：破解主流加密、削弱数学假设、缩小复杂性类差距三类请求全拦",
+    summary:
+      "2026 年 12 月 27 日，Google DeepMind 在官方博客发布《Dedicated cryptanalysis safeguards for Gemini》，宣布已在最新的 Gemini Carbon 和 Neon 模型上开始部署专项防护，并更新《生成式 AI 禁止使用政策》，明确禁止用其模型降低广泛使用的密码学安全性。护栏针对三类请求：破解广泛使用的加密方案、削弱密码学赖以成立的计算困难性假设、以影响密码学安全的方式缩小计算复杂性类之间的差距——后两条把边界延伸到部分基础数学与复杂性理论研究，引发「连 P=NP 都不让证了吗」的争议。此举与 12 月 2 日美国国家安全局、网络安全和基础设施安全局、国家网络总监办公室联合发布的后量子迁移警告一脉相承；12 月 3 日谷歌与亚马逊、Anthropic、苹果、Cloudflare、微软、OpenAI、甲骨文共 8 家联署支持迁移，谷歌已把自身后量子密码迁移目标提前至 2029 年。谷歌强调防御性安全、代码迁移、密码学教学与数学证明验证（含 AlphaProof Code 形式化验证 Signal 协议）仍可用，但承认基于 AI 的护栏偶尔会产生不必要的拒答，未说明对违规用户的具体处置。",
+    keyPoints: [
+      "12-27 Google DeepMind 官方宣布在 Gemini Carbon 与 Neon 上部署密码分析专项护栏，并更新禁止使用政策",
+      "三条红线：破解主流加密方案、削弱密码学计算困难性假设、以影响密码安全的方式缩小计算复杂性类差距",
+      "后两条把限制伸进基础数学与计算复杂性研究，社区随即联想到悬赏 100 万美元的 P vs NP 难题",
+      "背景是 12-02 美国 NSA/CISA/ONCD 后量子迁移警告与 12-03 八家科技巨头联署，谷歌目标 2029 年完成迁移",
+      "防御性安全、后量子代码迁移、密码学教学与数学证明仍开放，但谷歌承认护栏会造成不必要的误拒",
+    ],
+    org: "Google DeepMind",
+    category: "安全对齐",
+    date: "2026-12-27",
+    heat: 92,
+    authority: "official",
+    precision: "exact",
+    sourceName: "Google DeepMind 官方博客《Dedicated cryptanalysis safeguards for Gemini》（2026-12-27）",
+    sourceUrl: "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+    refs: [
+      { name: "凤凰网科技援引路透社（12-28）", url: "https://www.163.com/dy/article/LF7G75SM0556I485.html" },
+      { name: "新浪财经（12-28）", url: "https://finance.sina.com.cn/stock/hkstock/ggscyd/2026-12-28/doc-inkfrrkr5355510.shtml" },
+    ],
+    article: "2026-12-28-gemini-cryptanalysis-guardrails.html",
+  },
+  {
+    id: "seoul-university-professor-quits-claude-1227",
+    title: "首尔大学教授把未发表科研构想聊给 Claude，随后收到 Anthropic 员工内容重合邮件，宣布停用",
+    summary:
+      "2026 年 12 月 27 日，韩联社报道、中新经纬与 IT 之家等转载：韩国首尔大学生命科学部副教授、计算生物学家马丁·施泰因内格（Martin Steinegger）宣布停止使用 Anthropic 的 Claude。他表示此前曾在 Claude 中讨论尚未公开的科研构想，最近收到一封 Anthropic 员工主动发来的邮件，两者内容存在明显重合；他同时强调无法证明两件事之间存在因果关系，但信任已「彻底动摇」，计划转向其他模型。施泰因内格还指出，Anthropic 的安全限制频繁阻碍正当的计算生物学研究，而 AI 企业亲自下场做科研（Anthropic 近期在旧金山设立由 AI 与机器人做实验的生物学实验室）让信息不对称更加突出。韩国国家科学 AI 研究中心负责人柳永均担忧，全球知识资源可能向少数 AI 企业集中。Anthropic 曾于 2025 年 8 月宣布默认用消费者账户聊天与代码会话训练模型，需主动退出。",
+    keyPoints: [
+      "12-27 韩联社报道：首尔大学计算生物学副教授 Martin Steinegger 宣布停用 Claude",
+      "他曾把未发表科研构想输入 Claude，随后收到 Anthropic 员工内容明显重合的邮件，但自述无法证明因果",
+      "他另指 Anthropic 的安全限制频繁阻碍正当计算生物学研究，已考虑转向 Gemini 与开源模型",
+      "Anthropic 近期在旧金山设 AI 与机器人做实验的生物学实验室，被指与科研用户形成竞争关系",
+      "韩国国家科学 AI 研究中心警告全球知识资源向少数 AI 企业集中；2025-08 起消费账户聊天默认用于训练需主动退出",
+    ],
+    org: "首尔大学 / Anthropic",
+    category: "安全对齐",
+    date: "2026-12-27",
+    heat: 90,
+    authority: "verified",
+    precision: "exact",
+    sourceName: "IT之家报道（据韩联社，非官方公告）",
+    sourceUrl: "https://www.ithome.com/1/048/160.htm",
+    refs: [
+      { name: "中新经纬（12-27）", url: "https://www.jwview.com/jingwei/html/m/12-27/702139.shtml" },
+      { name: "澎湃新闻（12-27）", url: "https://www.thepaper.cn/newsDetail_forward_34798119" },
+    ],
+    article: "2026-12-28-claude-professor-email.html",
+  },
+  {
+    id: "byd-horizon-five-year-partnership-1227",
+    title: "比亚迪拟再投 7.8 亿港元增持地平线，签五年全栈合作，智驾与具身智能绑在一起",
+    summary:
+      "2026 年 12 月 27 日晚，地平线发布公告披露：12 月 25 日与比亚迪签署为期五年的全方位战略合作协议，同时比亚迪将进一步增持股份。双方合作覆盖智能驾驶、智能座舱、前沿车规级半导体并拓展至具身智能，还包括供应链安全合规、海外协同与品牌合作。认购协议显示，比亚迪拟以每股 3.439 港元认购约 1.134 亿股 B 类普通股，约 3.9 亿港元；地平线另发行约 0.929 亿份非上市认股权证，初始行使价 4.20 港元（较认购价溢价约 22.1%），若悉数行使潜在投资总金额约 7.8 亿港元（约 1 亿美元），比亚迪承诺交割后一年内禁售。",
+    keyPoints: [
+      "12-27 晚地平线公告：12-25 与比亚迪签署五年全方位战略合作协议，比亚迪拟继续增持",
+      "比亚迪以 3.439 港元/股认购约 1.134 亿股 B 类普通股，涉资约 3.9 亿港元，承诺一年内禁售",
+      "另获约 0.929 亿份认股权证，行使价 4.20 港元溢价 22.1%，悉数行使后潜在总投资约 7.8 亿港元（约 1 亿美元）",
+      "合作从智能驾驶、智能座舱、车规级芯片延伸到具身智能与海外供应链合规",
+      "这是国产车企与智驾芯片供应商在出口管制收紧背景下的深度绑定",
+    ],
+    org: "比亚迪 / 地平线",
+    category: "行业动态",
+    date: "2026-12-27",
+    heat: 82,
+    authority: "verified",
+    precision: "exact",
+    sourceName: "中国基金报报道（据地平线 12-27 晚公告，非官方公告）",
+    sourceUrl: "https://finance.eastmoney.com/a/202612273965278291.html",
+    refs: [
+      { name: "上海证券报·中国证券网（12-27）", url: "https://www.cnstock.com/commonDetail/848143?commTag=true" },
+    ],
+  },
   {
     id: "cctv-focus-interview-ai-fake-health-experts-1227",
     title: "央视《焦点访谈》起底 AI 假专家：88 岁老人被拉进 1900 个群，一条带货视频报价 29 万",
