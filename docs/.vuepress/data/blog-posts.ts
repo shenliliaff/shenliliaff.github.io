@@ -13,6 +13,11 @@ export interface BlogPost {
 /** 全部文章，按日期降序（最新在最前） */
 export const blogPosts: BlogPost[] = [
   {
+    title: "电脑半夜替贼挖矿，连你的 Token 都偷了",
+    date: "2026-12-28",
+    url: "/blog/2026-12-28-your-pc-mines-at-night.html",
+  },
+  {
     title: "把没发表的想法聊给 AI，他收到了对方的邮件",
     date: "2026-12-28",
     url: "/blog/2026-12-28-claude-professor-email.html",
