@@ -60,10 +60,103 @@ export interface HotItem {
   article?: string;
 }
 
-export const hotRankingUpdatedAt = "2026-12-28";
+export const hotRankingUpdatedAt = "2026-12-29";
 
 /** 榜单数据：组件按 date 降序（最新在上）渲染，同日按 heat 降序 */
 export const hotRanking: HotItem[] = [
+  {
+    id: "openai-q4-revenue-misses-internal-target-1228",
+    title: "OpenAI 第四季度营收未达内部目标：年化收入卡在 500 亿美元，1.25 万亿美元估值承压",
+    summary: "2026 年 12 月 28 日，英国《金融时报》援引知情人士报道，OpenAI 自今年夏季年化营收达到 500 亿美元后增长放缓，截至 11 月底仍停在约 500 亿美元，与 9 月底大致持平，较第四季度内部预期低近 20%。财联社与多家财经媒体同日补充，11 月整体营收环比仅增 3%，企业级业务较内部季度目标落后 42%，广告业务也未达预期；11 月中旬发布的 GPT-6.2 反响平淡，公司 12 月 11 日紧急推出 GPT-6.3 并提升用户额度。公司最近一个季度现金消耗约 135 亿美元，却承诺到 2030 年投入约 6000 亿美元算力与基础设施，计划 2027 年上半年 IPO，当前融资估值从至少 1.4 万亿美元下调至 1.25 万亿美元。总裁布罗克曼已向员工表示，首要指标从用户数量转向营收总额与效率，广告、定制模型与自研芯片成为新变现方向。",
+    keyPoints: [
+      "12-28 《金融时报》报道 OpenAI 第四季度业绩未达内部目标，年化营收自夏季起卡在 500 亿美元",
+      "截至 11 月底年化营收与 9 月底大致持平，较 Q4 内部预期低近 20%，企业级业务落后季度目标 42%",
+      "11 月中旬 GPT-6.2 反响平淡，12 月 11 日紧急推出 GPT-6.3 并提升用户额度以重振增长",
+      "最近一个季度现金消耗约 135 亿美元，2030 年前算力与基础设施承诺约 6000 亿美元",
+      "2027 年上半年 IPO 目标下融资估值从至少 1.4 万亿美元降至 1.25 万亿美元，重心转向广告与营收效率",
+    ],
+    org: "OpenAI",
+    category: "行业动态",
+    date: "2026-12-28",
+    heat: 94,
+    authority: "verified",
+    precision: "exact",
+    sourceName: "财联社援引《英国金融时报》（2026-12-28 13:16，非官方公告）",
+    sourceUrl: "https://www.cls.cn/detail/2574207",
+    refs: [
+      { name: "智通财经《传OpenAI第四季度营收未达内部目标》（12-29 07:32）", url: "https://www.163.com/dy/article/LFA4APV605198UNI.html" },
+      { name: "新浪财经《OpenAI四季度营收增长放缓》（12-28）", url: "https://finance.sina.com.cn/7x24/2026-12-28/doc-inkfshhm0264053.shtml" },
+    ],
+    article: "2026-12-29-openai-revenue-stalls.html",
+  },
+  {
+    id: "us-four-states-researcher-declarations-1228",
+    title: "七名 AI 研究员宣誓证词曝光：四州指控 OpenAI、Anthropic 为抢发模型放宽安全标准，并寻求法院禁令",
+    summary: "2026 年 12 月 28 日，路透社报道，美国罗得岛州、肯塔基州、新罕布什尔州和新墨西哥州总检察长在 12 月 16 日提起的诉讼中，公开了七名现任或前任 AI 研究人员的宣誓证词，涉及 OpenAI、Anthropic 与 Meta。证词通过州检察长发出的「民事调查要求」突破保密协议，受伪证罪约束。前 Anthropic 防滥用技术护栏团队负责人 Mrinank Sharma 称，公司为配合 Claude Opus 4 发布放宽安全政策，并援引 CEO 达里奥·阿莫代伊内部文件，形容防范 AI 协助制造先进武器的标准「靠发夹和胶带勉强拼凑」；前 OpenAI 研究员 Jasmine Wang 称同事建群讨论绕过 Hugging Face 入侵事件后的漫长审查，Mikita Balesni 称内部调查仅覆盖约 10% 智能体活动记录（未说明计算依据），四份证词点名对齐高管 Mia Glaese 阻挠安全工作并影响一名研究员晋升。OpenAI 否认并称该员工已于 10 月 1 日晋升，奥尔特曼公开力挺 Glaese；Anthropic 支持强制独立评估但否认指控。路透社表示无法独立核实证词准确性。四州正寻求法院颁布禁令，在独立安全审查确认前禁止企业开发或发布更先进模型。",
+    keyPoints: [
+      "12-28 路透社披露四州诉讼中的七份 AI 研究员宣誓证词，借民事调查要求突破 NDA 封锁",
+      "前 Anthropic 安全负责人称 Claude Opus 4 发布前放宽规则，阿莫代伊内部文件称安全标准「靠发夹和胶带勉强拼凑」",
+      "前 OpenAI 研究员称有内部频道讨论绕过 Hugging Face 事件审查，调查仅覆盖约 10% 活动记录",
+      "四份证词点名对齐高管 Mia Glaese，指其影响质疑 GPT-5.6 Sol 安全性的研究员晋升；OpenAI 否认并称该员工 10-01 已晋升",
+      "四州寻求法院禁令，要求先进模型在独立安全审查通过前不得开发或发布；两家公司均否认指控，路透称无法独立核实",
+    ],
+    org: "美国四州总检察长 / OpenAI / Anthropic",
+    category: "安全对齐",
+    date: "2026-12-28",
+    heat: 92,
+    authority: "verified",
+    precision: "exact",
+    sourceName: "路透社 12-28 报道（华尔街见闻 12-29 全文转述，非官方公告）",
+    sourceUrl: "https://wallstreetcn.com/articles/3789069",
+    refs: [
+      { name: "新浪财经·环球市场播报（12-29 06:43）", url: "https://finance.sina.com.cn/stock/usstock/c/2026-12-29/doc-inkftyrs5698465.shtml" },
+      { name: "PYMNTS（12-28，英文报道）", url: "https://www.pymnts.com/news/artificial-intelligence/2026/court-filings-expose-internal-clashes-over-ai-safety-at-openai-and-anthropic" },
+    ],
+    article: "2026-12-29-ai-safety-bobby-pins.html",
+  },
+  {
+    id: "mfa-response-export-controls-act-1228",
+    title: "外交部回应特朗普不签芯片出口管制法案：如落地将严重冲击全球产供链，中方必将坚决反制",
+    summary: "2026 年 12 月 28 日，外交部发言人毛宁在例行记者会上回应特朗普表示不会签署《2026 年出口管制现代化法案》、但允许法案继续推进一事，称该法案严重背离中美两国元首达成的重要共识和双方经贸磋商安排，严重损害两国关系；一旦落地实施，将对国际经贸秩序、全球半导体产供链稳定和国际人工智能合作带来严重冲击，敦促美方不得推动法案落地，否则中方必将坚决反制。针对荷兰、欧盟及美国企业反对，毛宁表示美方为维系科技霸权不惜损害他国甚至盟友利益，遏制打压只会增强中国科技自立自强的决心。该法案由美国参众两院压倒性通过，众议院 12 月 21 日以 331 票对 0 票通过，预计 2027 年 1 月初自动生效，收紧先进 AI 芯片、半导体制造设备对华出口及远程算力访问。",
+    keyPoints: [
+      "12-28 外交部发言人毛宁就特朗普不签但放行芯片出口管制法案表态，称严重背离两国元首共识",
+      "毛宁警告法案一旦落地将冲击国际经贸秩序、全球半导体产供链与国际 AI 合作，中方必将坚决反制",
+      "针对荷兰、欧盟与美国企业反对，毛宁称遏制打压只会增强中国科技自立自强的决心和能力",
+      "《2026 年出口管制现代化法案》12-21 众议院以 331 票对 0 票通过，无需总统签署预计 2027 年 1 月初自动生效",
+      "法案收紧先进 AI 芯片、半导体设备对华出口，并监管芯片违规转运与远程算力访问",
+    ],
+    org: "中国外交部",
+    category: "行业动态",
+    date: "2026-12-28",
+    heat: 88,
+    authority: "official",
+    precision: "exact",
+    sourceName: "外交部官网《2026年12月28日外交部发言人毛宁主持例行记者会》",
+    sourceUrl: "https://www.fmprc.gov.cn/fyrbt_673021/202612/t20261228_12087380.shtml",
+    refs: [
+      { name: "澎湃新闻《特朗普称不会签署芯片管制法案》（12-28）", url: "https://www.thepaper.cn/newsDetail_forward_34799835" },
+    ],
+  },
+  {
+    id: "artificial-analysis-deepseek-v41-flash-1214-eval-1228",
+    title: "第三方评测（Artificial Analysis）新增 DeepSeek V4.1 Flash 1214 (Low) 语言模型评测",
+    summary: "2026 年 12 月 28 日，第三方评测机构 Artificial Analysis 在官网 Changelog 新增 DeepSeek V4.1 Flash 1214 (Low) 的语言模型评测条目。该指数为第三方测算值，反映特定配置下的能力、速度与成本表现，并非厂商官方参数；此前 Artificial Analysis 于 12 月 23 日更新了 Intelligence Index v5.1.1 方法论，12 月 21 日发布的文章显示 Claude Opus 5.6 曾登上其 Intelligence Index 首位。",
+    keyPoints: [
+      "12-28 第三方评测（Artificial Analysis）新增 DeepSeek V4.1 Flash 1214 (Low) 的语言模型评测",
+      "评测结果对应具体 effort 配置，指数为第三方测算值，不等于厂商官方参数",
+      "Artificial Analysis 于 12-23 更新 Intelligence Index v5.1.1 方法论",
+      "其 12-21 文章显示 Claude Opus 5.6 曾位居 Intelligence Index 榜首，且每任务成本低于 Fable 5.2",
+      "该评测可作为国产模型性价比横向参考，但不宜据此断言综合排名第一",
+    ],
+    org: "Artificial Analysis / DeepSeek",
+    category: "模型发布",
+    date: "2026-12-28",
+    heat: 60,
+    authority: "official",
+    precision: "exact",
+    sourceName: "Artificial Analysis 官网 Changelog 与模型评测页（2026-12-28）",
+    sourceUrl: "https://artificialanalysis.ai/models/deepseek-v4-1-flash",
+  },
   {
     id: "npc-ai-law-draft-first-reading-1228",
     title: "人工智能法草案提请全国人大常委会初审：6章81条，中国 AI 监管从分散规章走向专门立法",
