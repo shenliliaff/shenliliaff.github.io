@@ -13,6 +13,16 @@ export interface BlogPost {
 /** 全部文章，按日期降序（最新在最前） */
 export const blogPosts: BlogPost[] = [
   {
+    title: "12 亿人在用，OpenAI 收入卡在 500 亿美元",
+    date: "2026-12-29",
+    url: "/blog/2026-12-29-openai-revenue-stalls.html",
+  },
+  {
+    title: "发夹和胶带撑着 AI 安全，四州要叫停新模型",
+    date: "2026-12-29",
+    url: "/blog/2026-12-29-ai-safety-bobby-pins.html",
+  },
+  {
     title: "电脑半夜替贼挖矿，连你的 Token 都偷了",
     date: "2026-12-28",
     url: "/blog/2026-12-28-your-pc-mines-at-night.html",
