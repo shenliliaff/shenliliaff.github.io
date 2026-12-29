@@ -13,6 +13,11 @@ export interface BlogPost {
 /** 全部文章，按日期降序（最新在最前） */
 export const blogPosts: BlogPost[] = [
   {
+    title: "腾讯小元能替你点外卖，注销它连元宝一起没了",
+    date: "2026-12-29",
+    url: "/blog/2026-12-29-xiaoyuan-invite-code.html",
+  },
+  {
     title: "12 亿人在用，OpenAI 收入卡在 500 亿美元",
     date: "2026-12-29",
     url: "/blog/2026-12-29-openai-revenue-stalls.html",

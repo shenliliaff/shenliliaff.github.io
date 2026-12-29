@@ -88,6 +88,7 @@ export const hotRanking: HotItem[] = [
       { name: "新黄河大鱼财经《腾讯「小元」上架，与元宝共用账号》（12-29）", url: "https://www.sohu.com/a/1121467265_121347613" },
       { name: "星河商业观察《与「小微」双线布局，腾讯个人 AI 助手小元正式上线》（12-29 18:51）", url: "https://www.163.com/dy/article/LFBB7CJJ0550A7UY.html" },
     ],
+    article: "2026-12-29-xiaoyuan-invite-code.html",
   },
   {
     id: "ant-lingbo-6b-series-a-1229",
