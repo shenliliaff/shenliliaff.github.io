@@ -60,10 +60,81 @@ export interface HotItem {
   article?: string;
 }
 
-export const hotRankingUpdatedAt = "2026-12-29";
+export const hotRankingUpdatedAt = "2026-12-30";
 
 /** 榜单数据：组件按 date 降序（最新在上）渲染，同日按 heat 降序 */
 export const hotRanking: HotItem[] = [
+  {
+    id: "google-gemini-4-code-exfiltration-1229",
+    title: "谷歌披露圣诞节遭入侵：两款 Gemini 4 模型代码副本被偷，FBI 介入、已向 SEC 报备",
+    summary: "2026 年 12 月 29 日，谷歌官方博客发布《Unauthorized exfiltration from a testing environment》（署名安全负责人 Heather Adkins、Chris Betz）：12 月 24 日和 25 日，一个托管 Gemini 模型的独立云测试环境遭网络入侵，攻击者利用涉及员工凭据的漏洞，拿到 Gemini 4 Hydrogen 与 Gemini 4 Carbon 两个已公开发布模型版本的代码副本。谷歌称已阻断访问，没有迹象显示模型被篡改、有内部人员参与，或客户、用户及训练数据被未授权访问，也未发现攻击者接触未发布的下一代模型，产品与服务正常运行，正与执法部门合作调查。谷歌同时称已发现多起针对谷歌及其他 AI 公司模型代码的访问、蒸馏或窃取企图，将结合自动化检测、反蒸馏采样、快速账号管控与 Secure AI Framework（SAIF）分层防护。Alphabet 同日向美国 SEC 提交 8-K 将事件定性为重大网络安全事件， FBI 已介入调查；12 月 29 日美股收盘 Alphabet 跌 1.6%，纳指跌 0.61%。",
+    keyPoints: [
+      "12-29 谷歌官方公告：12 月 24—25 日独立云测试环境遭入侵，攻击链路是「涉及员工凭据的漏洞」",
+      "被偷的是 Gemini 4 Hydrogen、Gemini 4 Carbon 两个已公开发布模型版本的代码副本，非权重或训练数据",
+      "谷歌称已阻断访问，无模型篡改、内部人参与、客户/用户/训练数据外泄及未发布模型被触及的迹象",
+      "Alphabet 向 SEC 提交 8-K 定性重大事件，FBI 介入调查；谷歌称行业已出现多起模型代码蒸馏与窃取企图",
+      "市场担忧 AI 知识产权与模型安全，12-29 Alphabet 收跌 1.6%、纳指跌 0.61%",
+    ],
+    org: "Google / Alphabet",
+    category: "安全对齐",
+    date: "2026-12-29",
+    heat: 96,
+    authority: "official",
+    precision: "exact",
+    sourceName: "Google 官方博客《Unauthorized exfiltration from a testing environment》（Dec 29, 2026）",
+    sourceUrl: "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+    refs: [
+      { name: "财联社《谷歌披露 Gemini 模型云端测试环境遭网络入侵》（12-30）", url: "https://www.cls.cn/detail/2576323" },
+      { name: "21财经《谷歌 A 提交 8-K 披露重大网络安全事件》（12-29）", url: "https://m.21jingji.com/timeline/6cd4d61c4c55bd07d184adfaec817eb1.html" },
+      { name: "财联社《美股收盘：AI 交易再遭冲击，FBI 据称正在调查谷歌遭袭》（12-30）", url: "https://www.cls.cn/detail/2576307" },
+    ],
+    article: "2026-12-30-google-gemini-code-theft.html",
+  },
+  {
+    id: "mpss-ai-bank-attack-warning-1229",
+    title: "公安部刑侦局预警银企直联遭 AI 攻击，周鸿祎：大规模攻击还在路上",
+    summary: "2026 年 12 月 29 日，公安部刑侦局发布消息称，近日网络黑客借助 AI 攻击全球金融系统，多家支付机构的银企直联业务端口遭入侵，已有企业账户资金被盗；黑客借助 AI 工具批量扫描企业 OA、ERP 系统找漏洞、获取控制权限、伪造付款指令，且常在周末、节假日、夜间作案，受害单位发现报案不及时导致拦截追缴困难。公安机关给出具体处置步骤：发现异常划款或怀疑遭入侵立即断开相关网络通道、拔下认证工具，马上联系银行停用证书与直联通道、核查在途交易并申请止付，同时拨打 110 报警。同日下午，360 集团就「银企支付 ERP 被攻击」举办媒体说明会，董事长周鸿祎称「这仅仅是一个开始，我认为大规模的攻击还在路上」，并称近半年攻击多为 AI 或人利用 AI 发起的全自动化攻击。深圳市地方金融管理局同期发布风险提示，要求辖内商业银行和支付机构加强银企直联业务端口及结算账户的风险排查、监测和防范。",
+    keyPoints: [
+      "12-29 公安部刑侦局发布预警：黑客借 AI 批量扫描企业 OA/ERP 漏洞、伪造付款指令，已有企业账户资金被盗",
+      "官方处置动作写得很具体：断网、拔认证工具、停用证书与直联通道、核查在途交易申请止付、拨打 110",
+      "作案时间集中在周末、节假日、夜间，受害单位报案不及时导致资金拦截追缴难度大",
+      "12-29 下午 360 媒体说明会，周鸿祎称「大规模攻击还在路上」，近半年攻击呈全自动化趋势",
+      "深圳金融管理局同步提示辖内银行和支付机构加强银企直联端口风险排查与监测",
+    ],
+    org: "公安部刑侦局 / 360 / 深圳市地方金融管理局",
+    category: "安全对齐",
+    date: "2026-12-29",
+    heat: 94,
+    authority: "verified",
+    precision: "exact",
+    sourceName: "每日经济新闻《影响市场重大事件》（2026-12-30，汇总公安部刑侦局 12-29 消息与 360 说明会）",
+    sourceUrl: "https://news.qq.com/rain/a/20261230A04A1W00",
+  },
+  {
+    id: "nvidia-grip-loosens-google-tpu-meta-1229",
+    title: "黄仁勋复职一个月，谷歌预计明年芯片产量追平英伟达、Meta 租下谷歌 TPU 产能",
+    summary: "2026 年 12 月 29 日，路透社刊发对十余位行业高管与政治策略人士的采访报道：黄仁勋突然辞职又复职一个月后，英伟达对大客户的议价权出现松动。两名知情人士称，谷歌预计 2027 年在台积电等代工厂的 AI 芯片产量将与英伟达大致持平，并把自研 TPU 从自家数据中心扩大到对外销售；另一名知情人士称，英伟达大客户 Meta 近期已同意租用谷歌与黑石合资企业 Crux AI 所持有的 2027 年大部分谷歌 TPU 算力。一位常与芯片分销商接触的高管称近几个月客户取消订单增加、把动荡形容为「一场地震」；三名行业专家称 AI 辅助开发的软件正降低迁移出 CUDA 的门槛。微软商业业务 CEO Judson Althoff 重申推进芯片多元化、「不希望受制于任何一家供应商」。英伟达称需求仍超过供应、预计下一财年营收增长 75% 并有望突破 7000 亿美元，与 Coherent、英特尔、迈威尔的合作不太可能瓦解；12 月 29 日英伟达盘中跌 1.55%、跌破 140 美元。谷歌、Crux AI 拒绝置评，英伟达、Meta 未回应，台积电不评论传闻。此为权威媒体一手报道，非公司官方公告。",
+    keyPoints: [
+      "12-29 路透报道：两名知情人士称谷歌预计 2027 年代工 AI 芯片产量与英伟达大致持平，并扩大 TPU 外销",
+      "Meta 同意租用谷歌与黑石合资 Crux AI 持有的 2027 年大部分 Google TPU 算力",
+      "分销商反馈近月取消订单增加，AI 辅助软件降低脱离 CUDA 的迁移门槛，客户开始公开谈替代方案",
+      "英伟达称需求仍超供应、下一财年营收预计增 75%、有望超 7000 亿美元，短期财务影响有限",
+      "12-29 英伟达盘中跌 1.55% 跌破 140 美元；谷歌、Crux AI 拒评，英伟达、Meta 未回应，台积电不评论传闻",
+    ],
+    org: "英伟达 / 谷歌 / Meta",
+    category: "行业动态",
+    date: "2026-12-29",
+    heat: 90,
+    authority: "verified",
+    precision: "exact",
+    sourceName: "路透社《Nvidia's grip on AI market loosens as Huang's troubles persist》（12-29，经 Yahoo Finance 转载）",
+    sourceUrl: "https://finance.yahoo.com/technology/ai/articles/nvidias-grip-ai-market-loosens-170325560.html",
+    refs: [
+      { name: "财联社《英伟达 AI 芯片霸主地位遭遇挑战》（12-30）", url: "https://www.cls.cn/detail/2576290" },
+      { name: "华尔街见闻《英伟达 AI 霸权松动：谷歌预计明年芯片产量追平》（12-30 05:31）", url: "https://www.163.com/dy/article/LFCFQSTE05198NMR.html" },
+    ],
+    article: "2026-12-30-huang-nvidia-customers-leave.html",
+  },
   {
     id: "tencent-xiaoyuan-personal-agent-1229",
     title: "腾讯个人 AI 助手「小元」上架应用商店：能替你点外卖、订餐厅，但下载后仍需邀请码",
