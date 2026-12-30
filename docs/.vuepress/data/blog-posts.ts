@@ -13,6 +13,21 @@ export interface BlogPost {
 /** 全部文章，按日期降序（最新在最前） */
 export const blogPosts: BlogPost[] = [
   {
+    title: "4 天涨 341%，3 天跌掉 80%",
+    date: "2026-12-30",
+    url: "/blog/2026-12-30-hk-ai-lockup-crash.html",
+  },
+  {
+    title: "黄仁勋回来一个月，大客户开始找谷歌了",
+    date: "2026-12-30",
+    url: "/blog/2026-12-30-huang-nvidia-customers-leave.html",
+  },
+  {
+    title: "圣诞两天，谷歌两款 AI 代码被偷走",
+    date: "2026-12-30",
+    url: "/blog/2026-12-30-google-gemini-code-theft.html",
+  },
+  {
     title: "腾讯小元能替你点外卖，注销它连元宝一起没了",
     date: "2026-12-29",
     url: "/blog/2026-12-29-xiaoyuan-invite-code.html",

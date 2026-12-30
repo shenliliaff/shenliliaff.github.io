@@ -88,7 +88,6 @@ export const hotRanking: HotItem[] = [
       { name: "中国证券报《「银企直联遭AI攻击」置于聚光灯下——银行加密没失效，钱是怎么没的？》（12-30）", url: "https://jnzstatic.cs.com.cn/zzb/htmlInfo/142010.html" },
       { name: "上证报中国证券网《中国支付清算协会回应黑客借AI攻击》（12-30）", url: "https://www.cnstock.com/commonDetail/849663" },
     ],
-    article: "2026-12-30-400-transfers-valid-signature.html",
   },
   {
     id: "hkma-ai-cyber-risk-resources-1230",
@@ -137,6 +136,7 @@ export const hotRanking: HotItem[] = [
       { name: "新浪财经《深演智能「瀑布式」下跌 连续三个交易日跌超40%》（12-30 13:56）", url: "https://finance.sina.com.cn/stock/hkstock/marketalerts/2026-12-30/doc-inkfwunq1467150.shtml" },
       { name: "搜狐财经《港股收评三大指数齐涨！汽车、中字头央企板块涨幅靠前》（12-30）", url: "https://www.sohu.com/a/1121919727_121059119" },
     ],
+    article: "2026-12-30-hk-ai-lockup-crash.html",
   },
   {
     id: "cac-personified-ai-safety-assessment-1230",
