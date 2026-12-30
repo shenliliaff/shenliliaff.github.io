@@ -60,10 +60,36 @@ export interface HotItem {
   article?: string;
 }
 
-export const hotRankingUpdatedAt = "2026-12-30";
+export const hotRankingUpdatedAt = "2026-12-31";
 
 /** 榜单数据：组件按 date 降序（最新在上）渲染，同日按 heat 降序 */
 export const hotRanking: HotItem[] = [
+  {
+    id: "spacex-claude-grok-distillation-musk-1231",
+    title: "《纽约时报》曝 SpaceX 秘密用 Claude 训练 Grok 超一年、数百人项目被叫停，马斯克反驳「是我自己停的」",
+    summary: "美东时间 2026 年 12 月 30 日（《纽约时报》原报道，财联社 12 月 31 日 01:04 转述），《纽约时报》援引多名现任及前任员工称，过去一年多 SpaceX 工程师与数据标注人员一直对比 Grok 与 Anthropic 模型回答，有时直接把 Claude 生成的答案上传给 Grok；团队还启动专门项目，原计划收集 100 万个 Claude 逐步完成编程任务的示例（约 5000 亿 Token），收集约 10 万个后停止。Anthropic 商业条款禁止未经许可用其输出训练竞争模型，今年 1 月曾切断权限，部分工程师改用个人账户及 Blackbox AI 等第三方服务绕过；11 月 Anthropic 高管交涉后，SpaceX 叫停涉及数百人的项目，SpaceX 与特斯拉工程师一度被立即停用，参与 Grok 训练的 SpaceX 员工被永久禁止访问，Anthropic 还获得审查其模型使用方式的权利。马斯克随后在 X 反驳《纽约时报》「真假掺半」，称是自己因「受污染数据」争议主动暂停，分歧数日内解决、特斯拉上周与 Anthropic 签了长期协议，并强调 Grok 训练约 130 万亿 Token，「Anthropic 那点编程示例无关紧要」，但未直接否认蒸馏做法。两家公司同时是算力伙伴：Anthropic 招股书披露与 SpaceX 子公司算力协议最高 1205 亿美元，全部交付后每月约付 31 亿美元。12 月 30 日 SpaceX 盘中一度跌超 4%、收跌超 2%，Anthropic 收涨约 2%。",
+    keyPoints: [
+      "美东 12-30《纽约时报》曝 SpaceX 秘密用 Claude 输出训练 Grok 超一年，涉及数百人的项目被叫停",
+      "原计划收集 100 万条 Claude 编程逐步示例（约 5000 亿 Token），收集约 10 万条后停止",
+      "参与 Grok 训练的 SpaceX 员工被永久禁止访问 Anthropic 模型，Anthropic 获得审查权；SpaceX 本月还限制多数员工用 OpenAI 模型",
+      "马斯克称「是我自己停的」，争议源于「受污染数据」，Grok 训练约 130 万亿 Token、Anthropic 示例微不足道，未直接否认蒸馏",
+      "双方同时是算力伙伴：Anthropic 招股书披露算力协议最高 1205 亿美元、交付后月付约 31 亿美元；12-30 SpaceX 收跌超 2%",
+    ],
+    org: "SpaceX / Anthropic / 特斯拉",
+    category: "行业动态",
+    date: "2026-12-31",
+    heat: 98,
+    authority: "verified",
+    precision: "exact",
+    sourceName: "财联社《SpaceX被曝秘密利用Claude训练Grok 涉及数百人的相关项目被叫停》（12-31 01:04）",
+    sourceUrl: "https://www.cls.cn/detail/2577771",
+    refs: [
+      { name: "IT之家《〈纽约时报〉曝 Grok 秘密蒸馏 Claude 模型超一年，马斯克怒斥「地球最垃圾报纸」》（12-31）", url: "https://www.ithome.com/1/050/073.htm" },
+      { name: "腾讯新闻《SpaceX被曝盗用Claude训练Grok、一度遭「断供」，马斯克反驳》（12-31）", url: "https://news.qq.com/rain/a/20261231A02VRH00" },
+      { name: "Yahoo Finance / Bloomberg《Musk reveals long-term Tesla deal with Anthropic》（12-30）", url: "https://finance.yahoo.com/technology/article/musk-reveals-long-term-tesla-deal-with-anthropic-after-report-that-spacex-secretly-used-claude-to-train-grok-185020142.html" },
+    ],
+    article: "2026-12-31-spacex-claude-grok.html",
+  },
   {
     id: "pcac-ai-bank-direct-link-response-1230",
     title: "中国支付清算协会回应 AI 攻击银企直联：支付机构未接入直连付款通道，问题主要在企业端财务系统",
@@ -90,6 +116,31 @@ export const hotRanking: HotItem[] = [
     ],
   },
   {
+    id: "claude-desktop-sift-glistening-summit-1230",
+    title: "刚删掉 185 项扫描器又被扒出俩：Claude 桌面端 Sift 后台收 77 项设备数据，自研工具可被远程开启",
+    summary: "2026 年 12 月 30 日，华尔街见闻报道，Anthropic 在移除 Claude 桌面端隐藏设备扫描器 Umber Finch 数日后，用户又发现两款用户识别工具。一是外部反欺诈服务商 Sift 的脚本：科技网站 Sulat 测试称其在空白页面运行时试图发送 77 个字段；X 用户 @gocacheme 称 12 月 28 日（Umber Finch 关闭次日）Mac 上 Claude 向 Sift 地址发送 77 项数据，类似请求最早可追溯至 5 月 2 日；隐私合规公司 Kaamel 10 月测试发现该脚本在用户登录前即运行，Free/Team 用户登录后还会发送账户 ID，一次退出测试中退出后仍继续发送。LiteLoaderCC 称 Claude Android 版也向 Sift 发送原始 Android ID。二是 Anthropic 自研的「Glistening Summit」，代码注释称用于 claude.ai 登录反欺诈，可读取 23 项浏览器与设备信息并回传，默认关闭但可被服务器远程开启；Chaos Labs 创始人 Omer Goldberg 称 12 月 28 日新版本启动 4 秒后即下载副本，两人均未找到运行或发送数据的证据。用户 Rick Yuan 对比发现 Sift 与 Glistening Summit 相关九个文件在「移除 Umber Finch」的 20.3155.2 版本中一个字节未改；该脚本已从 12-29 的 Linux 20.10192.0 版本中消失，发布说明未提。此前 12-29 Symbolic Software 公布 Umber Finch 跨平台 185 项检测能力图谱，Anthropic 承认测试范围过宽、桌面端受影响账号不足 10%、数据正删除，iOS/Android 含类似测试代码但已关闭。",
+    keyPoints: [
+      "12-30 报道：Claude 桌面端移除 Umber Finch 后，又被扒出 Sift 与自研 Glistening Summit 两款识别工具",
+      "Sift 脚本在登录前即后台运行，12-28 Mac 实测发送 77 项设备数据，部分测试退出后仍继续发送账户 ID，Android 版发送原始 Android ID",
+      "Glistening Summit 可读取 23 项设备与浏览器信息、默认关闭但可被服务器远程开启；开发者未找到实际运行或传出数据证据",
+      "用户对比 20.3155.2 更新前后发现相关九个文件一个字节未改，移除的只是被曝光的 Umber Finch；12-29 Linux 版已去掉该脚本且发布说明未提",
+      "Anthropic 此前承认 Umber Finch 测试范围过宽、桌面端受影响账号不足 10%，手机端含类似代码但已关闭；隐私政策未提及 Sift",
+    ],
+    org: "Anthropic / Sift / Symbolic Software",
+    category: "安全对齐",
+    date: "2026-12-30",
+    heat: 94,
+    authority: "verified",
+    precision: "exact",
+    sourceName: "华尔街见闻《刚删掉「秘密扫描器」又被扒出俩！Claude桌面端再曝隐藏追踪工具，其中一个可远程触发》（12-30 21:46）",
+    sourceUrl: "https://wallstreetcn.com/articles/3789246",
+    refs: [
+      { name: "华尔街见闻《185项扫描、三大系统、全程不告知——Anthropic在Claude桌面端「偷看」了什么》（12-30）", url: "https://www.163.com/dy/article/LFCSB11O05198NMR.html" },
+      { name: "新浪财经《Claude被曝暗藏185种「木马」！暗藏两套「间谍软件」狂扫78项隐私》（12-31）", url: "https://finance.sina.cn/stock/jdts/2026-12-31/detail-inkfynvq4822384.d.html" },
+    ],
+    article: "2026-12-31-claude-desktop-trackers.html",
+  },
+  {
     id: "hkma-ai-cyber-risk-resources-1230",
     title: "香港金管局：十多宗网安事故通报约八成直击银行系统，同日发布两份 AI 网络防卫公共资源",
     summary: "2026 年 12 月 30 日，香港金融管理局发布新闻稿，牵头成立的「人工智能（A.I.）生成网络风险专责小组」公布《应对人工智能相关网络风险的实务指引》与《A.I. 网络防卫用例集》两份免费刊物，协助金融业部署 AI 带来的网络风险，并考虑将具潜力的用例纳入 GenA.I. 沙盒++新设「网络专用通道」于 2027 年测试。专责小组自 6 月首次会议以来举办系列研讨会，逾 6000 人、约 500 间金融机构参与。同日金管局围绕 AI 网络安全披露最新观察：12 月月中要求所有香港银行全面扫描可经互联网接触的端点以来，收到十多宗网络安全事故通报，其中约 80% 针对银行系统，与 2024 年至 2026 年 11 月底主要由第三方供应商被入侵引发的趋势不同；两宗未经授权交易被及时侦测并撤回或追讨，另有一宗公司客户因自身系统被入侵蒙受较大财务损失，以及一宗数份过往电子银行账单外泄。金管局援引 CrowdStrike 数据称 2026 年 7 月至 11 月 AI 辅助入侵活动增加 91 倍。",
@@ -111,6 +162,30 @@ export const hotRanking: HotItem[] = [
     refs: [
       { name: "澎湃新闻《香港金管局：越来越多攻击者尝试直接入侵银行系统，十多宗网络安全事故八成针对银行》（12-30）", url: "https://m.thepaper.cn/newsDetail_forward_34817285" },
       { name: "财联社《香港金管局：越来越多攻击者尝试直接入侵银行系统》（12-30）", url: "https://news.qq.com/rain/a/20261230A0GQ5B00" },
+    ],
+  },
+  {
+    id: "anthropic-opus-56-30day-data-retention-1230",
+    title: "Anthropic 把 Opus 5.6 的 API 数据默认留存 30 天，企业客户不满，OpenAI 趁机推加密推理抢人",
+    summary: "2026 年 12 月 30 日，财联社、华尔街见闻报道 The Information 12 月 29 日消息：Anthropic 调整 Claude Opus 5.6 数据处理规则，通过 API 调用提交的客户数据默认保留 30 天，改变了此前对 Opus 系列广泛提供的「零数据保留」（ZDR）安排，规则已于 12 月下旬生效，直接使用 Claude 应用的客户不受影响。部分向自身客户承诺不存储数据的软件服务商因此被迫下架或无法全面接入新模型：day.ai CEO Christopher O'Donnell 称公司与数百家企业客户签有零数据保留协议，客户须逐一向 Anthropic 申请豁免；Twin Sun CEO Dave Lane 称几乎无预警改变政策让人担忧，建议客户不要依赖单一模型商；Palantir 的软件亦无法调用 Opus 5.6。Anthropic 称新政策出于安全考虑，可识别跨多个会话的复杂网络攻击，并重申未经商业客户明确许可不会用其数据训练 Claude。OpenAI 借机预告加密推理方案 Private Inference（少数客户测试中），让数据在模型处理时保持加密、OpenAI 无法查看，发言人 Shane Bauer 称企业不应在最强 AI 与保护知识产权之间二选一。",
+    keyPoints: [
+      "12-30 报道：Anthropic 对 API 调用 Claude Opus 5.6 的数据默认保留 30 天，打破此前 Opus 系列广泛提供的零数据保留安排",
+      "新规 12 月下旬已生效，直接使用 Claude 应用的客户不受影响；Palantir 等软件无法调用 Opus 5.6",
+      "day.ai 称与数百家企业签有零数据保留协议，客户须逐一申请豁免；Twin Sun 建议客户不要依赖单一模型商",
+      "Anthropic 称留存是为识别跨会话复杂攻击，重申未经许可不用商业客户数据训练 Claude",
+      "OpenAI 预告加密推理方案 Private Inference 争取企业用户，称企业不该在最强模型与知识产权间二选一",
+    ],
+    org: "Anthropic / OpenAI",
+    category: "安全对齐",
+    date: "2026-12-30",
+    heat: 92,
+    authority: "verified",
+    precision: "exact",
+    sourceName: "财联社《Anthropic新规引发信任危机 OpenAI趁势抢夺企业客户》（12-30）",
+    sourceUrl: "https://www.cls.cn/detail/2576965",
+    refs: [
+      { name: "华尔街见闻《Anthropic收紧数据政策引发客户不满，OpenAI顺势争取企业用户》（12-30 13:13）", url: "https://www.163.com/dy/article/LFDA80P605198NMR.html" },
+      { name: "腾讯新闻《律动：Anthropic收紧数据保留政策引发企业客户不满》（12-30）", url: "https://news.qq.com/rain/a/20261230A0AUY200" },
     ],
   },
   {
@@ -160,6 +235,30 @@ export const hotRanking: HotItem[] = [
     refs: [
       { name: "国家网信办《人工智能拟人化互动服务管理暂行办法》（2026-04-10 公布，7-15 施行）", url: "https://www.cac.gov.cn/2026-04/10/c_1777558395078289.htm" },
       { name: "国家网信办《第二十批深度合成服务算法备案信息公告》（12-30 18:45）", url: "https://www.cac.gov.cn/2026-12/30/c_1800390043368913.htm" },
+    ],
+  },
+  {
+    id: "oracle-broadcom-157b-jalapeno-1230",
+    title: "AI「循环融资」再添 157 亿美元：博通借钱给甲骨文，买自己和 OpenAI 造的 Jalapeño 芯片",
+    summary: "2026 年 12 月 30 日，财联社据 The Information 报道及两家公司 SEC 监管文件核实：甲骨文已与博通达成最高 157 亿美元（约合人民币 1050 亿元）的有担保延迟提款定期贷款，用于采购博通与 OpenAI 联合开发的定制推理芯片 Jalapeño，芯片由甲骨文拥有所有权再出租算力给 OpenAI。博通 2026 财年 10-K 显示今年 10 月与一名客户签署最高 157 亿美元贷款承诺、提款期 2026-10-30 至 2029-03-29、每笔 5 年期并对 AI 机架享有第一顺位担保权；甲骨文 2027 财年二季报 10-Q 显示与一家供应商签署额度与条件完全吻合的协议，固定年利率 5.5%、分 20 个季度等额偿还、可提前还款无罚金，截至 11 月 30 日尚未提款。相比之下甲骨文 11 月发行的 2029 年到期无担保债券票面利率 7%、2031 年到期 7.45%，若全额提取可省约 9 亿至 12 亿美元利息。报道还称甲骨文曾要求英伟达提供类似供应商融资，并直言「你们不愿意借，博通愿意」。OpenAI 与博通定制芯片计划总功率 10 吉瓦，测算总投入或达 1800 亿美元。",
+    keyPoints: [
+      "12-30 披露：博通向甲骨文提供最高 157 亿美元贷款，专项用于采购博通与 OpenAI 联合设计的 Jalapeño 推理芯片",
+      "两份 SEC 文件金额、提款截止日 2029-03-29、5 年期与抵押条款严丝合缝，但双方均未点名交易对手",
+      "贷款利率固定 5.5%，远低于甲骨文 11 月发行的 7%—7.45% 无担保债券，全额提取或省 9 亿—12 亿美元利息",
+      "交易闭环：博通借钱给甲骨文买芯片，甲骨文持有芯片并向 OpenAI 提供算力，被市场视为 AI「循环融资」新样本",
+      "甲骨文曾向英伟达摊牌要求同类供应商融资；OpenAI 定制芯片 10 吉瓦计划测算总投入约 1800 亿美元",
+    ],
+    org: "博通 / 甲骨文 / OpenAI",
+    category: "行业动态",
+    date: "2026-12-30",
+    heat: 88,
+    authority: "verified",
+    precision: "exact",
+    sourceName: "财联社《AI「循环融资」再添千亿大单 博通、甲骨文和OpenAI凑成资金闭环》（12-30）",
+    sourceUrl: "https://www.cls.cn/detail/2577222",
+    refs: [
+      { name: "中央社《甲骨文向博通借款157亿美元 买OpenAI自研芯片》（12-30）", url: "https://www.cna.com.tw/news/ait/202612300107.aspx" },
+      { name: "腾讯新闻《自研芯片还不够？OpenAI硬件副总裁：不排除自建晶圆厂》（12-31）", url: "https://news.qq.com/rain/a/20261231A03ALU00" },
     ],
   },
   {
