@@ -13,6 +13,16 @@ export interface BlogPost {
 /** 全部文章，按日期降序（最新在最前） */
 export const blogPosts: BlogPost[] = [
   {
+    title: "一边卖算力一边偷师，马斯克几百名员工被封号",
+    date: "2026-12-31",
+    url: "/blog/2026-12-31-spacex-claude-grok.html",
+  },
+  {
+    title: "Claude 说删干净了，程序员一查还剩俩",
+    date: "2026-12-31",
+    url: "/blog/2026-12-31-claude-desktop-trackers.html",
+  },
+  {
     title: "4 天涨 341%，3 天跌掉 80%",
     date: "2026-12-30",
     url: "/blog/2026-12-30-hk-ai-lockup-crash.html",
