@@ -1,0 +1,21 @@
+{
+  "slug": "gemini-cryptanalysis-guardrails",
+  "platform": "dy",
+  "seed": 3360971796,
+  "transitions": [
+    "push-in",
+    "slide-up",
+    "slide-left",
+    "dissolve",
+    "dip-black"
+  ],
+  "statCards": {
+    "4": {
+      "big": "三条",
+      "label": "密码学红线"
+    }
+  },
+  "voice": "zh-CN-YunxiNeural",
+  "hook": "AI快能破密码了，谷歌先给自己上锁。",
+  "cta": "该不该给AI划红线？支持打1，反对打2。"
+}

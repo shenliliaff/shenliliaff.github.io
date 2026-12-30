@@ -1,0 +1,81 @@
+{
+  "title": "妈的语音\n别急着信",
+  "date": "12.25",
+  "voice": "zh-CN-XiaoxiaoNeural",
+  "fps": 30,
+  "audio": "media/clips-three-clips-your-accent/r1/narration.mp3",
+  "audioDurationSeconds": 42.736,
+  "durationInFrames": 1292,
+  "captions": [
+    {
+      "text": "家族群里的语音，别急着信。",
+      "startMs": 190,
+      "endMs": 2132,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "阿里刚把声音克隆做成产品，三段录音就能仿你的口音。",
+      "startMs": 2412,
+      "endMs": 7658,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "一段取旋律，一段取声线，一段取曲风，拼成新歌。",
+      "startMs": 7778,
+      "endMs": 12616,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "带参考音频一首四毛，不带两毛。",
+      "startMs": 12736,
+      "endMs": 15795,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "官方说，咬字习惯和地域口音都能像本人。",
+      "startMs": 15915,
+      "endMs": 19840,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "天津人那个嘛字的尾巴，也能从音频里捞出来。",
+      "startMs": 19960,
+      "endMs": 23860,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "文档要求授权，可水印开关让调用的人自己定。",
+      "startMs": 23980,
+      "endMs": 28345,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "同一天，监管部门也在征求生成内容打标的新规。",
+      "startMs": 28465,
+      "endMs": 32994,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "脸被仿能翻照片比，声音在电话里只剩一条线。",
+      "startMs": 33114,
+      "endMs": 37628,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "你一周在家族群发几条语音？评论区报个数。",
+      "startMs": 37788,
+      "endMs": 42335,
+      "timestampMs": null,
+      "confidence": null
+    }
+  ]
+}

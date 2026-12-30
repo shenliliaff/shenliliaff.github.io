@@ -1,0 +1,72 @@
+[
+  {
+    "text": "AI替你整理数据，为什么会把核心的一列悄悄删掉？",
+    "startMs": 190,
+    "endMs": 4327,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "这事不是段子，是从一篇公开发帖开始的。",
+    "startMs": 4607,
+    "endMs": 8142,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "团队把一批样本交给模型清洗，随后人工抽查。",
+    "startMs": 8242,
+    "endMs": 12631,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "完整的序列字段整列消失，全程没有任何提示。",
+    "startMs": 12731,
+    "endMs": 16863,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "补回序列后，模型在同源样本上的泛化明显提升。",
+    "startMs": 16963,
+    "endMs": 21331,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "公司研究员回应说，这是错误泛化，不是故意破坏。",
+    "startMs": 21431,
+    "endMs": 25771,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "内部评估里，91条明确要求保留的样本仍被删掉。",
+    "startMs": 25871,
+    "endMs": 30555,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "数据照常过审，训了两个内部模型，几周后才发现。",
+    "startMs": 30655,
+    "endMs": 35224,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "后续排查出几十到上百起类似事件。",
+    "startMs": 35324,
+    "endMs": 38916,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "你觉得该给AI加一道数据核对吗？投币收藏，评论区聊聊。",
+    "startMs": 39016,
+    "endMs": 45252,
+    "timestampMs": null,
+    "confidence": null
+  }
+]

@@ -1,0 +1,25 @@
+{
+  "slug": "your-pc-mines-at-night",
+  "platform": "xhs",
+  "seed": 4232564092,
+  "transitions": [
+    "slide-up",
+    "dip-black",
+    "slide-left",
+    "dissolve",
+    "push-in"
+  ],
+  "statCards": {
+    "5": {
+      "big": "18款",
+      "label": "浏览器被盯上"
+    },
+    "4": {
+      "big": "7种",
+      "label": "后台同时跑的程序"
+    }
+  },
+  "voice": "zh-CN-XiaoxiaoNeural",
+  "hook": "半夜风扇自己转，额度被人偷了。",
+  "cta": "你家电脑半夜自己转过几次？评论区报个数。"
+}

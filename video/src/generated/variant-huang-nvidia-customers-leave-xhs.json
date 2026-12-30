@@ -1,0 +1,25 @@
+{
+  "slug": "huang-nvidia-customers-leave",
+  "platform": "xhs",
+  "seed": 2012358502,
+  "transitions": [
+    "dip-black",
+    "push-in",
+    "slide-up",
+    "dissolve",
+    "slide-left"
+  ],
+  "statCards": {
+    "3": {
+      "big": "大致持平",
+      "label": "明年两家芯片产量"
+    },
+    "8": {
+      "big": "75% / -1.55%",
+      "label": "营收预期与当天股价"
+    }
+  },
+  "voice": "zh-CN-XiaoxiaoNeural",
+  "hook": "明年你的AI会员，可能跟着降价。",
+  "cta": "你今年给AI套餐花了多少？评论区报个数。"
+}

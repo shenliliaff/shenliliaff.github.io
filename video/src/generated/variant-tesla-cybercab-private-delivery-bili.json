@@ -1,0 +1,29 @@
+{
+  "slug": "tesla-cybercab-private-delivery",
+  "platform": "bili",
+  "seed": 714490409,
+  "transitions": [
+    "dip-black",
+    "dissolve",
+    "push-in",
+    "slide-left",
+    "slide-up"
+  ],
+  "statCards": {
+    "6": {
+      "big": "2.4万元/年",
+      "label": "订阅费相当于每年再交一笔"
+    },
+    "2": {
+      "big": "20万元",
+      "label": "车价 29990 美元"
+    },
+    "3": {
+      "big": "299美元/月",
+      "label": "约2007元，不订车开不动"
+    }
+  },
+  "voice": "zh-CN-XiaoyiNeural",
+  "hook": "花二十万买一辆没有方向盘的车，为什么每月还要再交两千才能启动？",
+  "cta": "订阅制买车算不算真拥有？投币收藏，评论区聊聊。"
+}

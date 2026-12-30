@@ -1,0 +1,21 @@
+{
+  "slug": "ai-fake-doctors-health-scam",
+  "platform": "xhs",
+  "seed": 3084998404,
+  "transitions": [
+    "dissolve",
+    "push-in",
+    "dip-black",
+    "slide-left",
+    "slide-up"
+  ],
+  "statCards": {
+    "3": {
+      "big": "0",
+      "label": "真人主持人"
+    }
+  },
+  "voice": "zh-CN-XiaoxiaoNeural",
+  "hook": "爸妈群里那个名医，可能是AI编的。",
+  "cta": "你家群里转过几条？评论区报个数。"
+}

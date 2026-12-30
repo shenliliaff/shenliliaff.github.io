@@ -1,0 +1,29 @@
+{
+  "slug": "ai-fake-doctors-health-scam",
+  "platform": "bili",
+  "seed": 178290028,
+  "transitions": [
+    "slide-up",
+    "dissolve",
+    "push-in",
+    "dip-black",
+    "slide-left"
+  ],
+  "statCards": {
+    "2": {
+      "big": "1900+",
+      "label": "被拉进的群聊"
+    },
+    "1": {
+      "big": "77万+",
+      "label": "手机里的未读消息"
+    },
+    "3": {
+      "big": "0",
+      "label": "真人主持人"
+    }
+  },
+  "voice": "zh-CN-XiaoyiNeural",
+  "hook": "77万条未读消息背后，AI假专家是怎么被批量造出来的？",
+  "cta": "你会怎么给家里长辈设一道筛子？投币收藏，评论区聊聊。"
+}

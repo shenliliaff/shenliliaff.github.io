@@ -1,0 +1,25 @@
+{
+  "slug": "xiaoyuan-invite-code",
+  "platform": "bili",
+  "seed": 3310208160,
+  "transitions": [
+    "push-in",
+    "dissolve",
+    "slide-up",
+    "slide-left",
+    "dip-black"
+  ],
+  "statCards": {
+    "5": {
+      "big": "8项",
+      "label": "隐私栏关联身份数据"
+    },
+    "7": {
+      "big": "同时注销",
+      "label": "小元与元宝共用账号"
+    }
+  },
+  "voice": "zh-CN-XiaoyiNeural",
+  "hook": "能替你点外卖的AI，为什么进门前先要一份信任？",
+  "cta": "你愿意把订单和记忆交给它吗？投币收藏聊聊。"
+}

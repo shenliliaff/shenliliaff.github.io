@@ -1,0 +1,81 @@
+{
+  "title": "12亿人用，钱却没涨",
+  "date": "12.29",
+  "voice": "zh-CN-YunxiNeural",
+  "fps": 30,
+  "audio": "media/clips-openai-revenue-stalls-dy/r1/narration.mp3",
+  "audioDurationSeconds": 39.027,
+  "durationInFrames": 1180,
+  "captions": [
+    {
+      "text": "12亿人在用，收入三个月一分没涨。",
+      "startMs": 190,
+      "endMs": 2534,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "OpenAI的账，卡在500亿美元上。",
+      "startMs": 2814,
+      "endMs": 5780,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "9月底是这个数，11月底还是这个数。",
+      "startMs": 5860,
+      "endMs": 9119,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "比内部预期低了近两成，企业客户先慢了下来。",
+      "startMs": 9199,
+      "endMs": 13157,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "11月环比只涨3%，刚起步的广告也没达标。",
+      "startMs": 13237,
+      "endMs": 17461,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "可最近一个季度，现金消耗约135亿美元。",
+      "startMs": 17541,
+      "endMs": 21395,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "到2030年，还承诺投入约6000亿美元算力。",
+      "startMs": 21475,
+      "endMs": 25310,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "内部备忘录说得直白：以后先看营收，不看人数。",
+      "startMs": 25390,
+      "endMs": 29136,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "免费那一档，往后可能多广告，或把好功能挪进会员。",
+      "startMs": 29216,
+      "endMs": 33699,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "继续免费用，还是愿意付费？评论区打1或2。",
+      "startMs": 33819,
+      "endMs": 38612,
+      "timestampMs": null,
+      "confidence": null
+    }
+  ]
+}

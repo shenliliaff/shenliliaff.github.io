@@ -1,0 +1,29 @@
+{
+  "slug": "ai-hackers-payment-accounts",
+  "platform": "dy",
+  "seed": 1117974361,
+  "transitions": [
+    "slide-left",
+    "dip-black",
+    "dissolve",
+    "push-in",
+    "slide-up"
+  ],
+  "statCards": {
+    "8": {
+      "big": "2件事",
+      "label": "二次审核与白名单"
+    },
+    "5": {
+      "big": "大几百万元",
+      "label": "单家企业确认资损"
+    },
+    "2": {
+      "big": "50多家",
+      "label": "支付机构端口被波及"
+    }
+  },
+  "voice": "zh-CN-YunxiNeural",
+  "hook": "钱不是被骗走的，是从自家系统划走的。",
+  "cta": "自动付款要不要加人工确认？要打1，不要打2。"
+}

@@ -1,0 +1,21 @@
+{
+  "slug": "musk-christmas-grok-training",
+  "platform": "dy",
+  "seed": 4035208960,
+  "transitions": [
+    "push-in",
+    "slide-left",
+    "dissolve",
+    "dip-black",
+    "slide-up"
+  ],
+  "statCards": {
+    "7": {
+      "big": "34分 vs 59分+",
+      "label": "第三方智能指数，Grok 4.7与头部模型"
+    }
+  },
+  "voice": "zh-CN-YunxiNeural",
+  "hook": "半年压成20天，别急着信。",
+  "cta": "信提速还是信堆卡？评论区打1或2。"
+}

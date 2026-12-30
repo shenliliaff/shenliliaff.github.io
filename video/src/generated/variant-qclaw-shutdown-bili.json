@@ -1,0 +1,21 @@
+{
+  "slug": "qclaw-shutdown",
+  "platform": "bili",
+  "seed": 3200918367,
+  "transitions": [
+    "push-in",
+    "slide-left",
+    "dissolve",
+    "slide-up",
+    "dip-black"
+  ],
+  "statCards": {
+    "8": {
+      "big": "3月24日",
+      "label": "2027年零点，未备份数据删除"
+    }
+  },
+  "voice": "zh-CN-XiaoyiNeural",
+  "hook": "一个能远程操作家里电脑的微信AI助手，为什么上线九个月就停运，还让用户自己雇另一个AI搬家？",
+  "cta": "AI替你记的东西，算不算你的数据？投币收藏，评论区聊聊。"
+}

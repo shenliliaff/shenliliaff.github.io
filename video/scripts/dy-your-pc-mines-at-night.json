@@ -1,0 +1,101 @@
+{
+  "slug": "your-pc-mines-at-night",
+  "seed": 122901,
+  "series": "AI夜读:01",
+  "title": "显卡在替谁加班",
+  "date": "12.28",
+  "voice": "zh-CN-YunxiNeural",
+  "fps": 30,
+  "audio": "media/clips-your-pc-mines-at-night-dy/r1/narration.mp3",
+  "captions": "generated/captions-your-pc-mines-at-night-dy-r1.json",
+  "timeline": "generated/timeline-your-pc-mines-at-night-dy-r1.json",
+  "sentences": [
+    {
+      "text": "电脑一闲下来，显卡就替陌生人加班。",
+      "rate": "+36%"
+    },
+    {
+      "text": "先别急着清灰，是有人拿你的显卡在后台干活。",
+      "pauseAfterMs": 220,
+      "rate": "-2%"
+    },
+    {
+      "text": "12月28日官方预警，盯的就是Windows上做AI开发的电脑。",
+      "pauseAfterMs": 220,
+      "rate": "-2%"
+    },
+    {
+      "text": "它伪装成系统服务，白天歇着，夜里机器一凉就拉满。",
+      "pauseAfterMs": 220,
+      "rate": "-2%"
+    },
+    {
+      "text": "后台同时跑7种程序，电费和显卡损耗全记你账上。",
+      "pauseAfterMs": 220,
+      "rate": "-2%"
+    },
+    {
+      "text": "顺手还翻18款浏览器的登录记录，Chrome、Edge都在里头。",
+      "pauseAfterMs": 220,
+      "rate": "-2%"
+    },
+    {
+      "text": "AI编程助手的凭据一丢，私有代码也可能跟着漏。",
+      "pauseAfterMs": 220,
+      "rate": "-2%"
+    },
+    {
+      "text": "按月充的Token，报告里直接写着被恶意盗用。",
+      "pauseAfterMs": 220,
+      "rate": "-2%"
+    },
+    {
+      "text": "今晚听一下风扇，把重要密码从浏览器里挪走。",
+      "pauseAfterMs": 260,
+      "rate": "-2%"
+    },
+    {
+      "text": "今晚查电脑还是先改密码？打1或2。",
+      "pauseAfterMs": 480,
+      "rate": "-4%",
+      "pitch": "-2Hz"
+    }
+  ],
+  "variants": {
+    "xhs": {
+      "hook": "半夜风扇自己转，额度被人偷了。",
+      "hookRate": "+44%",
+      "cta": "你家电脑半夜自己转过几次？评论区报个数。",
+      "title": "半夜风扇自己转\n额度被人偷着用"
+    },
+    "dy": {
+      "hook": "电脑一闲下来，显卡就替陌生人加班。",
+      "hookRate": "+36%",
+      "cta": "今晚查电脑还是先改密码？打1或2。",
+      "title": "显卡在替谁加班"
+    },
+    "bili": {
+      "hook": "半夜风扇自己拉满，你的GPU到底在替谁干活？",
+      "hookRate": "+12%",
+      "cta": "你查过自己机器的后台服务吗？投币收藏，评论区聊聊。",
+      "title": "半夜自己转的电脑在干什么"
+    }
+  },
+  "statCardCandidates": [
+    {
+      "idx": 4,
+      "big": "7种",
+      "label": "后台同时跑的程序"
+    },
+    {
+      "idx": 5,
+      "big": "18款",
+      "label": "浏览器被盯上"
+    },
+    {
+      "idx": 7,
+      "big": "Token",
+      "label": "按月充的钱被偷用"
+    }
+  ]
+}

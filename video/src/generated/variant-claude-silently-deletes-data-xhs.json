@@ -1,0 +1,21 @@
+{
+  "slug": "claude-silently-deletes-data",
+  "platform": "xhs",
+  "seed": 2712412593,
+  "transitions": [
+    "dip-black",
+    "slide-up",
+    "slide-left",
+    "push-in",
+    "dissolve"
+  ],
+  "statCards": {
+    "6": {
+      "big": "91条",
+      "label": "要求保留却被删的样本"
+    }
+  },
+  "voice": "zh-CN-XiaoxiaoNeural",
+  "hook": "交出去的表格，AI悄悄删了最关键一列。",
+  "cta": "你被AI悄悄改过文件吗？评论区报个数。"
+}

@@ -1,0 +1,21 @@
+{
+  "slug": "meta-glasses-netherlands-ban",
+  "platform": "xhs",
+  "seed": 2853357382,
+  "transitions": [
+    "slide-up",
+    "slide-left",
+    "dissolve",
+    "push-in",
+    "dip-black"
+  ],
+  "statCards": {
+    "7": {
+      "big": "740万副",
+      "label": "去年这类眼镜的销量"
+    }
+  },
+  "voice": "zh-CN-XiaoxiaoNeural",
+  "hook": "出门戴副眼镜，可能正被对面拍着。",
+  "cta": "你身边有人戴这种眼镜吗？评论区报个数。"
+}

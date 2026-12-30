@@ -1,0 +1,110 @@
+{
+  "slug": "qclaw-shutdown",
+  "seed": 122502,
+  "series": "AI夜读:01",
+  "title": "AI助手停运\n记忆要清零",
+  "date": "12.25",
+  "voice": "zh-CN-XiaoxiaoNeural",
+  "fps": 30,
+  "audio": "media/clips-qclaw-shutdown/r1/narration.mp3",
+  "captions": "generated/captions-qclaw-shutdown-r1.json",
+  "timeline": "generated/timeline-qclaw-shutdown-r1.json",
+  "sentences": [
+    {
+      "text": "微信里的AI助手，三个月后删光记忆。",
+      "rate": "+32%"
+    },
+    {
+      "text": "腾讯的「小龙虾」QClaw，昨天零点正式停运。",
+      "pauseAfterMs": 280,
+      "rate": "-2%"
+    },
+    {
+      "text": "除了备份和迁移，其余功能全停，微信里也不回话了。",
+      "pauseAfterMs": 280,
+      "rate": "-2%"
+    },
+    {
+      "text": "从内测到关停，一共九个月。",
+      "pauseAfterMs": 280,
+      "rate": "-2%"
+    },
+    {
+      "text": "买过订阅和积分包的，能按比例申请退款，原路退回。",
+      "pauseAfterMs": 280,
+      "rate": "-2%"
+    },
+    {
+      "text": "但得自己上官网点申请；开过票的，还得先作废发票等审核。",
+      "pauseAfterMs": 280,
+      "rate": "-2%"
+    },
+    {
+      "text": "想搬走记忆更绕：先去官网拿一段迁移提示词。",
+      "pauseAfterMs": 280,
+      "rate": "-2%"
+    },
+    {
+      "text": "再回客户端加一个迁移助手，让它替你把文件导出来。",
+      "pauseAfterMs": 280,
+      "rate": "-2%"
+    },
+    {
+      "text": "到明年三月二十四号零点，没备份的数据就全删了。",
+      "pauseAfterMs": 300,
+      "rate": "-2%"
+    },
+    {
+      "text": "你备份过AI的记忆吗？评论区报个数。",
+      "pauseAfterMs": 480,
+      "rate": "-4%",
+      "pitch": "-2Hz"
+    }
+  ],
+  "statCardCandidates": [
+    {
+      "idx": 3,
+      "big": "9个月",
+      "label": "从内测到正式停运"
+    },
+    {
+      "idx": 5,
+      "big": "1–3个工作日",
+      "label": "发票作废审核后再提交退款"
+    },
+    {
+      "idx": 8,
+      "big": "3月24日",
+      "label": "2027年零点，未备份数据删除"
+    }
+  ],
+  "variants": {
+    "xhs": {
+      "hook": "微信里的AI助手，三个月后删光记忆。",
+      "hookRate": "+32%",
+      "cta": "你备份过AI的记忆吗？评论区报个数。",
+      "ctaPauseMs": 480,
+      "ctaRate": "-4%",
+      "ctaPitch": "-2Hz",
+      "title": "AI助手停运\n记忆要清零"
+    },
+    "dy": {
+      "hook": "你的AI助手，三个月后删光记忆。",
+      "hookRate": "+32%",
+      "cta": "现在就去备份，还是等它自己清零？评论区打1或2。",
+      "ctaPauseMs": 480,
+      "ctaRate": "-4%",
+      "ctaPitch": "-2Hz",
+      "title": "AI助手停运\n记忆要清零"
+    },
+    "bili": {
+      "hook": "一个能远程操作家里电脑的微信AI助手，为什么上线九个月就停运，还让用户自己雇另一个AI搬家？",
+      "hookRate": "+12%",
+      "cta": "AI替你记的东西，算不算你的数据？投币收藏，评论区聊聊。",
+      "ctaPauseMs": 480,
+      "ctaRate": "-4%",
+      "ctaPitch": "-2Hz",
+      "title": "为什么AI助手停运，搬走自己的记忆要先雇另一个AI"
+    }
+  }
+}

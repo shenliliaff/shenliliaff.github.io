@@ -1,0 +1,25 @@
+{
+  "slug": "three-clips-your-accent",
+  "platform": "dy",
+  "seed": 1791608781,
+  "transitions": [
+    "push-in",
+    "dip-black",
+    "slide-up",
+    "dissolve",
+    "slide-left"
+  ],
+  "statCards": {
+    "3": {
+      "big": "0.4元/首",
+      "label": "带参考音频的价格，不带只要0.2元"
+    },
+    "5": {
+      "big": "像本人演唱",
+      "label": "连咬字习惯和地域口音都能还原"
+    }
+  },
+  "voice": "zh-CN-YunxiNeural",
+  "hook": "别随便发语音，三条就能仿你。",
+  "cta": "以后家族群发语音还是打字？评论区打1或2。"
+}

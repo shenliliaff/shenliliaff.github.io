@@ -1,0 +1,25 @@
+{
+  "slug": "meta-muse-network-privacy",
+  "platform": "bili",
+  "seed": 3962701079,
+  "transitions": [
+    "slide-left",
+    "slide-up",
+    "dip-black",
+    "dissolve",
+    "push-in"
+  ],
+  "statCards": {
+    "4": {
+      "big": "3类信息",
+      "label": "诉状称被未经许可读取"
+    },
+    "1": {
+      "big": "1行预览",
+      "label": "通知栏里加密之外的内容"
+    }
+  },
+  "voice": "zh-CN-XiaoyiNeural",
+  "hook": "端到端加密没被破解，为什么加密消息还是被AI读到了？",
+  "cta": "手机AI权限该怎么收？评论区聊聊，投币收藏。"
+}

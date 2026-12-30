@@ -1,0 +1,21 @@
+{
+  "slug": "tesla-cybercab-private-delivery",
+  "platform": "dy",
+  "seed": 4117568114,
+  "transitions": [
+    "dissolve",
+    "dip-black",
+    "slide-up",
+    "push-in",
+    "slide-left"
+  ],
+  "statCards": {
+    "3": {
+      "big": "299美元/月",
+      "label": "约2007元，不订车开不动"
+    }
+  },
+  "voice": "zh-CN-YunxiNeural",
+  "hook": "20万买车，每月两千才让开。",
+  "cta": "现在签字还是再等两年？评论区打1或2。"
+}

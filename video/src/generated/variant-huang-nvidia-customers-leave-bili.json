@@ -1,0 +1,21 @@
+{
+  "slug": "huang-nvidia-customers-leave",
+  "platform": "bili",
+  "seed": 317506054,
+  "transitions": [
+    "push-in",
+    "dip-black",
+    "slide-left",
+    "dissolve",
+    "slide-up"
+  ],
+  "statCards": {
+    "3": {
+      "big": "大致持平",
+      "label": "明年两家芯片产量"
+    }
+  },
+  "voice": "zh-CN-XiaoyiNeural",
+  "hook": "大客户开始找备选，护城河是怎么松的？",
+  "cta": "是嫌贵，还是怕押在一个人身上？投币收藏聊聊。"
+}

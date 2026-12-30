@@ -1,0 +1,101 @@
+{
+  "slug": "google-gemini-code-theft",
+  "seed": 123002,
+  "series": "AI夜读:01",
+  "title": "谷歌这次到底丢了什么",
+  "date": "12.30",
+  "voice": "zh-CN-XiaoyiNeural",
+  "fps": 30,
+  "audio": "media/clips-google-gemini-code-theft-bili/r1/narration.mp3",
+  "captions": "generated/captions-google-gemini-code-theft-bili-r1.json",
+  "timeline": "generated/timeline-google-gemini-code-theft-bili-r1.json",
+  "sentences": [
+    {
+      "text": "两款公开模型的代码被拿走，到底丢了什么？",
+      "rate": "+12%"
+    },
+    {
+      "text": "圣诞两天，有人进了托管模型的云测试环境。",
+      "pauseAfterMs": 220,
+      "rate": "-2%"
+    },
+    {
+      "text": "拿走两款已公开模型的代码副本，不是模型权重。",
+      "pauseAfterMs": 220,
+      "rate": "-2%"
+    },
+    {
+      "text": "入口那句描述才让人停顿：涉及员工凭据的漏洞。",
+      "pauseAfterMs": 220,
+      "rate": "-2%"
+    },
+    {
+      "text": "像装了指纹锁，有人倒垃圾顺手把门虚掩了。",
+      "pauseAfterMs": 220,
+      "rate": "-2%"
+    },
+    {
+      "text": "谷歌说已把对方挡在外面，没发现用户数据被访问。",
+      "pauseAfterMs": 220,
+      "rate": "-2%"
+    },
+    {
+      "text": "也没发现模型被篡改，产品照常运行。",
+      "pauseAfterMs": 220,
+      "rate": "-2%"
+    },
+    {
+      "text": "按当地规定披露后，股价当天跌了1.6%。",
+      "pauseAfterMs": 220,
+      "rate": "-2%"
+    },
+    {
+      "text": "你每天拍给AI的简历和单据，靠的就是对方那道门。",
+      "pauseAfterMs": 260,
+      "rate": "-2%"
+    },
+    {
+      "text": "你觉得代码副本算不算核心资产？投币收藏聊聊。",
+      "pauseAfterMs": 480,
+      "rate": "-4%",
+      "pitch": "-2Hz"
+    }
+  ],
+  "variants": {
+    "xhs": {
+      "hook": "你拍给AI的材料，门可能虚掩着。",
+      "hookRate": "+38%",
+      "cta": "你给AI传过几份个人材料？评论区报个数。",
+      "title": "AI那道门\n可能没锁严"
+    },
+    "dy": {
+      "hook": "谷歌代码被偷，靠的不是黑客。",
+      "hookRate": "+42%",
+      "cta": "还敢把简历传给AI吗？敢打1，不敢打2。",
+      "title": "不是黑客是没锁门"
+    },
+    "bili": {
+      "hook": "两款公开模型的代码被拿走，到底丢了什么？",
+      "hookRate": "+12%",
+      "cta": "你觉得代码副本算不算核心资产？投币收藏聊聊。",
+      "title": "谷歌这次到底丢了什么"
+    }
+  },
+  "statCardCandidates": [
+    {
+      "idx": 1,
+      "big": "2天",
+      "label": "圣诞前后被进入"
+    },
+    {
+      "idx": 3,
+      "big": "员工凭据",
+      "label": "入口漏洞所在"
+    },
+    {
+      "idx": 7,
+      "big": "-1.6%",
+      "label": "披露当天股价"
+    }
+  ]
+}

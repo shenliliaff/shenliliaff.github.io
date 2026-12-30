@@ -1,0 +1,105 @@
+{
+  "slug": "huang-yearend-apology-letter",
+  "seed": 122303,
+  "series": "AI夜读:01",
+  "title": "CEO年终信先认错",
+  "date": "12.23",
+  "voice": "zh-CN-YunxiNeural",
+  "fps": 30,
+  "audio": "media/clips-huang-yearend-apology-letter-dy/r1/narration.mp3",
+  "captions": "generated/captions-huang-yearend-apology-letter-dy-r1.json",
+  "timeline": "generated/timeline-huang-yearend-apology-letter-dy-r1.json",
+  "sentences": [
+    {
+      "text": "刚复职就写年终信，开篇先说让你们失望了。",
+      "rate": "+28%"
+    },
+    {
+      "text": "12月21日，黄仁勋给英伟达全员发信，开头先说失望。",
+      "pauseAfterMs": 280,
+      "rate": "-2%"
+    },
+    {
+      "text": "11月12日他辞去总裁和董事，23日董事会全票请回。",
+      "pauseAfterMs": 280,
+      "rate": "-2%"
+    },
+    {
+      "text": "中间十一天，股价和员工心情一起坐过山车。",
+      "pauseAfterMs": 280,
+      "rate": "-2%"
+    },
+    {
+      "text": "复职后全员会上，他说我伤害了你们所有人。",
+      "pauseAfterMs": 280,
+      "rate": "-2%"
+    },
+    {
+      "text": "信里列成绩：新处理器、硅光子芯片、AI工厂投产。",
+      "pauseAfterMs": 280,
+      "rate": "-2%"
+    },
+    {
+      "text": "也列整改：新增董事会监督，换上合规安全负责人。",
+      "pauseAfterMs": 280,
+      "rate": "-2%"
+    },
+    {
+      "text": "数字更直白：股价仍比10月高点跌超四成，上周反弹11%。",
+      "pauseAfterMs": 300,
+      "rate": "-2%"
+    },
+    {
+      "text": "所以这封信安抚的不是股价，是人心和位子。",
+      "pauseAfterMs": 300,
+      "rate": "-2%"
+    },
+    {
+      "text": "道歉能救股价吗？打1能，打2不能。",
+      "pauseAfterMs": 480,
+      "rate": "-4%",
+      "pitch": "-2Hz"
+    }
+  ],
+  "statCardCandidates": [
+    {
+      "idx": 3,
+      "big": "11天",
+      "label": "从辞职到全票复职"
+    },
+    {
+      "idx": 7,
+      "big": "超40%",
+      "label": "距10月高点仍跌"
+    }
+  ],
+  "variants": {
+    "xhs": {
+      "hook": "老板年终信先认错，员工会买账吗？",
+      "hookRate": "+30%",
+      "cta": "你收到过这样的年终信吗？评论区报个数。",
+      "ctaPauseMs": 480,
+      "ctaRate": "-4%",
+      "ctaPitch": "-2Hz",
+      "title": "年终信先写我让你们失望了"
+    },
+    "dy": {
+      "hook": "刚复职就写年终信，开篇先说让你们失望了。",
+      "hookRate": "+28%",
+      "cta": "道歉能救股价吗？打1能，打2不能。",
+      "ctaPauseMs": 480,
+      "ctaRate": "-4%",
+      "ctaPitch": "-2Hz",
+      "title": "CEO年终信先认错"
+    },
+    "bili": {
+      "hook": "带了公司三十三年，年终信第一句却是认错。",
+      "hookRate": "+16%",
+      "cta": "道歉能换回四成跌幅吗？评论区聊聊，顺手投币收藏。",
+      "ctaPauseMs": 480,
+      "ctaRate": "-4%",
+      "ctaPitch": "-2Hz",
+      "title": "黄仁勋道歉，\n股价还跌四成"
+    }
+  }
+}

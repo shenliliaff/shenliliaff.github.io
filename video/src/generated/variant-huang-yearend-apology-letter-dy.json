@@ -1,0 +1,21 @@
+{
+  "slug": "huang-yearend-apology-letter",
+  "platform": "dy",
+  "seed": 2201498141,
+  "transitions": [
+    "dip-black",
+    "dissolve",
+    "slide-left",
+    "slide-up",
+    "push-in"
+  ],
+  "statCards": {
+    "7": {
+      "big": "超40%",
+      "label": "距10月高点仍跌"
+    }
+  },
+  "voice": "zh-CN-YunxiNeural",
+  "hook": "刚复职就写年终信，开篇先说让你们失望了。",
+  "cta": "道歉能救股价吗？打1能，打2不能。"
+}

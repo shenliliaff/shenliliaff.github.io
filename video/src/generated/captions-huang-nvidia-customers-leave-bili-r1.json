@@ -1,0 +1,72 @@
+[
+  {
+    "text": "大客户开始找备选，护城河是怎么松的？",
+    "startMs": 190,
+    "endMs": 3300,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "黄仁勋回来刚一个月，几家大客户已在认真谈别家。",
+    "startMs": 3580,
+    "endMs": 8092,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "谷歌自研芯片以前只供自家，现在开始往外卖。",
+    "startMs": 8172,
+    "endMs": 12504,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "有报道说，它明年芯片产量会跟英伟达大致持平。",
+    "startMs": 12584,
+    "endMs": 17050,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "另一家大客户，同意租用谷歌和黑石合资公司的算力。",
+    "startMs": 17130,
+    "endMs": 21610,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "经销商说取消订单变多了，有人叫它一场地震。",
+    "startMs": 21690,
+    "endMs": 26127,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "AI帮着写的新软件，让程序从CUDA迁走容易多了。",
+    "startMs": 26207,
+    "endMs": 30885,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "微软高管也明说：不希望受制于任何一家供应商。",
+    "startMs": 30965,
+    "endMs": 34993,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "公司预计下财年营收涨75%，股价当天仍跌1.55%。",
+    "startMs": 35073,
+    "endMs": 41569,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "是嫌贵，还是怕押在一个人身上？投币收藏聊聊。",
+    "startMs": 41649,
+    "endMs": 46619,
+    "timestampMs": null,
+    "confidence": null
+  }
+]

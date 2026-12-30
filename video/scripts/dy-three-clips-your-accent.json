@@ -1,0 +1,110 @@
+{
+  "slug": "three-clips-your-accent",
+  "seed": 122601,
+  "series": "AI夜读:01",
+  "title": "三条语音\n就能仿你",
+  "date": "12.25",
+  "voice": "zh-CN-YunxiNeural",
+  "fps": 30,
+  "audio": "media/clips-three-clips-your-accent-dy/r1/narration.mp3",
+  "captions": "generated/captions-three-clips-your-accent-dy-r1.json",
+  "timeline": "generated/timeline-three-clips-your-accent-dy-r1.json",
+  "sentences": [
+    {
+      "text": "别随便发语音，三条就能仿你。",
+      "rate": "+32%"
+    },
+    {
+      "text": "阿里新上的快乐虾米2.0，三段音频连口音一块搬走。",
+      "pauseAfterMs": 260,
+      "rate": "-2%"
+    },
+    {
+      "text": "一段旋律、一段声线、一段曲风，拼首你没唱过的歌。",
+      "pauseAfterMs": 260,
+      "rate": "-2%"
+    },
+    {
+      "text": "四毛钱就能带你的声音来一首，不带才两毛。",
+      "pauseAfterMs": 260,
+      "rate": "-2%"
+    },
+    {
+      "text": "官方写明：咬字习惯、地域口音，都能仿到像本人。",
+      "pauseAfterMs": 260,
+      "rate": "-2%"
+    },
+    {
+      "text": "你说话的尾音，从前学十年，现在从三条语音里捞。",
+      "pauseAfterMs": 260,
+      "rate": "-2%"
+    },
+    {
+      "text": "文档要求授权，可水印开不开由调用的人定。",
+      "pauseAfterMs": 260,
+      "rate": "-2%"
+    },
+    {
+      "text": "同一天，监管部门也发新规，讨论生成内容怎么打标。",
+      "pauseAfterMs": 260,
+      "rate": "-2%"
+    },
+    {
+      "text": "脸被仿能翻照片，声音进电话只剩一条线，拿什么对？",
+      "pauseAfterMs": 300,
+      "rate": "-2%"
+    },
+    {
+      "text": "以后家族群发语音还是打字？评论区打1或2。",
+      "pauseAfterMs": 480,
+      "rate": "-4%",
+      "pitch": "-2Hz"
+    }
+  ],
+  "statCardCandidates": [
+    {
+      "idx": 1,
+      "big": "3段录音",
+      "label": "取旋律、声线、曲风，拼出一首新歌"
+    },
+    {
+      "idx": 3,
+      "big": "0.4元/首",
+      "label": "带参考音频的价格，不带只要0.2元"
+    },
+    {
+      "idx": 5,
+      "big": "像本人演唱",
+      "label": "连咬字习惯和地域口音都能还原"
+    }
+  ],
+  "variants": {
+    "xhs": {
+      "hook": "家族群里的语音，别急着信。",
+      "hookRate": "+32%",
+      "cta": "你一周在家族群发几条语音？评论区报个数。",
+      "ctaPauseMs": 480,
+      "ctaRate": "-4%",
+      "ctaPitch": "-2Hz",
+      "title": "妈的语音\n别急着信"
+    },
+    "dy": {
+      "hook": "别随便发语音，三条就能仿你。",
+      "hookRate": "+32%",
+      "cta": "以后家族群发语音还是打字？评论区打1或2。",
+      "ctaPauseMs": 480,
+      "ctaRate": "-4%",
+      "ctaPitch": "-2Hz",
+      "title": "三条语音\n就能仿你"
+    },
+    "bili": {
+      "hook": "为什么三段录音就能仿出一个人的口音，而水印却只是个开关？",
+      "hookRate": "+12%",
+      "cta": "投币收藏：你觉得声音该不该默认带标？评论区聊聊。",
+      "ctaPauseMs": 480,
+      "ctaRate": "-4%",
+      "ctaPitch": "-2Hz",
+      "title": "三段录音仿出你的口音，谁来证明不是你"
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "slug": "ai-hackers-payment-accounts",
+  "platform": "xhs",
+  "seed": 1862558313,
+  "transitions": [
+    "dip-black",
+    "slide-up",
+    "slide-left",
+    "push-in",
+    "dissolve"
+  ],
+  "statCards": {
+    "2": {
+      "big": "50多家",
+      "label": "支付机构端口被波及"
+    },
+    "8": {
+      "big": "2件事",
+      "label": "二次审核与白名单"
+    }
+  },
+  "voice": "zh-CN-XiaoxiaoNeural",
+  "hook": "公司账户少了大几百万，钱是正常划走的。",
+  "cta": "你们公司付款要第二个人确认吗？评论区报个数。"
+}

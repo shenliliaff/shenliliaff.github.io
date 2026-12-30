@@ -1,0 +1,81 @@
+{
+  "title": "发夹和胶带\n撑着AI安全",
+  "date": "12.29",
+  "voice": "zh-CN-XiaoyiNeural",
+  "fps": 30,
+  "audio": "media/clips-ai-safety-bobby-pins-bili/r1/narration.mp3",
+  "audioDurationSeconds": 44.904,
+  "durationInFrames": 1357,
+  "captions": [
+    {
+      "text": "一道本该拦住风险的安全防线，被内部人叫成发夹加胶带。",
+      "startMs": 190,
+      "endMs": 4512,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "七名现任和前任研究员，说出了同一件事。",
+      "startMs": 4642,
+      "endMs": 8510,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "有人担心模型可能被滥用，版本还是照常发了。",
+      "startMs": 8590,
+      "endMs": 12955,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "一项发布政策被削弱，理由是新版注定会违反它。",
+      "startMs": 13035,
+      "endMs": 17532,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "另一边，有员工建群想尽快凑出安全论证，把进度拉回去。",
+      "startMs": 17612,
+      "endMs": 23118,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "公司回应说，那是对严肃技术讨论的曲解。",
+      "startMs": 23198,
+      "endMs": 26807,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "两家公司都否认指控，这些说法目前也无法独立核实。",
+      "startMs": 26887,
+      "endMs": 32024,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "真正让人坐不住的，是规则被要发布的产品一点点顶弯。",
+      "startMs": 32104,
+      "endMs": 36699,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "你每天用的助手，下一版该由谁来把关？",
+      "startMs": 36779,
+      "endMs": 39974,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "投币收藏，评论区聊聊你会怎么给AI上这道锁。",
+      "startMs": 40094,
+      "endMs": 44489,
+      "timestampMs": null,
+      "confidence": null
+    }
+  ]
+}

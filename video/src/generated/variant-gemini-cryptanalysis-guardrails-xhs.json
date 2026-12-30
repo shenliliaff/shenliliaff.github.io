@@ -1,0 +1,25 @@
+{
+  "slug": "gemini-cryptanalysis-guardrails",
+  "platform": "xhs",
+  "seed": 1336668926,
+  "transitions": [
+    "push-in",
+    "slide-left",
+    "dissolve",
+    "dip-black",
+    "slide-up"
+  ],
+  "statCards": {
+    "4": {
+      "big": "三条",
+      "label": "密码学红线"
+    },
+    "7": {
+      "big": "2029",
+      "label": "谷歌迁移目标年"
+    }
+  },
+  "voice": "zh-CN-XiaoxiaoNeural",
+  "hook": "手机银行的地基，谷歌自己先慌了。",
+  "cta": "你换过密码吗？评论区报个年份。"
+}

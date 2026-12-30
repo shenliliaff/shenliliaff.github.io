@@ -1,0 +1,25 @@
+{
+  "slug": "meta-muse-network-privacy",
+  "platform": "xhs",
+  "seed": 1518016866,
+  "transitions": [
+    "push-in",
+    "slide-left",
+    "slide-up",
+    "dip-black",
+    "dissolve"
+  ],
+  "statCards": {
+    "1": {
+      "big": "1行预览",
+      "label": "通知栏里加密之外的内容"
+    },
+    "8": {
+      "big": "1个开关",
+      "label": "读取通知权限"
+    }
+  },
+  "voice": "zh-CN-XiaoxiaoNeural",
+  "hook": "AI替你约饭，先看一眼手机通知权限。",
+  "cta": "你手机里有几个AI开着读取通知？评论区报个数。"
+}

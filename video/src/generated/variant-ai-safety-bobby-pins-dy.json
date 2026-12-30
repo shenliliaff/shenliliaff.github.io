@@ -1,0 +1,21 @@
+{
+  "slug": "ai-safety-bobby-pins",
+  "platform": "dy",
+  "seed": 3599182347,
+  "transitions": [
+    "slide-up",
+    "slide-left",
+    "push-in",
+    "dissolve",
+    "dip-black"
+  ],
+  "statCards": {
+    "6": {
+      "big": "2家",
+      "label": "公司均否认指控"
+    }
+  },
+  "voice": "zh-CN-YunxiNeural",
+  "hook": "放行新模型的理由，竟是它注定会违反规则。",
+  "cta": "先停更还是照常发？打1或2。"
+}

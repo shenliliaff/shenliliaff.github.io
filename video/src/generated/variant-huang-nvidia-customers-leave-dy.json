@@ -1,0 +1,25 @@
+{
+  "slug": "huang-nvidia-customers-leave",
+  "platform": "dy",
+  "seed": 2877562700,
+  "transitions": [
+    "dip-black",
+    "slide-left",
+    "slide-up",
+    "dissolve",
+    "push-in"
+  ],
+  "statCards": {
+    "8": {
+      "big": "75% / -1.55%",
+      "label": "营收预期与当天股价"
+    },
+    "3": {
+      "big": "大致持平",
+      "label": "明年两家芯片产量"
+    }
+  },
+  "voice": "zh-CN-YunxiNeural",
+  "hook": "黄仁勋刚回来，大客户就去找别家了。",
+  "cta": "是嫌贵还是怕押错？打1或2。"
+}

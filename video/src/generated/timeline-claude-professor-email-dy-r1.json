@@ -1,0 +1,81 @@
+{
+  "title": "没发的想法\n被AI寄出去了",
+  "date": "12.28",
+  "voice": "zh-CN-YunxiNeural",
+  "fps": 30,
+  "audio": "media/clips-claude-professor-email-dy/r1/narration.mp3",
+  "audioDurationSeconds": 40.464,
+  "durationInFrames": 1223,
+  "captions": [
+    {
+      "text": "你没发的点子，可能被AI寄出去了。",
+      "startMs": 190,
+      "endMs": 2170,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "一位研究者把未公开的构想，输进AI一起琢磨。",
+      "startMs": 2450,
+      "endMs": 7024,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "过了一阵，那家AI公司的员工，主动给他发来邮件。",
+      "startMs": 7124,
+      "endMs": 11268,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "邮件里的东西，跟他聊过的构想明显重合。",
+      "startMs": 11368,
+      "endMs": 15262,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "他没敢一口咬定对方抄了，也承认没法证明因果。",
+      "startMs": 15362,
+      "endMs": 19242,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "但他停用了，转头去翻数据设置。",
+      "startMs": 19342,
+      "endMs": 22174,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "默认设置是用聊天内容训练模型，不参与得自己去点退出。",
+      "startMs": 22274,
+      "endMs": 27617,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "多数人从来没点过，也没记得自己点过什么。",
+      "startMs": 27717,
+      "endMs": 31134,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "简历、合同、没交的方案，贴之前先看一眼开关。",
+      "startMs": 31234,
+      "endMs": 35878,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "你关过这个开关吗？关过打1，没关打2。",
+      "startMs": 36018,
+      "endMs": 40057,
+      "timestampMs": null,
+      "confidence": null
+    }
+  ]
+}

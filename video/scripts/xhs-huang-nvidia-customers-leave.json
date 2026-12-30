@@ -1,0 +1,96 @@
+{
+  "slug": "huang-nvidia-customers-leave",
+  "seed": 123003,
+  "series": "AI夜读:01",
+  "title": "芯片不再独家\n套餐会松动吗",
+  "date": "12.30",
+  "voice": "zh-CN-XiaoxiaoNeural",
+  "fps": 30,
+  "audio": "media/clips-huang-nvidia-customers-leave/r1/narration.mp3",
+  "captions": "generated/captions-huang-nvidia-customers-leave-r1.json",
+  "timeline": "generated/timeline-huang-nvidia-customers-leave-r1.json",
+  "sentences": [
+    {
+      "text": "明年你的AI会员，可能跟着降价。",
+      "rate": "+36%"
+    },
+    {
+      "text": "黄仁勋回来刚一个月，几家大客户已在认真谈别家。",
+      "pauseAfterMs": 220,
+      "rate": "-2%"
+    },
+    {
+      "text": "谷歌自研芯片以前只供自家，现在开始往外卖。",
+      "pauseAfterMs": 220,
+      "rate": "-2%"
+    },
+    {
+      "text": "有报道说，它明年芯片产量会跟英伟达大致持平。",
+      "pauseAfterMs": 220,
+      "rate": "-2%"
+    },
+    {
+      "text": "另一家大客户，同意租用谷歌和黑石合资公司的算力。",
+      "pauseAfterMs": 220,
+      "rate": "-2%"
+    },
+    {
+      "text": "经销商说取消订单变多了，有人叫它一场地震。",
+      "pauseAfterMs": 220,
+      "rate": "-2%"
+    },
+    {
+      "text": "AI帮着写的新软件，让程序从CUDA迁走容易多了。",
+      "pauseAfterMs": 220,
+      "rate": "-2%"
+    },
+    {
+      "text": "微软高管也明说：不希望受制于任何一家供应商。",
+      "pauseAfterMs": 220,
+      "rate": "-2%"
+    },
+    {
+      "text": "公司预计下财年营收涨75%，股价当天仍跌1.55%。",
+      "pauseAfterMs": 220,
+      "rate": "-2%"
+    },
+    {
+      "text": "你今年给AI套餐花了多少？评论区报个数。",
+      "pauseAfterMs": 480,
+      "rate": "-4%",
+      "pitch": "-2Hz"
+    }
+  ],
+  "variants": {
+    "xhs": {
+      "hook": "明年你的AI会员，可能跟着降价。",
+      "hookRate": "+36%",
+      "cta": "你今年给AI套餐花了多少？评论区报个数。",
+      "title": "芯片不再独家\n套餐会松动吗"
+    },
+    "dy": {
+      "hook": "黄仁勋刚回来，大客户就去找别家了。",
+      "hookRate": "+34%",
+      "cta": "是嫌贵还是怕押错？打1或2。",
+      "title": "客户为什么转头"
+    },
+    "bili": {
+      "hook": "大客户开始找备选，护城河是怎么松的？",
+      "hookRate": "+10%",
+      "cta": "是嫌贵，还是怕押在一个人身上？投币收藏聊聊。",
+      "title": "大客户找备选护城河怎么松的"
+    }
+  },
+  "statCardCandidates": [
+    {
+      "idx": 3,
+      "big": "大致持平",
+      "label": "明年两家芯片产量"
+    },
+    {
+      "idx": 8,
+      "big": "75% / -1.55%",
+      "label": "营收预期与当天股价"
+    }
+  ]
+}

@@ -1,0 +1,96 @@
+{
+  "slug": "gemini-cryptanalysis-guardrails",
+  "seed": 122803,
+  "series": "AI夜读:01",
+  "title": "AI快破密码了",
+  "date": "12.28",
+  "voice": "zh-CN-YunxiNeural",
+  "fps": 30,
+  "audio": "media/clips-gemini-cryptanalysis-guardrails-dy/r1/narration.mp3",
+  "captions": "generated/captions-gemini-cryptanalysis-guardrails-dy-r1.json",
+  "timeline": "generated/timeline-gemini-cryptanalysis-guardrails-dy-r1.json",
+  "sentences": [
+    {
+      "text": "AI快能破密码了，谷歌先给自己上锁。",
+      "rate": "+34%"
+    },
+    {
+      "text": "两款新模型，问怎么破正在用的加密，不答。",
+      "pauseAfterMs": 240,
+      "rate": "-2%"
+    },
+    {
+      "text": "换客气点问数学难题是不是没那么难，也不答。",
+      "pauseAfterMs": 240,
+      "rate": "-2%"
+    },
+    {
+      "text": "再拐一层，问两类计算问题的距离能否缩小，还是不答。",
+      "pauseAfterMs": 240,
+      "rate": "-2%"
+    },
+    {
+      "text": "三条合起来，是别动全网保密的地基。",
+      "pauseAfterMs": 240,
+      "rate": "-2%"
+    },
+    {
+      "text": "官方直言：面对AI或未来算力，一些常用加密没原先以为的牢。",
+      "pauseAfterMs": 240,
+      "rate": "-2%"
+    },
+    {
+      "text": "这叫先收割后解密：今天存下密文，等机器够用再算。",
+      "pauseAfterMs": 240,
+      "rate": "-2%"
+    },
+    {
+      "text": "谷歌把迁移目标提前到2029年，还拉上同行表态。",
+      "pauseAfterMs": 240,
+      "rate": "-2%"
+    },
+    {
+      "text": "争议在第三条：连纯理论的数学题，也可能被拦。",
+      "pauseAfterMs": 280,
+      "rate": "-2%"
+    },
+    {
+      "text": "该不该给AI划红线？支持打1，反对打2。",
+      "pauseAfterMs": 480,
+      "rate": "-4%",
+      "pitch": "-2Hz"
+    }
+  ],
+  "variants": {
+    "xhs": {
+      "hook": "手机银行的地基，谷歌自己先慌了。",
+      "hookRate": "+36%",
+      "cta": "你换过密码吗？评论区报个年份。",
+      "title": "手机银行的地基变了"
+    },
+    "dy": {
+      "hook": "AI快能破密码了，谷歌先给自己上锁。",
+      "hookRate": "+34%",
+      "cta": "该不该给AI划红线？支持打1，反对打2。",
+      "title": "AI快破密码了"
+    },
+    "bili": {
+      "hook": "为什么谷歌先给自家AI，划了三条密码学红线？",
+      "hookRate": "+8%",
+      "cta": "以后谁来判断一道题该不该问？投币收藏，评论区聊聊。",
+      "title": "为什么谷歌先给AI划了三条密码学红线"
+    }
+  },
+  "statCardCandidates": [
+    {
+      "idx": 4,
+      "big": "三条",
+      "label": "密码学红线"
+    },
+    {
+      "idx": 7,
+      "big": "2029",
+      "label": "谷歌迁移目标年"
+    }
+  ]
+}

@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>fengsKB · 运营中台</title>
+  <meta name="referrer" content="no-referrer" />
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <div class="app">
+    <aside class="sidebar">
+      <div class="brand">
+        <div class="brand-mark">F</div>
+        <div class="brand-text">
+          <div class="brand-title">fengsKB</div>
+          <div class="brand-sub">自媒体运营中台</div>
+        </div>
+      </div>
+
+      <nav class="nav" id="nav">
+        <button class="nav-item active" data-view="overview"><span class="nav-ico">◈</span><span>数据总览</span></button>
+        <button class="nav-item" data-view="videos"><span class="nav-ico">▤</span><span>视频分析</span></button>
+        <button class="nav-item" data-view="live"><span class="nav-ico">◉</span><span>实时追踪</span></button>
+        <button class="nav-item" data-view="sources"><span class="nav-ico">⚙</span><span>数据源</span></button>
+      </nav>
+
+      <div class="side-section">
+        <div class="side-label">平台连接</div>
+        <div id="sidePlatforms" class="side-platforms"></div>
+      </div>
+
+      <div class="side-footer">
+        <div class="sync-box">
+          <div class="sync-row"><span class="sync-dot" id="syncDot"></span><span id="syncStatus">等待首次同步</span></div>
+          <div class="sync-sub" id="syncCountdown">--</div>
+        </div>
+        <div class="side-version">LOCAL · v1.0 · B站实时 / 多平台待接入</div>
+      </div>
+    </aside>
+
+    <main class="main">
+      <header class="topbar">
+        <div class="topbar-left">
+          <h1 id="pageTitle">数据总览</h1>
+          <span id="demoBadge" class="badge badge-demo hidden">演示数据</span>
+          <span id="liveBadge" class="badge badge-live">实时</span>
+        </div>
+        <div class="topbar-right">
+          <span class="clock" id="clock"></span>
+          <button class="btn btn-ghost" id="btnSync"><span class="btn-ico">↻</span> 立即同步</button>
+          <button class="btn btn-primary" id="btnAdd"><span class="btn-ico">＋</span> 追踪视频</button>
+        </div>
+      </header>
+
+      <div id="demoBanner" class="demo-banner hidden">
+        <div class="demo-banner-icon">i</div>
+        <div class="demo-banner-body">
+          <strong>当前为演示数据</strong>，仅用于预览界面与图表；数字并非真实平台统计。
+          B站公开接口已就绪，粘贴你的 BV 号或 UID 即切换为真实实时采集。
+        </div>
+        <button class="demo-banner-btn" id="btnAddFromBanner">接入真实数据 →</button>
+      </div>
+
+      <div class="content">
+        <!-- 总览 -->
+        <section class="panel active" data-panel="overview">
+          <div id="overviewAccount"></div>
+          <div class="kpi-grid" id="kpiGrid"></div>
+          <div class="grid-main">
+            <div class="card card-trend">
+              <div class="card-head">
+                <div>
+                  <div class="card-title">播放量趋势</div>
+                  <div class="card-sub" id="trendSub">累计播放随时间变化</div>
+                </div>
+                <div class="seg" id="trendRange">
+                  <button class="seg-btn active" data-range="12">近 2h</button>
+                  <button class="seg-btn" data-range="24">近 4h</button>
+                </div>
+              </div>
+              <div class="chart-wrap" id="trendChart"></div>
+            </div>
+            <div class="card card-donut">
+              <div class="card-head"><div><div class="card-title">平台流量分布</div><div class="card-sub">按累计播放量</div></div></div>
+              <div id="donutChart" class="donut-wrap"></div>
+            </div>
+            <div class="card card-rank">
+              <div class="card-head">
+                <div><div class="card-title">内容表现榜</div><div class="card-sub">综合播放与互动质量排序</div></div>
+                <button class="link-btn" data-goto="videos">查看全部 →</button>
+              </div>
+              <div id="rankList" class="rank-list"></div>
+            </div>
+            <div class="card card-topic">
+              <div class="card-head"><div><div class="card-title">题材归因</div><div class="card-sub">不同选题的平均表现</div></div></div>
+              <div id="topicBars" class="topic-bars"></div>
+            </div>
+            <div class="card card-feed">
+              <div class="card-head">
+                <div><div class="card-title">实时动态</div><div class="card-sub">采集器推送的事件</div></div>
+                <button class="link-btn" data-goto="live">实时追踪 →</button>
+              </div>
+              <div id="overviewFeed" class="feed"></div>
+            </div>
+          </div>
+        </section>
+
+        <!-- 视频分析 -->
+        <section class="panel" data-panel="videos">
+          <div class="card card-filter">
+            <div class="filter-left">
+              <div class="chips" id="platformChips"></div>
+            </div>
+            <div class="filter-right">
+              <input id="videoSearch" class="input" type="search" placeholder="搜索标题 / 作者…" />
+              <select id="videoSort" class="select">
+                <option value="score">按热度分</option>
+                <option value="view">按播放量</option>
+                <option value="engagement_rate">按互动率</option>
+                <option value="views_per_min">按播放增速</option>
+                <option value="favorite_rate">按收藏率</option>
+              </select>
+            </div>
+          </div>
+          <div class="analysis-strip" id="analysisStrip"></div>
+          <div class="card card-table">
+            <div class="card-head"><div><div class="card-title">视频明细</div><div class="card-sub">点击任意一行展开完整指标与历史趋势</div></div></div>
+            <div class="table-scroll">
+              <table class="table" id="videoTable">
+                <thead><tr>
+                  <th>#</th><th>视频</th><th>平台</th><th class="num">播放量</th><th class="num">本轮增量</th>
+                  <th class="num">互动率</th><th class="num">收藏率</th><th class="num">播放/分</th><th>趋势</th><th class="num">热度分</th>
+                </tr></thead>
+                <tbody id="videoTbody"></tbody>
+              </table>
+            </div>
+          </div>
+        </section>
+
+        <!-- 实时追踪 -->
+        <section class="panel" data-panel="live">
+          <div class="live-hero">
+            <div class="live-hero-left">
+              <div class="live-pulse"><span class="pulse-ring"></span><span class="pulse-core"></span></div>
+              <div>
+                <div class="live-hero-title">实时采集管道运行中</div>
+                <div class="live-hero-sub" id="liveHeroSub">B站公开接口 · SSE 推送</div>
+              </div>
+            </div>
+            <div class="live-hero-right">
+              <div class="live-stat"><div class="live-stat-label">每分钟新增播放</div><div class="live-stat-val" id="liveVpm">0</div></div>
+              <div class="live-stat"><div class="live-stat-label">上次同步</div><div class="live-stat-val" id="liveLastSync">--</div></div>
+              <div class="live-stat"><div class="live-stat-label">下次同步</div><div class="live-stat-val" id="liveNextSync">--</div></div>
+            </div>
+          </div>
+          <div class="grid-live">
+            <div class="card">
+              <div class="card-head"><div><div class="card-title">实时事件流</div><div class="card-sub">突发流量、里程碑、粉丝变动</div></div>
+                <span class="pill pill-live" id="eventCount">0 条</span></div>
+              <div id="liveFeed" class="feed feed-tall"></div>
+            </div>
+            <div class="card">
+              <div class="card-head"><div><div class="card-title">采集器状态</div><div class="card-sub">轮询间隔与连接健康</div></div></div>
+              <div id="collectorInfo" class="kv-list"></div>
+              <div class="interval-row">
+                <label for="intervalSelect">采集间隔</label>
+                <select id="intervalSelect" class="select">
+                  <option value="30">30 秒</option><option value="60">60 秒</option>
+                  <option value="180">3 分钟</option><option value="600">10 分钟</option>
+                </select>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- 数据源 -->
+        <section class="panel" data-panel="sources">
+          <div id="accountProfile"></div>
+          <div class="sources-grid" id="platformCards"></div>
+          <div class="grid-sources">
+            <div class="card">
+              <div class="card-head">
+                <div><div class="card-title">已追踪视频</div><div class="card-sub">B站 BV 号实时采集</div></div>
+                <button class="btn btn-small btn-primary" id="btnAddVideo2">＋ 添加</button>
+              </div>
+              <div id="sourceVideos" class="source-list"></div>
+            </div>
+            <div class="card">
+              <div class="card-head">
+                <div><div class="card-title">已追踪账号</div><div class="card-sub">B站 UID 粉丝数采集</div></div>
+                <div style="display:flex;gap:6px">
+                  <button class="btn btn-small btn-ghost" id="btnCookie">Cookie</button>
+                  <button class="btn btn-small btn-ghost" id="btnImportSpace">导入投稿</button>
+                  <button class="btn btn-small btn-ghost" id="btnAddUid">＋ UID</button>
+                </div>
+              </div>
+              <div id="sourceAccounts" class="source-list"></div>
+              <div class="form-hint" style="margin-top:12px">无登录态时 B站投稿列表接口会拦截，可设置 Cookie 后点「导入投稿」自动拉取，或手动粘贴 BV 号。</div>
+            </div>
+          </div>
+          <div class="card" style="margin-top:14px">
+            <div class="card-head">
+              <div><div class="card-title">导入抖音 / 其他平台数据</div>
+                <div class="card-sub">从抖音创作者中心、小红书或公众号后台导出 CSV，粘贴后统一进入视频分析与总览</div></div>
+              <div style="display:flex;gap:8px;align-items:center">
+                <select id="importPlatform" class="select">
+                  <option value="douyin">抖音</option><option value="xiaohongshu">小红书</option>
+                  <option value="wechat">公众号</option><option value="bilibili">B站</option>
+                </select>
+                <button class="btn btn-small btn-primary" id="btnImportCsv">导入 CSV</button>
+              </div>
+            </div>
+            <textarea id="importCsv" class="input textarea" rows="4" placeholder="标题,播放量,点赞,收藏,分享,评论&#10;AI 正在改变剪辑,12500,680,320,95,42"></textarea>
+            <div class="form-hint">支持列名：标题/title、视频ID/external_id、播放量/view、点赞/like、投币/coin、收藏/favorite、分享/share、评论/reply。重复导入同一视频会新增一条快照，用于计算增量。</div>
+          </div>
+        </section>
+      </div>
+    </main>
+  </div>
+
+  <div class="drawer hidden" id="drawer">
+    <div class="drawer-mask" data-close-drawer></div>
+    <div class="drawer-panel" id="drawerPanel"></div>
+  </div>
+
+  <div class="modal hidden" id="modal">
+    <div class="modal-mask" data-close-modal></div>
+    <div class="modal-card">
+      <div class="modal-head"><h2 id="modalTitle">追踪视频</h2><button class="icon-btn" data-close-modal>✕</button></div>
+      <div id="modalBody"></div>
+    </div>
+  </div>
+
+  <div class="chart-tooltip hidden" id="chartTooltip"></div>
+  <div class="toast hidden" id="toast"></div>
+  <script src="/app.js"></script>
+</body>
+</html>

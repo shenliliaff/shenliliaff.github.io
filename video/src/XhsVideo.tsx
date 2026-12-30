@@ -51,6 +51,8 @@ export interface XhsVideoProps {
   statCards?: Record<number, XhsStatCard>;
   quoteIdx?: number;
   crossfadeFrames?: number;
+  /** "bottom" (default, XHS/B站) or "middle" (抖音：避开底部发布文案区) */
+  captionAnchor?: "bottom" | "middle";
 }
 
 const DEFAULT_CLIPS: XhsClipItem[] = [
@@ -151,7 +153,7 @@ const ClipLayer: React.FC<{
           height: "100%",
           objectFit: "cover",
           objectPosition: clip.focal,
-          filter: "contrast(1.04) saturate(0.93) brightness(0.97)",
+          filter: "contrast(1.03) saturate(1.06) brightness(1.10)",
           transform: `scale(${finalScale.toFixed(4)}) translate3d(${(tx + transX).toFixed(2)}px, ${(ty + transY).toFixed(2)}px, 0)`,
           transformOrigin: clip.focal,
         }}
@@ -174,6 +176,7 @@ export const XhsVideo: React.FC<XhsVideoProps> = ({
   quoteIdx = 11,
   crossfadeFrames = 16,
   transitions,
+  captionAnchor = "bottom",
 }) => {
   const frame = useCurrentFrame();
   const { fps, durationInFrames } = useVideoConfig();
@@ -220,7 +223,7 @@ export const XhsVideo: React.FC<XhsVideoProps> = ({
       <AbsoluteFill
         style={{
           background:
-            "radial-gradient(circle at 50% 45%, rgba(0,0,0,0) 42%, rgba(0,0,0,0.34) 100%), linear-gradient(180deg, rgba(0,0,0,.42) 0%, rgba(0,0,0,.05) 30%, rgba(0,0,0,.18) 60%, rgba(0,0,0,.74) 100%)",
+            "radial-gradient(circle at 50% 45%, rgba(0,0,0,0) 48%, rgba(0,0,0,0.18) 100%), linear-gradient(180deg, rgba(0,0,0,.34) 0%, rgba(0,0,0,0) 30%, rgba(0,0,0,.08) 60%, rgba(0,0,0,.48) 100%)",
         }}
       />
 
@@ -318,12 +321,12 @@ export const XhsVideo: React.FC<XhsVideoProps> = ({
         </div>
       )}
 
-      {/* 字幕：居中偏下、大白字黑描边，兼顾小红书右侧互动栏安全区 */}
+      {/* 字幕：默认居中偏下（小红书/B站）；抖音用 middle 避开底部发布文案区 */}
       {active && (
         <div
           style={{
             position: "absolute",
-            bottom: 305,
+            ...(captionAnchor === "middle" ? { top: 880 } : { bottom: 305 }),
             left: 72,
             right: 92,
             display: "flex",

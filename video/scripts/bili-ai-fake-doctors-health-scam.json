@@ -1,0 +1,101 @@
+{
+  "slug": "ai-fake-doctors-health-scam",
+  "seed": 122801,
+  "series": "AI夜读:01",
+  "title": "AI假专家是怎么进爸妈手机的",
+  "date": "12.27",
+  "voice": "zh-CN-XiaoyiNeural",
+  "fps": 30,
+  "audio": "media/clips-ai-fake-doctors-health-scam-bili/r1/narration.mp3",
+  "captions": "generated/captions-ai-fake-doctors-health-scam-bili-r1.json",
+  "timeline": "generated/timeline-ai-fake-doctors-health-scam-bili-r1.json",
+  "sentences": [
+    {
+      "text": "77万条未读消息背后，AI假专家是怎么被批量造出来的？",
+      "rate": "+8%"
+    },
+    {
+      "text": "手机里攒了77万多条未读，全是养生群。",
+      "pauseAfterMs": 240,
+      "rate": "-2%"
+    },
+    {
+      "text": "1900多个群，扫一下码就自动拉进去。",
+      "pauseAfterMs": 240,
+      "rate": "-2%"
+    },
+    {
+      "text": "群里主持人、专家，画面全是AI生成，没有一个真人。",
+      "pauseAfterMs": 240,
+      "rate": "-2%"
+    },
+    {
+      "text": "每天打卡看直播，绕一大圈，就为卖高价产品。",
+      "pauseAfterMs": 240,
+      "rate": "-2%"
+    },
+    {
+      "text": "以前造假还得雇人演，现在连脸都不用雇了。",
+      "pauseAfterMs": 240,
+      "rate": "-2%"
+    },
+    {
+      "text": "有的干脆仿冒真专家，连声音都一并复制。",
+      "pauseAfterMs": 240,
+      "rate": "-2%"
+    },
+    {
+      "text": "真搞科普的人不带货，一让你下单就该起疑。",
+      "pauseAfterMs": 240,
+      "rate": "-2%"
+    },
+    {
+      "text": "今晚翻一下家里群，看看转过几条讲座视频。",
+      "pauseAfterMs": 280,
+      "rate": "-2%"
+    },
+    {
+      "text": "你会怎么给家里长辈设一道筛子？投币收藏，评论区聊聊。",
+      "pauseAfterMs": 480,
+      "rate": "-4%",
+      "pitch": "-2Hz"
+    }
+  ],
+  "variants": {
+    "xhs": {
+      "hook": "爸妈群里那个名医，可能是AI编的。",
+      "hookRate": "+48%",
+      "cta": "你家群里转过几条？评论区报个数。",
+      "title": "爸妈群里的\n名医是AI编的"
+    },
+    "dy": {
+      "hook": "爸妈群里的名医，可能压根没这个人。",
+      "hookRate": "+40%",
+      "cta": "先退群还是先查证？打1或2。",
+      "title": "群里的名医不是人"
+    },
+    "bili": {
+      "hook": "77万条未读消息背后，AI假专家是怎么被批量造出来的？",
+      "hookRate": "+8%",
+      "cta": "你会怎么给家里长辈设一道筛子？投币收藏，评论区聊聊。",
+      "title": "AI假专家是怎么进爸妈手机的"
+    }
+  },
+  "statCardCandidates": [
+    {
+      "idx": 1,
+      "big": "77万+",
+      "label": "手机里的未读消息"
+    },
+    {
+      "idx": 2,
+      "big": "1900+",
+      "label": "被拉进的群聊"
+    },
+    {
+      "idx": 3,
+      "big": "0",
+      "label": "真人主持人"
+    }
+  ]
+}

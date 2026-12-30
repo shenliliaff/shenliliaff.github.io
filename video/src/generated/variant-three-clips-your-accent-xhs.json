@@ -1,0 +1,25 @@
+{
+  "slug": "three-clips-your-accent",
+  "platform": "xhs",
+  "seed": 3868987809,
+  "transitions": [
+    "dissolve",
+    "dip-black",
+    "push-in",
+    "slide-left",
+    "slide-up"
+  ],
+  "statCards": {
+    "1": {
+      "big": "3段录音",
+      "label": "取旋律、声线、曲风，拼出一首新歌"
+    },
+    "3": {
+      "big": "0.4元/首",
+      "label": "带参考音频的价格，不带只要0.2元"
+    }
+  },
+  "voice": "zh-CN-XiaoxiaoNeural",
+  "hook": "家族群里的语音，别急着信。",
+  "cta": "你一周在家族群发几条语音？评论区报个数。"
+}

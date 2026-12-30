@@ -1,0 +1,110 @@
+{
+  "slug": "ai-digital-shopper",
+  "seed": 122401,
+  "series": "AI夜读:01",
+  "title": "AI挑的未必更省",
+  "date": "12.23",
+  "voice": "zh-CN-YunxiNeural",
+  "fps": 30,
+  "audio": "media/clips-ai-digital-shopper-dy/r1/narration.mp3",
+  "captions": "generated/captions-ai-digital-shopper-dy-r1.json",
+  "timeline": "generated/timeline-ai-digital-shopper-dy-r1.json",
+  "sentences": [
+    {
+      "text": "AI帮你省钱，下一秒可能帮你花钱。",
+      "rate": "+28%"
+    },
+    {
+      "text": "比单价、凑满减、翻券包，一箱牛奶切三个App。",
+      "pauseAfterMs": 280,
+      "rate": "-2%"
+    },
+    {
+      "text": "像她这样的人，全国已经有一亿九千一百万。",
+      "pauseAfterMs": 280,
+      "rate": "-2%"
+    },
+    {
+      "text": "一份报告说，用AI选品比价的网民，占了一成六点九。",
+      "pauseAfterMs": 280,
+      "rate": "-2%"
+    },
+    {
+      "text": "同期生成式AI用户七亿一千一百万，占比过半。",
+      "pauseAfterMs": 280,
+      "rate": "-2%"
+    },
+    {
+      "text": "网民总数几乎没动，AI用户九个月多了一亿多。",
+      "pauseAfterMs": 280,
+      "rate": "-2%"
+    },
+    {
+      "text": "每五个网购的人里，大约一个把挑东西交了出去。",
+      "pauseAfterMs": 300,
+      "rate": "-2%"
+    },
+    {
+      "text": "可报告还写着四个字：一键下单。",
+      "pauseAfterMs": 280,
+      "rate": "-2%"
+    },
+    {
+      "text": "比价是省钱，下单是花钱，AI挑的未必更便宜。",
+      "pauseAfterMs": 300,
+      "rate": "-2%"
+    },
+    {
+      "text": "下单前自己再核一遍，还是全交给AI？评论区打1或2。",
+      "pauseAfterMs": 480,
+      "rate": "-4%",
+      "pitch": "-2Hz"
+    }
+  ],
+  "statCardCandidates": [
+    {
+      "idx": 2,
+      "big": "1.91亿",
+      "label": "让AI帮忙挑东西的网民"
+    },
+    {
+      "idx": 4,
+      "big": "50.6%",
+      "label": "生成式AI用户占比过半"
+    },
+    {
+      "idx": 6,
+      "big": "每5人约1人",
+      "label": "网购时把选品交给AI"
+    }
+  ],
+  "variants": {
+    "xhs": {
+      "hook": "你妈买牛奶，现在交给AI挑了。",
+      "hookRate": "+32%",
+      "cta": "你让AI替你下单过几次？评论区报个数。",
+      "ctaPauseMs": 480,
+      "ctaRate": "-4%",
+      "ctaPitch": "-2Hz",
+      "title": "妈买牛奶\n交给AI挑了"
+    },
+    "dy": {
+      "hook": "AI帮你省钱，下一秒可能帮你花钱。",
+      "hookRate": "+28%",
+      "cta": "下单前自己再核一遍，还是全交给AI？评论区打1或2。",
+      "ctaPauseMs": 480,
+      "ctaRate": "-4%",
+      "ctaPitch": "-2Hz",
+      "title": "AI挑的未必更省"
+    },
+    "bili": {
+      "hook": "一亿九千一百万人把挑东西交给AI，省下的到底是钱还是时间？",
+      "hookRate": "+12%",
+      "cta": "付款这一步该不该交出去？评论区聊聊，投币收藏。",
+      "ctaPauseMs": 480,
+      "ctaRate": "-4%",
+      "ctaPitch": "-2Hz",
+      "title": "1.91亿人把选品交给AI之后，谁为订单负责"
+    }
+  }
+}

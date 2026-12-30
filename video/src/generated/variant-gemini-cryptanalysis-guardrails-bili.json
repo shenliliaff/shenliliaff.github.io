@@ -1,0 +1,21 @@
+{
+  "slug": "gemini-cryptanalysis-guardrails",
+  "platform": "bili",
+  "seed": 1158200964,
+  "transitions": [
+    "dissolve",
+    "slide-left",
+    "push-in",
+    "dip-black",
+    "slide-up"
+  ],
+  "statCards": {
+    "7": {
+      "big": "2029",
+      "label": "谷歌迁移目标年"
+    }
+  },
+  "voice": "zh-CN-XiaoyiNeural",
+  "hook": "为什么谷歌先给自家AI，划了三条密码学红线？",
+  "cta": "以后谁来判断一道题该不该问？投币收藏，评论区聊聊。"
+}

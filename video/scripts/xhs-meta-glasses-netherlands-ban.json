@@ -1,0 +1,110 @@
+{
+  "slug": "meta-glasses-netherlands-ban",
+  "seed": 122501,
+  "series": "AI夜读:01",
+  "title": "戴智能眼镜\n对面不知情",
+  "date": "12.25",
+  "voice": "zh-CN-XiaoxiaoNeural",
+  "fps": 30,
+  "audio": "media/clips-meta-glasses-netherlands-ban/r1/narration.mp3",
+  "captions": "generated/captions-meta-glasses-netherlands-ban-r1.json",
+  "timeline": "generated/timeline-meta-glasses-netherlands-ban-r1.json",
+  "sentences": [
+    {
+      "text": "出门戴副眼镜，可能正被对面拍着。",
+      "rate": "+34%"
+    },
+    {
+      "text": "荷兰刚下了一道禁令，带摄像头的智能眼镜，先别卖了。",
+      "pauseAfterMs": 280,
+      "rate": "-2%"
+    },
+    {
+      "text": "不执行，明年一月起每天罚十万欧元，封顶一千万。",
+      "pauseAfterMs": 280,
+      "rate": "-2%"
+    },
+    {
+      "text": "争议就卡在一盏几毫米的小灯上。",
+      "pauseAfterMs": 280,
+      "rate": "-2%"
+    },
+    {
+      "text": "消费者实测：强光下稍微远一点，这灯就很难看清。",
+      "pauseAfterMs": 280,
+      "rate": "-2%"
+    },
+    {
+      "text": "拿张贴纸把灯一糊，眼镜照样能录。",
+      "pauseAfterMs": 280,
+      "rate": "-2%"
+    },
+    {
+      "text": "戴的人说是方便，对面的人却不知道自己被拍了。",
+      "pauseAfterMs": 280,
+      "rate": "-2%"
+    },
+    {
+      "text": "去年卖了七百四十万副，今年上半年又卖三百四十万。",
+      "pauseAfterMs": 280,
+      "rate": "-2%"
+    },
+    {
+      "text": "买过的人还能戴，但方便两个字，已经盖不住这件事。",
+      "pauseAfterMs": 300,
+      "rate": "-2%"
+    },
+    {
+      "text": "你身边有人戴这种眼镜吗？评论区报个数。",
+      "pauseAfterMs": 480,
+      "rate": "-4%",
+      "pitch": "-2Hz"
+    }
+  ],
+  "statCardCandidates": [
+    {
+      "idx": 2,
+      "big": "10万欧元/天",
+      "label": "不执行停售的罚单，封顶1000万"
+    },
+    {
+      "idx": 7,
+      "big": "740万副",
+      "label": "去年这类眼镜的销量"
+    },
+    {
+      "idx": 8,
+      "big": "340万副",
+      "label": "今年上半年销量"
+    }
+  ],
+  "variants": {
+    "xhs": {
+      "hook": "出门戴副眼镜，可能正被对面拍着。",
+      "hookRate": "+34%",
+      "cta": "你身边有人戴这种眼镜吗？评论区报个数。",
+      "ctaPauseMs": 480,
+      "ctaRate": "-4%",
+      "ctaPitch": "-2Hz",
+      "title": "戴智能眼镜\n对面不知情"
+    },
+    "dy": {
+      "hook": "对面那副眼镜，可能正在录你。",
+      "hookRate": "+32%",
+      "cta": "继续戴还是先别买？评论区打1或2。",
+      "ctaPauseMs": 480,
+      "ctaRate": "-4%",
+      "ctaPitch": "-2Hz",
+      "title": "这眼镜\n可能正在录你"
+    },
+    "bili": {
+      "hook": "为什么一副眼镜，能让荷兰下禁令停售，还开出每天十万欧元的罚单？",
+      "hookRate": "+12%",
+      "cta": "投币收藏：一盏小灯够不够扛起知情权？评论区聊聊。",
+      "ctaPauseMs": 480,
+      "ctaRate": "-4%",
+      "ctaPitch": "-2Hz",
+      "title": "为什么一副眼镜要停售，每天还罚十万欧元"
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "slug": "musk-christmas-grok-training",
+  "platform": "xhs",
+  "seed": 584031371,
+  "transitions": [
+    "dissolve",
+    "push-in",
+    "slide-up",
+    "slide-left",
+    "dip-black"
+  ],
+  "statCards": {
+    "5": {
+      "big": "4.5万 → 22万",
+      "label": "芯片数也涨了差不多五倍"
+    },
+    "1": {
+      "big": "22万块GB300",
+      "label": "马斯克说的训练集群规模"
+    },
+    "7": {
+      "big": "34分 vs 59分+",
+      "label": "第三方智能指数，Grok 4.7与头部模型"
+    }
+  },
+  "voice": "zh-CN-XiaoxiaoNeural",
+  "hook": "半年压成20天，你信吗？",
+  "cta": "你猜是真提速还是堆卡？评论区报个数。"
+}

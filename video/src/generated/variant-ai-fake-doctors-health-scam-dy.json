@@ -1,0 +1,25 @@
+{
+  "slug": "ai-fake-doctors-health-scam",
+  "platform": "dy",
+  "seed": 4076905840,
+  "transitions": [
+    "dissolve",
+    "slide-up",
+    "slide-left",
+    "dip-black",
+    "push-in"
+  ],
+  "statCards": {
+    "1": {
+      "big": "77万+",
+      "label": "手机里的未读消息"
+    },
+    "2": {
+      "big": "1900+",
+      "label": "被拉进的群聊"
+    }
+  },
+  "voice": "zh-CN-YunxiNeural",
+  "hook": "爸妈群里的名医，可能压根没这个人。",
+  "cta": "先退群还是先查证？打1或2。"
+}

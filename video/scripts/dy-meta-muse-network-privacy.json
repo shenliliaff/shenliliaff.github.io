@@ -1,0 +1,110 @@
+{
+  "slug": "meta-muse-network-privacy",
+  "seed": 122302,
+  "series": "AI夜读:01",
+  "title": "加密没破\n通知栏先漏了",
+  "date": "12.23",
+  "voice": "zh-CN-YunxiNeural",
+  "fps": 30,
+  "audio": "media/clips-meta-muse-network-privacy-dy/r1/narration.mp3",
+  "captions": "generated/captions-meta-muse-network-privacy-dy-r1.json",
+  "timeline": "generated/timeline-meta-muse-network-privacy-dy-r1.json",
+  "sentences": [
+    {
+      "text": "加密没破，消息还是被读走了。",
+      "rate": "+38%"
+    },
+    {
+      "text": "读的不是聊天内容，是手机通知栏那行预览。",
+      "pauseAfterMs": 280,
+      "rate": "-2%"
+    },
+    {
+      "text": "Meta刚上线AI替你约饭，同一天就被用户告了。",
+      "pauseAfterMs": 280,
+      "rate": "-2%"
+    },
+    {
+      "text": "诉状说，它绕开开关，扫了安卓推送通知。",
+      "pauseAfterMs": 300,
+      "rate": "-2%"
+    },
+    {
+      "text": "健康记录、金融账户、加密消息预览，都被指读过。",
+      "pauseAfterMs": 300,
+      "rate": "-2%"
+    },
+    {
+      "text": "端到端加密没坏，通知本来就在加密之外。",
+      "pauseAfterMs": 280,
+      "rate": "-2%"
+    },
+    {
+      "text": "应用只要拿到读取通知权限，弹出来那行它就看得见。",
+      "pauseAfterMs": 300,
+      "rate": "-2%"
+    },
+    {
+      "text": "Meta回应说有保护，指控也还没经过审理。",
+      "pauseAfterMs": 280,
+      "rate": "-2%"
+    },
+    {
+      "text": "AI越能替你办事，越要盯紧你点过允许的开关。",
+      "pauseAfterMs": 300,
+      "rate": "-2%"
+    },
+    {
+      "text": "现在去关通知权限，还是继续用？评论区打1或2。",
+      "pauseAfterMs": 480,
+      "rate": "-4%",
+      "pitch": "-2Hz"
+    }
+  ],
+  "statCardCandidates": [
+    {
+      "idx": 1,
+      "big": "1行预览",
+      "label": "通知栏里加密之外的内容"
+    },
+    {
+      "idx": 4,
+      "big": "3类信息",
+      "label": "诉状称被未经许可读取"
+    },
+    {
+      "idx": 8,
+      "big": "1个开关",
+      "label": "读取通知权限"
+    }
+  ],
+  "variants": {
+    "xhs": {
+      "hook": "AI替你约饭，先看一眼手机通知权限。",
+      "hookRate": "+30%",
+      "cta": "你手机里有几个AI开着读取通知？评论区报个数。",
+      "ctaPauseMs": 480,
+      "ctaRate": "-4%",
+      "ctaPitch": "-2Hz",
+      "title": "AI约饭前\n先看通知权限"
+    },
+    "dy": {
+      "hook": "加密没破，消息还是被读走了。",
+      "hookRate": "+38%",
+      "cta": "现在去关通知权限，还是继续用？评论区打1或2。",
+      "ctaPauseMs": 480,
+      "ctaRate": "-4%",
+      "ctaPitch": "-2Hz",
+      "title": "加密没破\n通知栏先漏了"
+    },
+    "bili": {
+      "hook": "端到端加密没被破解，为什么加密消息还是被AI读到了？",
+      "hookRate": "+12%",
+      "cta": "手机AI权限该怎么收？评论区聊聊，投币收藏。",
+      "ctaPauseMs": 480,
+      "ctaRate": "-4%",
+      "ctaPitch": "-2Hz",
+      "title": "加密聊天为什么还会被AI读到通知预览"
+    }
+  }
+}

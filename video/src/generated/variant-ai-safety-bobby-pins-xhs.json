@@ -1,0 +1,21 @@
+{
+  "slug": "ai-safety-bobby-pins",
+  "platform": "xhs",
+  "seed": 3911322522,
+  "transitions": [
+    "slide-up",
+    "dip-black",
+    "slide-left",
+    "push-in",
+    "dissolve"
+  ],
+  "statCards": {
+    "6": {
+      "big": "2家",
+      "label": "公司均否认指控"
+    }
+  },
+  "voice": "zh-CN-XiaoxiaoNeural",
+  "hook": "AI公司的安全防线，被自己人说是发夹粘的。",
+  "cta": "你敢信AI自己评的安全吗？评论区报个数。"
+}

@@ -1,0 +1,25 @@
+{
+  "slug": "claude-professor-email",
+  "platform": "dy",
+  "seed": 2902931257,
+  "transitions": [
+    "slide-up",
+    "dissolve",
+    "push-in",
+    "dip-black",
+    "slide-left"
+  ],
+  "statCards": {
+    "6": {
+      "big": "默认开启",
+      "label": "聊天可用于训练"
+    },
+    "2": {
+      "big": "1封",
+      "label": "来自AI公司的邮件"
+    }
+  },
+  "voice": "zh-CN-YunxiNeural",
+  "hook": "你没发的点子，可能被AI寄出去了。",
+  "cta": "你关过这个开关吗？关过打1，没关打2。"
+}

@@ -1,0 +1,25 @@
+{
+  "slug": "huang-yearend-apology-letter",
+  "platform": "xhs",
+  "seed": 3712490298,
+  "transitions": [
+    "dissolve",
+    "slide-left",
+    "push-in",
+    "slide-up",
+    "dip-black"
+  ],
+  "statCards": {
+    "7": {
+      "big": "超40%",
+      "label": "距10月高点仍跌"
+    },
+    "3": {
+      "big": "11天",
+      "label": "从辞职到全票复职"
+    }
+  },
+  "voice": "zh-CN-XiaoxiaoNeural",
+  "hook": "老板年终信先认错，员工会买账吗？",
+  "cta": "你收到过这样的年终信吗？评论区报个数。"
+}

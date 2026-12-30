@@ -1,0 +1,101 @@
+{
+  "slug": "claude-professor-email",
+  "seed": 122802,
+  "series": "AI夜读:01",
+  "title": "方案别随手贴进AI",
+  "date": "12.28",
+  "voice": "zh-CN-XiaoxiaoNeural",
+  "fps": 30,
+  "audio": "media/clips-claude-professor-email/r1/narration.mp3",
+  "captions": "generated/captions-claude-professor-email-r1.json",
+  "timeline": "generated/timeline-claude-professor-email-r1.json",
+  "sentences": [
+    {
+      "text": "没交的方案，别随手贴进AI对话框。",
+      "rate": "+36%"
+    },
+    {
+      "text": "一位研究者把未公开的构想，输进AI一起琢磨。",
+      "pauseAfterMs": 240,
+      "rate": "-2%"
+    },
+    {
+      "text": "过了一阵，那家AI公司的员工，主动给他发来邮件。",
+      "pauseAfterMs": 240,
+      "rate": "-2%"
+    },
+    {
+      "text": "邮件里的东西，跟他聊过的构想明显重合。",
+      "pauseAfterMs": 240,
+      "rate": "-2%"
+    },
+    {
+      "text": "他没敢一口咬定对方抄了，也承认没法证明因果。",
+      "pauseAfterMs": 240,
+      "rate": "-2%"
+    },
+    {
+      "text": "但他停用了，转头去翻数据设置。",
+      "pauseAfterMs": 240,
+      "rate": "-2%"
+    },
+    {
+      "text": "默认设置是用聊天内容训练模型，不参与得自己去点退出。",
+      "pauseAfterMs": 240,
+      "rate": "-2%"
+    },
+    {
+      "text": "多数人从来没点过，也没记得自己点过什么。",
+      "pauseAfterMs": 240,
+      "rate": "-2%"
+    },
+    {
+      "text": "简历、合同、没交的方案，贴之前先看一眼开关。",
+      "pauseAfterMs": 280,
+      "rate": "-2%"
+    },
+    {
+      "text": "你贴方案前看过设置吗？评论区报个数。",
+      "pauseAfterMs": 480,
+      "rate": "-4%",
+      "pitch": "-2Hz"
+    }
+  ],
+  "variants": {
+    "xhs": {
+      "hook": "没交的方案，别随手贴进AI对话框。",
+      "hookRate": "+36%",
+      "cta": "你贴方案前看过设置吗？评论区报个数。",
+      "title": "方案别随手贴进AI"
+    },
+    "dy": {
+      "hook": "你没发的点子，可能被AI寄出去了。",
+      "hookRate": "+44%",
+      "cta": "你关过这个开关吗？关过打1，没关打2。",
+      "title": "没发的想法\n被AI寄出去了"
+    },
+    "bili": {
+      "hook": "跟AI聊过的未公开想法，为什么会让研究者收到一封邮件？",
+      "hookRate": "+8%",
+      "cta": "你会把训练开关当成默认必查项吗？投币收藏，评论区聊聊。",
+      "title": "AI聊天默认能用来训练，边界在哪"
+    }
+  },
+  "statCardCandidates": [
+    {
+      "idx": 2,
+      "big": "1封",
+      "label": "来自AI公司的邮件"
+    },
+    {
+      "idx": 6,
+      "big": "默认开启",
+      "label": "聊天可用于训练"
+    },
+    {
+      "idx": 8,
+      "big": "3类内容",
+      "label": "简历·合同·方案"
+    }
+  ]
+}

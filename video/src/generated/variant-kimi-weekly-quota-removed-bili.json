@@ -1,0 +1,29 @@
+{
+  "slug": "kimi-weekly-quota-removed",
+  "platform": "bili",
+  "seed": 3444835537,
+  "transitions": [
+    "push-in",
+    "slide-left",
+    "slide-up",
+    "dip-black",
+    "dissolve"
+  ],
+  "statCards": {
+    "4": {
+      "big": "25%",
+      "label": "按当期月额度统一回退"
+    },
+    "6": {
+      "big": "2道闸没撤",
+      "label": "5小时滚动 + 月度共享池"
+    },
+    "5": {
+      "big": "100万token",
+      "label": "新模型 K3.2 Flash 上下文"
+    }
+  },
+  "voice": "zh-CN-XiaoyiNeural",
+  "hook": "Kimi撤了老会员七天周限额，为什么还是不够用？",
+  "cta": "订阅制该不该新老同权？评论区聊聊，投币收藏。"
+}

@@ -1,0 +1,110 @@
+{
+  "slug": "tesla-cybercab-private-delivery",
+  "seed": 122402,
+  "series": "AI夜读:01",
+  "title": "二十万买车\n月供两千",
+  "date": "12.24",
+  "voice": "zh-CN-XiaoxiaoNeural",
+  "fps": 30,
+  "audio": "media/clips-tesla-cybercab-private-delivery/r1/narration.mp3",
+  "captions": "generated/captions-tesla-cybercab-private-delivery-r1.json",
+  "timeline": "generated/timeline-tesla-cybercab-private-delivery-r1.json",
+  "sentences": [
+    {
+      "text": "二十万买辆车，每月还得交两千。",
+      "rate": "+30%"
+    },
+    {
+      "text": "特斯拉把没方向盘的车，开到了个人家门口。",
+      "pauseAfterMs": 280,
+      "rate": "-2%"
+    },
+    {
+      "text": "车价两万九千九百九十美元，约合二十万人民币。",
+      "pauseAfterMs": 280,
+      "rate": "-2%"
+    },
+    {
+      "text": "每月再付二百九十九美元，约两千元订阅费。",
+      "pauseAfterMs": 280,
+      "rate": "-2%"
+    },
+    {
+      "text": "首月免费，之后不订，车就动不了。",
+      "pauseAfterMs": 280,
+      "rate": "-2%"
+    },
+    {
+      "text": "想自己开？连方向盘都摸不着。",
+      "pauseAfterMs": 280,
+      "rate": "-2%"
+    },
+    {
+      "text": "一年两万四，买车二十万还得按年交启动权。",
+      "pauseAfterMs": 280,
+      "rate": "-2%"
+    },
+    {
+      "text": "只能在三个城市划定片区跑，不能接单赚钱。",
+      "pauseAfterMs": 280,
+      "rate": "-2%"
+    },
+    {
+      "text": "充电得去指定站点让人插枪，开关捏在厂家手里。",
+      "pauseAfterMs": 300,
+      "rate": "-2%"
+    },
+    {
+      "text": "这钱你愿意花吗？评论区报个预算。",
+      "pauseAfterMs": 480,
+      "rate": "-4%",
+      "pitch": "-2Hz"
+    }
+  ],
+  "statCardCandidates": [
+    {
+      "idx": 2,
+      "big": "20万元",
+      "label": "车价 29990 美元"
+    },
+    {
+      "idx": 3,
+      "big": "299美元/月",
+      "label": "约2007元，不订车开不动"
+    },
+    {
+      "idx": 6,
+      "big": "2.4万元/年",
+      "label": "订阅费相当于每年再交一笔"
+    }
+  ],
+  "variants": {
+    "xhs": {
+      "hook": "二十万买辆车，每月还得交两千。",
+      "hookRate": "+30%",
+      "cta": "这钱你愿意花吗？评论区报个预算。",
+      "ctaPauseMs": 480,
+      "ctaRate": "-4%",
+      "ctaPitch": "-2Hz",
+      "title": "二十万买车\n月供两千"
+    },
+    "dy": {
+      "hook": "20万买车，每月两千才让开。",
+      "hookRate": "+32%",
+      "cta": "现在签字还是再等两年？评论区打1或2。",
+      "ctaPauseMs": 480,
+      "ctaRate": "-4%",
+      "ctaPitch": "-2Hz",
+      "title": "20万买车\n月付2000才让开"
+    },
+    "bili": {
+      "hook": "花二十万买一辆没有方向盘的车，为什么每月还要再交两千才能启动？",
+      "hookRate": "+12%",
+      "cta": "订阅制买车算不算真拥有？投币收藏，评论区聊聊。",
+      "ctaPauseMs": 480,
+      "ctaRate": "-4%",
+      "ctaPitch": "-2Hz",
+      "title": "为什么二十万买了车还要按月交两千才能开"
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "slug": "ai-safety-bobby-pins",
+  "platform": "bili",
+  "seed": 958177114,
+  "transitions": [
+    "dip-black",
+    "dissolve",
+    "slide-up",
+    "slide-left",
+    "push-in"
+  ],
+  "statCards": {
+    "1": {
+      "big": "7名",
+      "label": "研究员公开说法"
+    },
+    "6": {
+      "big": "2家",
+      "label": "公司均否认指控"
+    }
+  },
+  "voice": "zh-CN-XiaoyiNeural",
+  "hook": "一道本该拦住风险的安全防线，被内部人叫成发夹加胶带。",
+  "cta": "投币收藏，评论区聊聊你会怎么给AI上这道锁。"
+}

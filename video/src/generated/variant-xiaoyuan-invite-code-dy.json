@@ -1,0 +1,25 @@
+{
+  "slug": "xiaoyuan-invite-code",
+  "platform": "dy",
+  "seed": 2442743888,
+  "transitions": [
+    "slide-left",
+    "push-in",
+    "slide-up",
+    "dissolve",
+    "dip-black"
+  ],
+  "statCards": {
+    "5": {
+      "big": "8项",
+      "label": "隐私栏关联身份数据"
+    },
+    "3": {
+      "big": "317兆",
+      "label": "装完还要等邀请码"
+    }
+  },
+  "voice": "zh-CN-YunxiNeural",
+  "hook": "免费装个AI，注销时连旧账一起清。",
+  "cta": "先排队还是先放弃？打1或2。"
+}

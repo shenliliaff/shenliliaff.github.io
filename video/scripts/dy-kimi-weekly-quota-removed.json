@@ -1,0 +1,105 @@
+{
+  "slug": "kimi-weekly-quota-removed",
+  "seed": 122403,
+  "series": "AI夜读:01",
+  "title": "先买的人多一道锁",
+  "date": "12.24",
+  "voice": "zh-CN-YunxiNeural",
+  "fps": 30,
+  "audio": "media/clips-kimi-weekly-quota-removed-dy/r1/narration.mp3",
+  "captions": "generated/captions-kimi-weekly-quota-removed-dy-r1.json",
+  "timeline": "generated/timeline-kimi-weekly-quota-removed-dy-r1.json",
+  "sentences": [
+    {
+      "text": "先买会员的人，反而多一道锁。",
+      "rate": "+28%"
+    },
+    {
+      "text": "12月23日官方认了「考虑不周」，老套餐周窗口改成「无」。",
+      "pauseAfterMs": 280,
+      "rate": "-2%"
+    },
+    {
+      "text": "老套餐以前除了五小时频限，还多一道七天刷新。",
+      "pauseAfterMs": 280,
+      "rate": "-2%"
+    },
+    {
+      "text": "新套餐Plus及以上早没周限额，先买的人反而多一道锁。",
+      "pauseAfterMs": 280,
+      "rate": "-2%"
+    },
+    {
+      "text": "还统一回退额度：按当期月额度百分之二十五，已用不足归零。",
+      "pauseAfterMs": 300,
+      "rate": "-2%"
+    },
+    {
+      "text": "前一天刚发K3.2 Flash，一百万token上下文。",
+      "pauseAfterMs": 280,
+      "rate": "-2%"
+    },
+    {
+      "text": "但五小时滚动频限和月度共享额度池都没撤。",
+      "pauseAfterMs": 280,
+      "rate": "-2%"
+    },
+    {
+      "text": "对话、Agent、PPT全从一个池子扣，松的是一周撞墙。",
+      "pauseAfterMs": 300,
+      "rate": "-2%"
+    },
+    {
+      "text": "去查额度还是继续用？评论区打1或2。",
+      "pauseAfterMs": 480,
+      "rate": "-4%",
+      "pitch": "-2Hz"
+    }
+  ],
+  "statCardCandidates": [
+    {
+      "idx": 4,
+      "big": "25%",
+      "label": "按当期月额度统一回退"
+    },
+    {
+      "idx": 5,
+      "big": "100万token",
+      "label": "新模型 K3.2 Flash 上下文"
+    },
+    {
+      "idx": 6,
+      "big": "2道闸没撤",
+      "label": "5小时滚动 + 月度共享池"
+    }
+  ],
+  "variants": {
+    "xhs": {
+      "hook": "老会员的七天额度墙，Kimi给拆了。",
+      "hookRate": "+26%",
+      "cta": "你的会员被限过几次？评论区报个数。",
+      "ctaPauseMs": 480,
+      "ctaRate": "-4%",
+      "ctaPitch": "-2Hz",
+      "title": "老会员的额度墙\n拆了"
+    },
+    "dy": {
+      "hook": "先买会员的人，反而多一道锁。",
+      "hookRate": "+28%",
+      "cta": "去查额度还是继续用？评论区打1或2。",
+      "ctaPauseMs": 480,
+      "ctaRate": "-4%",
+      "ctaPitch": "-2Hz",
+      "title": "先买的人多一道锁"
+    },
+    "bili": {
+      "hook": "Kimi撤了老会员七天周限额，为什么还是不够用？",
+      "hookRate": "+12%",
+      "cta": "订阅制该不该新老同权？评论区聊聊，投币收藏。",
+      "ctaPauseMs": 480,
+      "ctaRate": "-4%",
+      "ctaPitch": "-2Hz",
+      "title": "周限额撤了为什么还是不够用：Kimi新老套餐怎么算"
+    }
+  }
+}

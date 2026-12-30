@@ -1,0 +1,81 @@
+{
+  "title": "不是黑客是没锁门",
+  "date": "12.30",
+  "voice": "zh-CN-YunxiNeural",
+  "fps": 30,
+  "audio": "media/clips-google-gemini-code-theft-dy/r1/narration.mp3",
+  "audioDurationSeconds": 40.202,
+  "durationInFrames": 1216,
+  "captions": [
+    {
+      "text": "谷歌代码被偷，靠的不是黑客。",
+      "startMs": 190,
+      "endMs": 1999,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "圣诞两天，有人进了托管模型的云测试环境。",
+      "startMs": 2279,
+      "endMs": 6088,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "拿走两款已公开模型的代码副本，不是模型权重。",
+      "startMs": 6168,
+      "endMs": 10040,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "入口那句描述才让人停顿：涉及员工凭据的漏洞。",
+      "startMs": 10120,
+      "endMs": 14151,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "像装了指纹锁，有人倒垃圾顺手把门虚掩了。",
+      "startMs": 14231,
+      "endMs": 17925,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "谷歌说已把对方挡在外面，没发现用户数据被访问。",
+      "startMs": 18005,
+      "endMs": 22401,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "也没发现模型被篡改，产品照常运行。",
+      "startMs": 22481,
+      "endMs": 26468,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "按当地规定披露后，股价当天跌了1.6%。",
+      "startMs": 26548,
+      "endMs": 30700,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "你每天拍给AI的简历和单据，靠的就是对方那道门。",
+      "startMs": 30780,
+      "endMs": 35454,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "还敢把简历传给AI吗？敢打1，不敢打2。",
+      "startMs": 35574,
+      "endMs": 39794,
+      "timestampMs": null,
+      "confidence": null
+    }
+  ]
+}

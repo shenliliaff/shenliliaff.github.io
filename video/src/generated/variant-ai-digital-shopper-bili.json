@@ -1,0 +1,25 @@
+{
+  "slug": "ai-digital-shopper",
+  "platform": "bili",
+  "seed": 3732409566,
+  "transitions": [
+    "slide-left",
+    "push-in",
+    "dissolve",
+    "slide-up",
+    "dip-black"
+  ],
+  "statCards": {
+    "2": {
+      "big": "1.91亿",
+      "label": "让AI帮忙挑东西的网民"
+    },
+    "4": {
+      "big": "50.6%",
+      "label": "生成式AI用户占比过半"
+    }
+  },
+  "voice": "zh-CN-XiaoyiNeural",
+  "hook": "一亿九千一百万人把挑东西交给AI，省下的到底是钱还是时间？",
+  "cta": "付款这一步该不该交出去？评论区聊聊，投币收藏。"
+}

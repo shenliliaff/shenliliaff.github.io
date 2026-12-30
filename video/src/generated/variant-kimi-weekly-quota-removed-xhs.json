@@ -1,0 +1,21 @@
+{
+  "slug": "kimi-weekly-quota-removed",
+  "platform": "xhs",
+  "seed": 465844098,
+  "transitions": [
+    "slide-left",
+    "dip-black",
+    "slide-up",
+    "push-in",
+    "dissolve"
+  ],
+  "statCards": {
+    "4": {
+      "big": "25%",
+      "label": "按当期月额度统一回退"
+    }
+  },
+  "voice": "zh-CN-XiaoxiaoNeural",
+  "hook": "老会员的七天额度墙，Kimi给拆了。",
+  "cta": "你的会员被限过几次？评论区报个数。"
+}

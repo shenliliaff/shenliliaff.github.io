@@ -1,0 +1,21 @@
+{
+  "slug": "kimi-weekly-quota-removed",
+  "platform": "dy",
+  "seed": 118678052,
+  "transitions": [
+    "push-in",
+    "dissolve",
+    "slide-left",
+    "slide-up",
+    "dip-black"
+  ],
+  "statCards": {
+    "6": {
+      "big": "2道闸没撤",
+      "label": "5小时滚动 + 月度共享池"
+    }
+  },
+  "voice": "zh-CN-YunxiNeural",
+  "hook": "先买会员的人，反而多一道锁。",
+  "cta": "去查额度还是继续用？评论区打1或2。"
+}

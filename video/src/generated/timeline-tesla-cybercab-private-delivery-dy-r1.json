@@ -1,0 +1,81 @@
+{
+  "title": "20万买车\n月付2000才让开",
+  "date": "12.24",
+  "voice": "zh-CN-YunxiNeural",
+  "fps": 30,
+  "audio": "media/clips-tesla-cybercab-private-delivery-dy/r1/narration.mp3",
+  "audioDurationSeconds": 38.87,
+  "durationInFrames": 1176,
+  "captions": [
+    {
+      "text": "20万买车，每月两千才让开。",
+      "startMs": 190,
+      "endMs": 2215,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "特斯拉把没方向盘的车，开到了个人家门口。",
+      "startMs": 2495,
+      "endMs": 5624,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "车价两万九千九百九十美元，约合二十万人民币。",
+      "startMs": 5764,
+      "endMs": 9979,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "每月再付二百九十九美元，约两千元订阅费。",
+      "startMs": 10119,
+      "endMs": 13917,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "首月免费，之后不订，车就动不了。",
+      "startMs": 14057,
+      "endMs": 17449,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "想自己开？连方向盘都摸不着。",
+      "startMs": 17589,
+      "endMs": 20996,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "一年两万四，买车二十万还得按年交启动权。",
+      "startMs": 21136,
+      "endMs": 25135,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "只能在三个城市划定片区跑，不能接单赚钱。",
+      "startMs": 25275,
+      "endMs": 28958,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "充电得去指定站点让人插枪，开关捏在厂家手里。",
+      "startMs": 29098,
+      "endMs": 33783,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "现在签字还是再等两年？评论区打1或2。",
+      "startMs": 33943,
+      "endMs": 38468,
+      "timestampMs": null,
+      "confidence": null
+    }
+  ]
+}

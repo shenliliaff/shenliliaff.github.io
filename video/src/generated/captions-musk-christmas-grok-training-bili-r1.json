@@ -1,0 +1,72 @@
+[
+  {
+    "text": "半年压成20天，马斯克这笔账到底怎么算？",
+    "startMs": 190,
+    "endMs": 3712,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "他说22万块英伟达GB300，20天训完3.6万亿参数。",
+    "startMs": 3992,
+    "endMs": 10091,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "前后约130万亿token，旧软件得干半年多。",
+    "startMs": 10211,
+    "endMs": 14558,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "旧版基于谷歌JAX，只能调动约4.5万块卡。",
+    "startMs": 14678,
+    "endMs": 18982,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "他们用C加加重写训练栈，让22万块卡齐跑。",
+    "startMs": 19102,
+    "endMs": 23276,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "可芯片也从4.5万涨到22万，差不多五倍。",
+    "startMs": 23396,
+    "endMs": 27616,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "同一批硬件没跑过对照，提速多少只能靠信。",
+    "startMs": 27736,
+    "endMs": 31712,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "第三方指数里，Grok 4.7是34分，头部模型59分以上。",
+    "startMs": 31832,
+    "endMs": 37848,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "钱能买卡，调顺溜的人不好买。",
+    "startMs": 37968,
+    "endMs": 40703,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "这20天是软件赢还是卡堆出来的？投币收藏，评论区聊聊。",
+    "startMs": 40863,
+    "endMs": 47000,
+    "timestampMs": null,
+    "confidence": null
+  }
+]

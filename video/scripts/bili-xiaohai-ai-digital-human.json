@@ -1,0 +1,110 @@
+{
+  "slug": "xiaohai-ai-digital-human",
+  "seed": 122301,
+  "series": "AI夜读:01",
+  "title": "AI数字人卖惨带货是怎么运作的",
+  "date": "12.22",
+  "voice": "zh-CN-XiaoyiNeural",
+  "fps": 30,
+  "audio": "media/clips-xiaohai-ai-digital-human-bili/r1/narration.mp3",
+  "captions": "generated/captions-xiaohai-ai-digital-human-bili-r1.json",
+  "timeline": "generated/timeline-xiaohai-ai-digital-human-bili-r1.json",
+  "sentences": [
+    {
+      "text": "一条卖惨短视频背后，是一整条被AI压低成本的情感陷阱产业链。",
+      "rate": "+12%"
+    },
+    {
+      "text": "屏幕里那个没爹没娘的小海，从来没存在过。",
+      "pauseAfterMs": 280,
+      "rate": "-2%"
+    },
+    {
+      "text": "监管部门通报，清理了三十多万条这类短视频。",
+      "pauseAfterMs": 280,
+      "rate": "-2%"
+    },
+    {
+      "text": "处置账号六万多个，第一条就是AI数字人卖惨带货。",
+      "pauseAfterMs": 300,
+      "rate": "-2%"
+    },
+    {
+      "text": "它先让你心疼，再顺手挂个购物链接。",
+      "pauseAfterMs": 280,
+      "rate": "-2%"
+    },
+    {
+      "text": "你以为是在帮人，其实是在被推销。",
+      "pauseAfterMs": 300,
+      "rate": "-2%"
+    },
+    {
+      "text": "以前得找演员搭破屋，现在几句提示词就能生十个身世。",
+      "pauseAfterMs": 300,
+      "rate": "-2%"
+    },
+    {
+      "text": "还有人假扮外卖骑手，拿孩子注意力吓唬家长。",
+      "pauseAfterMs": 280,
+      "rate": "-2%"
+    },
+    {
+      "text": "AI没多高明，是把这门生意的房租降到了零。",
+      "pauseAfterMs": 300,
+      "rate": "-2%"
+    },
+    {
+      "text": "怎么给长辈识别这种视频？评论区聊聊，投币收藏。",
+      "pauseAfterMs": 480,
+      "rate": "-4%",
+      "pitch": "-2Hz"
+    }
+  ],
+  "statCardCandidates": [
+    {
+      "idx": 2,
+      "big": "30.1万条",
+      "label": "清理违法违规短视频"
+    },
+    {
+      "idx": 3,
+      "big": "6.4万个",
+      "label": "处置相关账号"
+    },
+    {
+      "idx": 6,
+      "big": "10个",
+      "label": "一晚能生成的身世"
+    }
+  ],
+  "variants": {
+    "xhs": {
+      "hook": "爸妈刷到苦命孩子，先别急着下单。",
+      "hookRate": "+30%",
+      "cta": "家里长辈转过这种卖惨视频吗？评论区报个数。",
+      "ctaPauseMs": 480,
+      "ctaRate": "-4%",
+      "ctaPitch": "-2Hz",
+      "title": "转给爸妈：\n别被卖惨带货骗"
+    },
+    "dy": {
+      "hook": "昨晚刚生成的苦命孩子，今天就在卖货。",
+      "hookRate": "+28%",
+      "cta": "先心疼还是先查是不是AI？打1或2。",
+      "ctaPauseMs": 480,
+      "ctaRate": "-4%",
+      "ctaPitch": "-2Hz",
+      "title": "哭得越惨\n越可能是AI"
+    },
+    "bili": {
+      "hook": "一条卖惨短视频背后，是一整条被AI压低成本的情感陷阱产业链。",
+      "hookRate": "+12%",
+      "cta": "怎么给长辈识别这种视频？评论区聊聊，投币收藏。",
+      "ctaPauseMs": 480,
+      "ctaRate": "-4%",
+      "ctaPitch": "-2Hz",
+      "title": "AI数字人卖惨带货是怎么运作的"
+    }
+  }
+}

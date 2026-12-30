@@ -1,0 +1,96 @@
+{
+  "slug": "ai-safety-bobby-pins",
+  "seed": 122903,
+  "series": "AI夜读:01",
+  "title": "发夹和胶带\n撑着AI安全",
+  "date": "12.29",
+  "voice": "zh-CN-XiaoyiNeural",
+  "fps": 30,
+  "audio": "media/clips-ai-safety-bobby-pins-bili/r1/narration.mp3",
+  "captions": "generated/captions-ai-safety-bobby-pins-bili-r1.json",
+  "timeline": "generated/timeline-ai-safety-bobby-pins-bili-r1.json",
+  "sentences": [
+    {
+      "text": "一道本该拦住风险的安全防线，被内部人叫成发夹加胶带。",
+      "rate": "+18%"
+    },
+    {
+      "text": "七名现任和前任研究员，说出了同一件事。",
+      "pauseAfterMs": 220,
+      "rate": "-2%"
+    },
+    {
+      "text": "有人担心模型可能被滥用，版本还是照常发了。",
+      "pauseAfterMs": 220,
+      "rate": "-2%"
+    },
+    {
+      "text": "一项发布政策被削弱，理由是新版注定会违反它。",
+      "pauseAfterMs": 220,
+      "rate": "-2%"
+    },
+    {
+      "text": "另一边，有员工建群想尽快凑出安全论证，把进度拉回去。",
+      "pauseAfterMs": 220,
+      "rate": "-2%"
+    },
+    {
+      "text": "公司回应说，那是对严肃技术讨论的曲解。",
+      "pauseAfterMs": 220,
+      "rate": "-2%"
+    },
+    {
+      "text": "两家公司都否认指控，这些说法目前也无法独立核实。",
+      "pauseAfterMs": 220,
+      "rate": "-2%"
+    },
+    {
+      "text": "真正让人坐不住的，是规则被要发布的产品一点点顶弯。",
+      "pauseAfterMs": 220,
+      "rate": "-2%"
+    },
+    {
+      "text": "你每天用的助手，下一版该由谁来把关？",
+      "pauseAfterMs": 260,
+      "rate": "-2%"
+    },
+    {
+      "text": "投币收藏，评论区聊聊你会怎么给AI上这道锁。",
+      "pauseAfterMs": 480,
+      "rate": "-4%",
+      "pitch": "-2Hz"
+    }
+  ],
+  "variants": {
+    "xhs": {
+      "hook": "AI公司的安全防线，被自己人说是发夹粘的。",
+      "hookRate": "+42%",
+      "cta": "你敢信AI自己评的安全吗？评论区报个数。",
+      "title": "AI安全靠发夹粘着"
+    },
+    "dy": {
+      "hook": "放行新模型的理由，竟是它注定会违反规则。",
+      "hookRate": "+42%",
+      "cta": "先停更还是照常发？打1或2。",
+      "title": "规则被模型顶弯了"
+    },
+    "bili": {
+      "hook": "一道本该拦住风险的安全防线，被内部人叫成发夹加胶带。",
+      "hookRate": "+18%",
+      "cta": "投币收藏，评论区聊聊你会怎么给AI上这道锁。",
+      "title": "发夹和胶带\n撑着AI安全"
+    }
+  },
+  "statCardCandidates": [
+    {
+      "idx": 1,
+      "big": "7名",
+      "label": "研究员公开说法"
+    },
+    {
+      "idx": 6,
+      "big": "2家",
+      "label": "公司均否认指控"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "slug": "openai-revenue-stalls",
+  "platform": "bili",
+  "seed": 69726405,
+  "transitions": [
+    "slide-up",
+    "slide-left",
+    "push-in",
+    "dissolve",
+    "dip-black"
+  ],
+  "statCards": {
+    "6": {
+      "big": "6000亿",
+      "label": "算力投入承诺（美元）"
+    }
+  },
+  "voice": "zh-CN-XiaoyiNeural",
+  "hook": "12亿用户撑不起500亿美元？算力账到底怎么算不平？",
+  "cta": "你觉得免费档会先加广告还是先涨价？投币收藏，评论区深聊。"
+}

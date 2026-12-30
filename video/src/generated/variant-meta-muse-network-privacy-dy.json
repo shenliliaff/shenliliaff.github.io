@@ -1,0 +1,21 @@
+{
+  "slug": "meta-muse-network-privacy",
+  "platform": "dy",
+  "seed": 3617569685,
+  "transitions": [
+    "push-in",
+    "slide-left",
+    "slide-up",
+    "dissolve",
+    "dip-black"
+  ],
+  "statCards": {
+    "1": {
+      "big": "1行预览",
+      "label": "通知栏里加密之外的内容"
+    }
+  },
+  "voice": "zh-CN-YunxiNeural",
+  "hook": "加密没破，你的消息还是被读走了。",
+  "cta": "现在去关通知权限，还是继续用？评论区打1或2。"
+}

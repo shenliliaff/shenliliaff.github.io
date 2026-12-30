@@ -1,0 +1,21 @@
+{
+  "slug": "ai-digital-shopper",
+  "platform": "xhs",
+  "seed": 4261239256,
+  "transitions": [
+    "slide-left",
+    "dip-black",
+    "push-in",
+    "dissolve",
+    "slide-up"
+  ],
+  "statCards": {
+    "2": {
+      "big": "1.91亿",
+      "label": "让AI帮忙挑东西的网民"
+    }
+  },
+  "voice": "zh-CN-XiaoxiaoNeural",
+  "hook": "你妈买牛奶，现在交给AI挑了。",
+  "cta": "你让AI替你下单过几次？评论区报个数。"
+}

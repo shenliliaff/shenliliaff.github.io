@@ -1,0 +1,25 @@
+{
+  "slug": "your-pc-mines-at-night",
+  "platform": "dy",
+  "seed": 2922375242,
+  "transitions": [
+    "slide-left",
+    "slide-up",
+    "dip-black",
+    "push-in",
+    "dissolve"
+  ],
+  "statCards": {
+    "4": {
+      "big": "7种",
+      "label": "后台同时跑的程序"
+    },
+    "7": {
+      "big": "Token",
+      "label": "按月充的钱被偷用"
+    }
+  },
+  "voice": "zh-CN-YunxiNeural",
+  "hook": "电脑一闲下来，显卡就替陌生人加班。",
+  "cta": "今晚查电脑还是先改密码？打1或2。"
+}

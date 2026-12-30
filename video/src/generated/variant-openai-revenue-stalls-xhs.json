@@ -1,0 +1,25 @@
+{
+  "slug": "openai-revenue-stalls",
+  "platform": "xhs",
+  "seed": 4079515426,
+  "transitions": [
+    "slide-left",
+    "dissolve",
+    "dip-black",
+    "push-in",
+    "slide-up"
+  ],
+  "statCards": {
+    "5": {
+      "big": "135亿",
+      "label": "单季现金消耗（美元）"
+    },
+    "6": {
+      "big": "6000亿",
+      "label": "算力投入承诺（美元）"
+    }
+  },
+  "voice": "zh-CN-XiaoxiaoNeural",
+  "hook": "12亿人白用的AI，开始算广告账了。",
+  "cta": "你愿意看广告还是开会员？评论区报个数。"
+}

@@ -1,0 +1,21 @@
+{
+  "slug": "xiaohai-ai-digital-human",
+  "platform": "dy",
+  "seed": 1003146477,
+  "transitions": [
+    "dip-black",
+    "push-in",
+    "dissolve",
+    "slide-up",
+    "slide-left"
+  ],
+  "statCards": {
+    "3": {
+      "big": "6.4万个",
+      "label": "处置相关账号"
+    }
+  },
+  "voice": "zh-CN-YunxiNeural",
+  "hook": "昨晚刚生成的苦命孩子，今天就在卖货。",
+  "cta": "先心疼还是先查是不是AI？打1或2。"
+}

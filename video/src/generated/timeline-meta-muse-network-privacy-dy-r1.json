@@ -1,0 +1,81 @@
+{
+  "title": "加密没破\n通知栏先漏了",
+  "date": "12.23",
+  "voice": "zh-CN-YunxiNeural",
+  "fps": 30,
+  "audio": "media/clips-meta-muse-network-privacy-dy/r1/narration.mp3",
+  "audioDurationSeconds": 41.9,
+  "durationInFrames": 1267,
+  "captions": [
+    {
+      "text": "加密没破，消息还是被读走了。",
+      "startMs": 190,
+      "endMs": 2347,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "读的不是聊天内容，是手机通知栏那行预览。",
+      "startMs": 2627,
+      "endMs": 6156,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "Meta刚上线AI替你约饭，同一天就被用户告了。",
+      "startMs": 6296,
+      "endMs": 10741,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "诉状说，它绕开开关，扫了安卓推送通知。",
+      "startMs": 10881,
+      "endMs": 14905,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "健康记录、金融账户、加密消息预览，都被指读过。",
+      "startMs": 15065,
+      "endMs": 19643,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "端到端加密没坏，通知本来就在加密之外。",
+      "startMs": 19803,
+      "endMs": 23337,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "应用只要拿到读取通知权限，弹出来那行它就看得见。",
+      "startMs": 23477,
+      "endMs": 28388,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "Meta回应说有保护，指控也还没经过审理。",
+      "startMs": 28548,
+      "endMs": 32182,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "AI越能替你办事，越要盯紧你点过允许的开关。",
+      "startMs": 32322,
+      "endMs": 36064,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "现在去关通知权限，还是继续用？评论区打1或2。",
+      "startMs": 36224,
+      "endMs": 41484,
+      "timestampMs": null,
+      "confidence": null
+    }
+  ]
+}

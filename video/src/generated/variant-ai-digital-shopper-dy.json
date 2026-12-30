@@ -1,0 +1,29 @@
+{
+  "slug": "ai-digital-shopper",
+  "platform": "dy",
+  "seed": 2808750800,
+  "transitions": [
+    "dissolve",
+    "slide-left",
+    "push-in",
+    "slide-up",
+    "dip-black"
+  ],
+  "statCards": {
+    "2": {
+      "big": "1.91亿",
+      "label": "让AI帮忙挑东西的网民"
+    },
+    "6": {
+      "big": "每5人约1人",
+      "label": "网购时把选品交给AI"
+    },
+    "4": {
+      "big": "50.6%",
+      "label": "生成式AI用户占比过半"
+    }
+  },
+  "voice": "zh-CN-YunxiNeural",
+  "hook": "AI帮你省钱，下一秒可能帮你花钱。",
+  "cta": "下单前自己再核一遍，还是全交给AI？评论区打1或2。"
+}

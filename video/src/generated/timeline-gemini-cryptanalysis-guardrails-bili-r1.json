@@ -1,0 +1,81 @@
+{
+  "title": "为什么谷歌给AI划三条红线",
+  "date": "12.28",
+  "voice": "zh-CN-XiaoyiNeural",
+  "fps": 30,
+  "audio": "media/clips-gemini-cryptanalysis-guardrails-bili/r1/narration.mp3",
+  "audioDurationSeconds": 46.602,
+  "durationInFrames": 1408,
+  "captions": [
+    {
+      "text": "为什么谷歌先给自家AI，划了三条密码学红线？",
+      "startMs": 190,
+      "endMs": 3994,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "两款新模型，问怎么破正在用的加密，不答。",
+      "startMs": 4274,
+      "endMs": 8257,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "换客气点问数学难题是不是没那么难，也不答。",
+      "startMs": 8357,
+      "endMs": 12312,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "再拐一层，问两类计算问题的距离能否缩小，还是不答。",
+      "startMs": 12412,
+      "endMs": 17185,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "三条合起来，是别动全网保密的地基。",
+      "startMs": 17285,
+      "endMs": 20548,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "官方直言：面对AI或未来算力，一些常用加密没原先以为的牢。",
+      "startMs": 20648,
+      "endMs": 26411,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "这叫先收割后解密：今天存下密文，等机器够用再算。",
+      "startMs": 26511,
+      "endMs": 31270,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "谷歌把迁移目标提前到2029年，还拉上同行表态。",
+      "startMs": 31370,
+      "endMs": 36272,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "争议在第三条：连纯理论的数学题，也可能被拦。",
+      "startMs": 36372,
+      "endMs": 40610,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "以后谁来判断一道题该不该问？投币收藏，评论区聊聊。",
+      "startMs": 40750,
+      "endMs": 46193,
+      "timestampMs": null,
+      "confidence": null
+    }
+  ]
+}

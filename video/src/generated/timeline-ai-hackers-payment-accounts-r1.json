@@ -1,0 +1,81 @@
+{
+  "title": "账户少了\n大几百万",
+  "date": "12.27",
+  "voice": "zh-CN-XiaoxiaoNeural",
+  "fps": 30,
+  "audio": "media/clips-ai-hackers-payment-accounts/r1/narration.mp3",
+  "audioDurationSeconds": 40.96,
+  "durationInFrames": 1238,
+  "captions": [
+    {
+      "text": "账上少了大几百万，正常划走的。",
+      "startMs": 190,
+      "endMs": 2343,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "不是短信骗的，是自家付款系统发出的指令。",
+      "startMs": 2623,
+      "endMs": 6546,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "据媒体报道，50多家支付机构的端口被盯上。",
+      "startMs": 6646,
+      "endMs": 10763,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "有人借AI找漏洞，改了公司ERP里的一段代码。",
+      "startMs": 10863,
+      "endMs": 15357,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "再借银企直连，直接让银行把钱划出去。",
+      "startMs": 15457,
+      "endMs": 19009,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "两位业内人士证实，有一家损了大几百万元。",
+      "startMs": 19109,
+      "endMs": 23107,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "钱走的是合法通道，看着跟平时付款没两样。",
+      "startMs": 23207,
+      "endMs": 27276,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "出事的不止企业端，转包出去的接口更难查。",
+      "startMs": 27376,
+      "endMs": 31305,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "财务今晚就核对两件事：二次审核和白名单。",
+      "startMs": 31405,
+      "endMs": 35717,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "你们公司付款要第二个人确认吗？评论区报个数。",
+      "startMs": 35857,
+      "endMs": 40555,
+      "timestampMs": null,
+      "confidence": null
+    }
+  ]
+}

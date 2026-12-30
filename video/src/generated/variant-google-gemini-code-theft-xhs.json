@@ -1,0 +1,29 @@
+{
+  "slug": "google-gemini-code-theft",
+  "platform": "xhs",
+  "seed": 611914640,
+  "transitions": [
+    "dip-black",
+    "dissolve",
+    "slide-up",
+    "slide-left",
+    "push-in"
+  ],
+  "statCards": {
+    "7": {
+      "big": "-1.6%",
+      "label": "披露当天股价"
+    },
+    "3": {
+      "big": "员工凭据",
+      "label": "入口漏洞所在"
+    },
+    "1": {
+      "big": "2天",
+      "label": "圣诞前后被进入"
+    }
+  },
+  "voice": "zh-CN-XiaoxiaoNeural",
+  "hook": "你拍给AI的材料，门可能虚掩着。",
+  "cta": "你给AI传过几份个人材料？评论区报个数。"
+}

@@ -1,0 +1,25 @@
+{
+  "slug": "three-clips-your-accent",
+  "platform": "bili",
+  "seed": 2204900962,
+  "transitions": [
+    "dip-black",
+    "push-in",
+    "dissolve",
+    "slide-up",
+    "slide-left"
+  ],
+  "statCards": {
+    "5": {
+      "big": "像本人演唱",
+      "label": "连咬字习惯和地域口音都能还原"
+    },
+    "1": {
+      "big": "3段录音",
+      "label": "取旋律、声线、曲风，拼出一首新歌"
+    }
+  },
+  "voice": "zh-CN-XiaoyiNeural",
+  "hook": "为什么三段录音就能仿出一个人的口音，而水印却只是个开关？",
+  "cta": "投币收藏：你觉得声音该不该默认带标？评论区聊聊。"
+}

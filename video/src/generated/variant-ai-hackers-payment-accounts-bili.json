@@ -1,0 +1,21 @@
+{
+  "slug": "ai-hackers-payment-accounts",
+  "platform": "bili",
+  "seed": 2177744766,
+  "transitions": [
+    "slide-up",
+    "push-in",
+    "dissolve",
+    "dip-black",
+    "slide-left"
+  ],
+  "statCards": {
+    "8": {
+      "big": "2件事",
+      "label": "二次审核与白名单"
+    }
+  },
+  "voice": "zh-CN-XiaoyiNeural",
+  "hook": "企业账户的钱为什么能被正常划走，这笔账怎么算？",
+  "cta": "你会给自动付款加一道人工锁吗？投币收藏，评论区聊聊。"
+}

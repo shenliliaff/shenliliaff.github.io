@@ -1,0 +1,25 @@
+{
+  "slug": "huang-yearend-apology-letter",
+  "platform": "bili",
+  "seed": 3464174584,
+  "transitions": [
+    "push-in",
+    "slide-up",
+    "dissolve",
+    "dip-black",
+    "slide-left"
+  ],
+  "statCards": {
+    "3": {
+      "big": "11天",
+      "label": "从辞职到全票复职"
+    },
+    "7": {
+      "big": "超40%",
+      "label": "距10月高点仍跌"
+    }
+  },
+  "voice": "zh-CN-XiaoyiNeural",
+  "hook": "带了公司三十三年，年终信第一句却是认错。",
+  "cta": "道歉能换回四成跌幅吗？评论区聊聊，顺手投币收藏。"
+}

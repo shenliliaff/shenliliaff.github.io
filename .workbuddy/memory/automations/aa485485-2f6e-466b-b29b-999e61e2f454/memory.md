@@ -175,3 +175,76 @@
 - 素材（Mixkit 新 ID，抽帧零水印）：xhs 1815（东亚女性持手机）/47416（计算器）/47627（收据）/50133（夜间学习）；dy 23493/30219/23693/23698；bili 23040（东非裔女性机房）/41654/23375/46631。BGM：xhs 88BPM、dy 104BPM、bili 96BPM（脚本 print 仍硬编码 100BPM，实际常量已替换）。
 - 脱敏：B站脚本去掉「生物化学/自我改进评级/最新最强/第一段程序」，改「几项能力评级偏高」；抖音不出现外国议会/政策名，只留「七家科技公司」；三平台脚本与配套高危词扫描零命中。
 - 抽帧拼图验收（每平台 6 帧）标题/字幕/数字卡/结尾金句正常、零水印；cover A/B 用 `ffmpeg -ss t -frames:v 1` 取 frame30/90（cover-ab.py 仍不支持 select）。已清理全部 seg/concat/clips/抽帧图/日志，out 仅留 6 个本批文件。未 commit/push。
+
+## 2026-12-23 执行要点（四轨）
+
+- 窗口 12-22 08:15 → 12-23 08:15，候选三篇：meta-muse-network-privacy（12-23 07:44，18分）、xiaohai-ai-digital-human（12-22 21:05，17分）、huang-yearend-apology-letter（12-23 07:43，14分）。四轨独立选稿：公众号+抖音=meta；小红书=xiaohai；B站=huang。
+- 公众号：`output/wechat/2026-12-23-meta-muse-network-privacy/`，摘要 77 字、5 个 ## 小标题；联网核实 Bloomberg Law / 财联社 与原文一致。封面 ImageGen 3:2（2496×1664）→ Pillow 1536×1024 → connect_cloud_service 取 ck_t token → buddy erase 成功 → make_cover 1800×766，SHA e5cef73a…，中间图已删。
+- 三套 base 脚本各含 variants.xhs/dy/bili，build-variants 后只取对应平台；首句压 2.5s：xhs「爸妈刷到苦命孩子，先别下单。」+36%→2306ms；dy「加密没破，消息还是被读走了。」+38%→2347ms；bili 首句 3830ms 按规则允许。配音：xhs 42.4s/1281帧、dy 41.9s/1267帧、bili 50.5s/1525帧。
+- 脱敏：xhs 去「中央网信办/清朗/具体账号」改「监管部门/头一条」；dy 去法院/案号/隐私法名/「起诉」改「被用户告了/诉状说」；bili 去国会/听证/婚外情，只留「个人过失」与股价数字。三平台高危词扫描零命中。
+- BGM：xhs 88BPM seed 122311 / dy 100BPM 122312 / bili 92BPM 122313。Mixkit 新 ID（12 条全部抽帧零水印）：xhs 33208/33307/38481/31274；dy 39780/41855/35427/22873；bili 46750/45661/36897/27095。
+- 成片：xhs 42.75s/1281帧、dy 42.30s/1267帧、bili 50.92s/1525帧，均 1080×1920/30fps/h264+aac 48k 双声道。三视频并发分段渲染 4 段×3 条 concurrency=1 约 35 分钟，Windows 路径 concat 一次通过。
+- 验收修正：xhs c2（33307 窗边老人）原 focal 50% 导致亮窗吃字幕，改 focal 0%（暗壁纸侧）后仅重渲 seg1（3m41s）再 concat，字幕清晰。抽帧拼图（每平台 6 帧）标题/字幕/数字卡/结尾金句正常、零水印；cover A/B 用 `ffmpeg -ss t -frames:v 1` 取 frame30/90。已清理全部 seg/concat/clips/抽帧图，out 仅留 6 个本批文件。未 commit/push。
+
+## 2026-12-24 执行要点（四轨）
+
+- 窗口 12-23 08:15 → 12-24 08:15，候选三篇：tesla-cybercab-private-delivery（12-24 07:41，19分）、ai-digital-shopper（12-23 21:03，19分）、kimi-weekly-quota-removed（12-24 07:42，17分）。**注意 frontmatter writtenAt 只有 HH:MM，需与 date 拼接判断窗口**，否则会漏掉 12-23 21:03 那篇。四轨独立选稿：公众号+抖音=tesla（脱敏去监管细节），小红书=ai-digital-shopper，B站=kimi。
+- 公众号：`output/wechat/2026-12-24-tesla-cybercab-private-delivery/`，摘要 99 字、4 个 ## 小标题；联网核实财联社/IT之家/新浪报道一致。封面：ImageGen 返回 QUOTA_EXCEEDED（个人额度 8002/8000 用尽），buddy erase 也 HTTP 429，走 pollinations(seed=122412)→Pillow 邻域修补右下角水印→make_cover.py 1800×766，SHA 7f6b2045…。
+- 三套 base 脚本（seed 122401/122402/122403）各含 variants.xhs/dy/bili，build-variants 后只取对应平台；首句压 2.5s：xhs「你妈买牛奶，现在交给AI挑了。」+32%→2526ms(190→2526=2.34s)；dy「20万买车，每月两千才让开。」+32%→2215ms；bili 首句 3926ms 允许。配音：xhs 43.05s/1301帧、dy 38.87s/1176帧、bili 45.98s/1389帧。高危词扫描三平台零命中。
+- BGM：xhs 88BPM seed 122411 / dy 104BPM 122412 / bili 92BPM 122413。Mixkit 新 ID（12 条，抽帧零水印）：xhs 49137/8875/42123/20032；dy 40692/22544/23125/18296；bili 25575/35902/17450/42639。**坑**：bili 原 c2=48734 手机是绿幕，换 35902（手持手机+银行卡）后通过。
+- 渲染：3 平台并发 4 段×concurrency=1 约 35 分钟，xhs seg3 末段遇 proxy delayRender 28s 超时（随机资源耗尽），单独重渲 3m53s 成功后 concat；Windows 路径 concat 一次通过。
+- 成片：xhs 43.46s/1301帧、dy 39.29s/1176帧、bili 46.38s/1389帧，均 1080×1920/30fps/h264+aac 48k 双声道；抽帧拼图（每平台 6 帧）标题/字幕/数字卡/结尾金句正常、零水印；cover A/B 用 `ffmpeg -ss t -frames:v 1` 取 frame30/90。已清理全部 seg/concat/clips/抽帧图，out 仅留 6 个本批文件。未 commit/push。
+
+## 2026-12-25 执行要点（四轨）
+
+- 窗口 12-24 08:15 → 12-25 08:15，候选三篇：qclaw-shutdown（12-24 21:05，19分）、meta-glasses-netherlands-ban（12-25 07:46，18分）、bytedance-wu-yonghui-leaves（12-25 07:47，14分）。08:23/08:33 复查无新稿落盘。四轨独立选稿：公众号+抖音=qclaw-shutdown；小红书+B站=meta-glasses-netherlands-ban。
+- 公众号：`output/wechat/2026-12-24-qclaw-shutdown/`，摘要 101 字、4 个 ## 小标题；联网核实中国经济网/新黄河/第一财经公告一致。封面 ImageGen 仍 QUOTA_EXCEEDED（8002.01/8000），buddy erase 429，走 pollinations(seed=122512)→Pillow 邻域修补右下角水印→make_cover.py 1800×766，SHA 73138faf…。
+- 两套 base 脚本（seed 122501/122502），build-variants 后只取对应平台；bili meta 正文手改信息密度版；首句 xhs +34%→2365ms、dy +32%→2362ms、bili 5125ms（规则允许）。高危词扫描三平台零命中（meta 去法院/GDPR/Telegram/刑事调查/未成年人约会/药品说明书）。
+- BGM：xhs 92BPM seed 122511 / dy 100BPM 122512 / bili 84BPM 122513。Mixkit 新 ID（12条抽帧零水印）：xhs 4454/41848/4401/4451；dy 49939/1781/4713/1711；bili 33264/34737/7767/40746。**坑**：dy 原 c3=42653 与 c2=1781 均为手部打字特写，按「同批镜头必须错开」换 4713 中景（12.546s）。
+- 成片：xhs 43.904667s/1314帧、dy 43.561667s/1305帧、B 46.143667s/1381帧，均 1080×1920/30fps/h264+aac 48k 双声道；三平台并发 4 段×concurrency=1 约 37.7 分钟全成功，Windows 路径 concat 一次通过；抽帧拼图验收标题/字幕/数字卡/结尾金句正常、零水印；cover A/B 用 `ffmpeg -ss t -frames:v 1` 取 frame30。已清理全部 seg/concat/clips/抽帧图/临时脚本，out 仅本批 6 个新文件。未 commit/push。
+
+## 2026-12-26 执行要点（四轨）
+
+- 窗口 12-25 08:15 → 12-26 08:15，候选三篇：three-clips-your-accent（12-25 21:03，19分）、anthropic-850-tons-books（12-26 07:45，15分，涉法院/法官/地域，公众号可承载深度并做合规表述）、musk-christmas-grok-training（12-26 07:47，17分）。08:41 复查无新稿落盘。四轨独立选稿：公众号=anthropic；小红书+抖音=accent（独立脚本/首句/结尾/配音/配乐/素材/Composition）；B站=musk。
+- 公众号：`output/wechat/2026-12-26-anthropic-850-tons-books/`，摘要 95 字、4 个 ## 小标题；联网核实澎湃/财联社/凤凰/虎嗅一致；地域统一「中国台湾地区」，略去法官姓名与法院全称，保留孤本与训练流程限定。封面 ImageGen 3:2 → Pillow 1536×1024 → connect_cloud_service 取 ck_t token → buddy erase 成功 → make_cover 1800×766，SHA 5bf493bb…，中间图已删。
+- 两套 base 脚本（seed 122601/122602）；build-variants 后手改 dy-accent 正文为抖音语感版、精简三平台至 200/218/226 字、B站去「最多」极限词；首句 xhs +32%→2132ms、dy +32%→2061ms、bili 3712ms（允许）。配音：xhs 42.736s/1292帧、dy 43.363s/1310帧、bili 47.412s/1432帧。高危词扫描三平台零命中。
+- **BGM 路径坑复现**：从模板复制 generate-bgm 时输出路径是 `"clips-..." / "r1"`（斜杠分隔），第一次用逗号形式替换未命中，误写进昨天的 clips 目录；已修正并删除误写目录。以后替换要精确匹配 `"clips-xxx" / "r1"`。
+- BGM：xhs 88BPM seed 122611 / dy 104BPM 122612 / bili 92BPM 122613。Mixkit 新 ID（12 条抽帧零水印）：xhs 23998/44049/46738/2951；dy 39785/4743/19356/33135；bili 7866/41639/47047/23380。
+- 成片：xhs 43.157667s/1292帧、dy 43.754667s/1310帧、B 47.808667s/1432帧，均 1080×1920/30fps/h264+aac 48k 双声道；三平台并发 4 段×concurrency=1 约 36–37 分钟全成功，Windows 路径 concat 一次通过。抽帧拼图（每平台 6 帧）标题/字幕/数字卡/结尾引导正常、零水印；cover A/B 用 `ffmpeg -ss t -frames:v 1` 核验，配套文案按实际帧修正。已清理全部 seg/concat/clips/_tmp_inspect 临时文件，out 仅本批 6 个新文件。未 commit/push。
+
+## 2026-12-27 执行要点（四轨）
+
+- 窗口 12-26 08:15 → 12-27 08:15，候选两篇：ai-hackers-payment-accounts（07:42，18分）、claude-silently-deletes-data（07:41，17分）。08:38 复查无新稿落盘。四轨独立选稿：公众号+小红书=ai-hackers（钱包/财务防骗最强，脱敏去财新/黑客/监管/银联/金蝶用友）；抖音+B站=claude（2秒反常识暴击 / 91条与错误泛化信息密度，脱敏去斯坦福/研究员名/生物安全/机构名/「最关键」）。
+- 公众号：`output/wechat/2026-12-27-ai-hackers-payment-accounts/`，摘要 101 字、4 个 ## 小标题；联网核实财新网与经济观察网报道一致，明确未披露名单/总金额与汇付天下否认。封面 ImageGen 3:2 → Pillow 1536×1024 → connect_cloud_service 取 ck_t token → buddy erase 成功 → make_cover 1800×766，SHA 239d82cd…，中间图已删。
+- 两套 base 脚本（seed 122701/122702），build-variants 后手改 bili-claude 正文为信息密度版；首句 xhs 砍到 15 字 +48% → 2343ms（190起，2.15s）、dy +30% → 2473ms、bili 4327ms 允许。配音：xhs 41.482s/1238帧、dy 37.773s/1143帧、bili 45.662s/1379帧。高危词扫描三平台零命中。
+- BGM：xhs 92BPM seed 122711 / dy 104BPM 122712 / bili 84BPM 122713。Mixkit 新 ID（12 条抽帧零水印）：xhs 15791/46505/42626/42644；dy 45926/45813/14243/41176；bili 7870/46977/23701/4765。**坑**：bili 原 c1=23030 含「LOGIN/DDoS ATTACK」银幕字、c2=41658 与历史代码屏雷同，均换掉；c2=46977 桌面偏亮但字幕强阴影下可读。
+- 成片：xhs 41.321667s/1238帧、dy 38.164667s/1143帧、B 46.036667s/1379帧，均 1080×1920/30fps/h264+aac 48k 双声道；三平台并发 4 段×350帧 concurrency=1 约 32.5 分钟全成功，Windows 路径 concat 一次通过。
+- **验收修正**：B站开场主标题 17 字换行出现孤字「据」，改时间轴 title 为「AI悄悄改了核心数据」后只重渲 seg0（3m30s）再 concat；xhs 会议室背景屏有「nature education」字样属原片画面内容（沿用 42121 先例，非叠加水印），抽帧拼图（每平台 6 帧）零水印。已清理全部 seg/concat/clips/_tmp_inspect/日志，out 仅本批 6 个新文件。未 commit/push。
+
+## 2026-12-28 执行要点（四轨）
+
+- 窗口 12-27 08:15 → 12-28 08:15，候选三篇：ai-fake-doctors-health-scam（12-27 21:02，17分）、claude-professor-email（12-28 07:43，16分）、gemini-cryptanalysis-guardrails（12-28 07:42，16分）。四轨独立选稿：公众号+小红书=ai-fake-doctors-health-scam；抖音=claude-professor-email；B站=gemini-cryptanalysis-guardrails。
+- 公众号：`output/wechat/2026-12-27-ai-fake-doctors-health-scam/`，摘要 81 字、5 个 ## 小标题；联网核实央视网《焦点访谈》20261227 全文一致。封面 ImageGen 3:2 → Pillow 1536×1024 → connect_cloud_service 取 ck_t token → buddy erase 成功 → make_cover 1800×766，SHA 14d0d4ca…，中间图已删。脱敏：去具体药名/疾病/院士姓名/刑事细节/机构全称/专项行动名。
+- 三套 base 脚本（seed 122801/122802/122803），build-variants 后只取对应平台；首句 xhs「爸妈群里那个名医，可能是AI编的。」+48%→2280ms、dy「你没发的点子，可能被AI寄出去了。」+44%→2170ms、bili 3994ms（规则允许）。配音：xhs 40.542s/1226帧、dy 40.464s/1223帧、bili 46.602s/1408帧。三平台高危词扫描零命中。
+- BGM：xhs 88BPM seed 122811 / dy 100BPM 122812 / bili 84BPM 122813。Mixkit 新 ID（12 条抽帧零水印）：xhs 22504/4537/25033/15914；dy 1787/48503/25395/34096；bili 25411/7863/4616/41180。**坑**：bili 原 c3=34838（绿底数字代码屏）与历史代码屏雷同，换 4616（黑板公式，7.44s 限 190 帧）通过；c4=41180 需 playbackRate 0.85 + 410 帧避免定格。
+- 成片：xhs 40.938667s/1226帧、dy 40.875667s/1223帧、B 46.975667s/1408帧，均 1080×1920/30fps/h264+aac 48k 双声道；三平台并发 4 段×concurrency=1 约 35–38 分钟全成功，Windows 路径 concat 一次通过。
+- **验收修正复现**：B站开场主标题 18 字换行出现孤字「线」，改时间轴 title 为「为什么谷歌给AI划三条红线」（12字）后只重渲 seg0（3m38s）再 concat；抽帧拼图（每平台 6 帧）标题/字幕/数字卡/结尾引导正常、零水印，cover A/B 用 `ffmpeg -ss t -frames:v 1` 取 frame30/90。已清理全部 seg/concat/clips/_tmp_inspect/_render_batch.py，out 仅本批 6 个新文件。未 commit/push。
+
+## 2026-12-29 执行要点（四轨）
+
+- 窗口 12-28 08:15 → 12-29 08:15，候选三篇：your-pc-mines-at-night（12-28 21:02）、ai-safety-bobby-pins（12-29 07:44）、openai-revenue-stalls（12-29 07:45）。四轨独立选稿：公众号+小红书=your-pc-mines-at-night；抖音=openai-revenue-stalls；B站=ai-safety-bobby-pins。
+- 公众号：`output/wechat/2026-12-28-your-pc-mines-at-night/`，摘要 102 字、4 个 ## 小标题；联网核实 cverc.org.cn 官方预警原文数字全部一致。封面 ImageGen 3:2 → Pillow 1536×1024 → connect_cloud_service 取 ck_t token → buddy erase（版本 5.13.2，路径与旧记录的 5.12.3 不同，需 Glob 确认）成功 → make_cover 1800×766，SHA ef058a7f…，中间图已删。
+- 三套独立 base 脚本（seed 122901/122902/122903），build-variants 后各取对应平台；首句 xhs 砍到 14 字 +44% → 2076ms、dy +38% → 2344ms、bili 4322ms（规则允许）。配音：xhs 47.177s/1425帧、dy 39.027s/1180帧、bili 44.904s/1357帧。三平台高危词扫描零命中（B站去四州/法院/传票/诉讼/武器/公司与人名，改中性「内部说法/两家公司否认」）。
+- BGM：xhs 92BPM seed 122911 / dy 104BPM 122912 / bili 84BPM 122913。Mixkit 新 ID（12 条抽帧零水印）：xhs 39839/48010/4907/48922；dy 47005/34125/18305/42136；bili 45923/4747/15798/22835。
+- 成片：xhs 47.596s/1425帧、dy 39.383s/1180帧、B 45.333s/1357帧，均 1080×1920/30fps/h264+aac 48k 双声道；三平台并发 4 段×concurrency=1 共 39m52s 全成功，Windows 路径 concat 一次通过。抽帧拼图（每平台 8 帧）标题/字幕/数字卡/结尾引导正常、零水印；cover A/B 用 `ffmpeg -ss t -frames:v 1` 取 frame30/90。已清理全部 seg/concat/clips/验收图与临时脚本，out 仅本批 6 个新文件。未 commit/push。
+
+## 2026-12-30 执行要点（四轨）
+
+- 窗口 12-29 08:15 → 12-30 08:15，候选三篇：xiaoyuan-invite-code（12-29 21:02，19分）、google-gemini-code-theft（12-30 07:43，15分）、huang-nvidia-customers-leave（12-30 07:43，15分）。四轨独立选稿：公众号+小红书=xiaoyuan；抖音=google代码被偷；B站=黄仁勋大客户找备选。三套独立 base 脚本（seed 123001/123002/123003），各含 variants.xhs/dy/bili，build-variants 后各取对应平台。
+- 公众号：`output/wechat/2026-12-29-xiaoyuan-invite-code/`，摘要 81 字、4 个 `##`；联网核实新黄河/星河商业观察/官方隐私指引一致。封面 ImageGen 3:2 → Pillow 1536×1024 → connect_cloud_service 取 ck_t token → buddy erase（版本 5.13.2）成功 → make_cover 1800×766，SHA 2959acf5…，中间图已删。
+- 配音：xhs 45.531s/1375帧（首句 2.315s）、dy 40.202s/1216帧（首句 1.81s）、B 47.020s/1420帧（首句 3.11s 允许）。高危词扫描：xhs 去「最吸引人」，dy 去 FBI/证监会/执法部门/8-K，B 去台积电/政治策略人士/「最大客户」，三平台零命中。
+- BGM：xhs 88BPM seed 123011 / dy 104BPM 123012 / B 84BPM 123013。Mixkit 新 ID（12 条抽帧零水印）：xhs 13091/28765/41229/13235；dy 35896/22923/24344/46638；B 23158/21797/1136/42648。**坑**：xhs 原 c2=14101 手机屏幕是绿幕、dy 原 c4=17585 是模糊剪影，均换掉；xhs c1=13091 外卖员约 8s 后才入画，Root.tsx 用 `startFrom: 195` 跳过空镜；B c4=42648 仅 6.34s，用 playbackRate 0.85 + 210 帧避免定格。
+- 成片：xhs 45.908667s/1375帧、dy 40.575667s/1216帧、B 47.402667s/1420帧，均 1080×1920/30fps/h264+aac 48k 双声道；三平台并发 4 段×concurrency=1 约 36 分钟全成功，Windows 路径 concat 一次通过。抽帧拼图（每平台 6 帧）标题/字幕/数字卡/结尾引导正常、零水印；cover A/B 用 `ffmpeg -ss t -frames:v 1` 取 frame30/90。已清理全部 seg/concat/clips/验收图与临时脚本，out 仅本批 6 个新文件。未 commit/push。
+- **晚间变更（明日起生效）**：用户反馈抖音发布页底部文案遮挡字幕。`XhsVideo` 新增 `captionAnchor?: "bottom" | "middle"`（middle → `top: 880`），`dy-video-generator/SKILL.md` 新增 12.1 强制条款并在 Step 4 示例加入 `captionAnchor: "middle"`。以后注册抖音 Composition 必须传该属性，小红书/B站不传（保持 bottom:305）。今天的成片不重渲。
+- **晚间全 skill 质量升级（2026-12-30，明日起生效）**：用户反馈画面暗、同质化受平台制裁，要求质量优先、缺口如实说明。三视频 skill 加素材亮度/画质门槛（1080p 优先、灰度均值 ≥95/255、暗像素 <35%）与最近 7 天镜头指纹去同质化；分平台时长改为小红书 30–40s / 抖音 35–42s / B站 42–50s，各自附平台出品策略；`XhsVideo.tsx` 提亮（brightness 1.10、暗化减轻）。自动化 prompt 已同步改为「质量优先于数量，不达标如实说明缺口」。老视频不动。
+- **晚间画面与配套文本去元信息（2026-12-30）**：用户要求画面与配套文本不出现分辨率、帧率、编码、画质参数、「AI 生成/AI 合成/视频由 AI 生成/画面示意」等与主题无关信息。4 个 skill（含 wechat-editor）与自动化 prompt 均已更新；平台投稿页 AI 生成勾选保留为平台侧操作，不写入画面与配套。

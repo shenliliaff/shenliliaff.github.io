@@ -1,0 +1,29 @@
+{
+  "slug": "qclaw-shutdown",
+  "platform": "xhs",
+  "seed": 3107142196,
+  "transitions": [
+    "dissolve",
+    "push-in",
+    "dip-black",
+    "slide-left",
+    "slide-up"
+  ],
+  "statCards": {
+    "5": {
+      "big": "1–3个工作日",
+      "label": "发票作废审核后再提交退款"
+    },
+    "8": {
+      "big": "3月24日",
+      "label": "2027年零点，未备份数据删除"
+    },
+    "3": {
+      "big": "9个月",
+      "label": "从内测到正式停运"
+    }
+  },
+  "voice": "zh-CN-XiaoxiaoNeural",
+  "hook": "微信里的AI助手，三个月后删光记忆。",
+  "cta": "你备份过AI的记忆吗？评论区报个数。"
+}

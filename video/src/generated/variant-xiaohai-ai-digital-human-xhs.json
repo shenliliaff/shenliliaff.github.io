@@ -1,0 +1,21 @@
+{
+  "slug": "xiaohai-ai-digital-human",
+  "platform": "xhs",
+  "seed": 3800753784,
+  "transitions": [
+    "slide-up",
+    "push-in",
+    "dissolve",
+    "dip-black",
+    "slide-left"
+  ],
+  "statCards": {
+    "2": {
+      "big": "30.1万条",
+      "label": "清理违法违规短视频"
+    }
+  },
+  "voice": "zh-CN-XiaoxiaoNeural",
+  "hook": "爸妈刷到苦命孩子，先别急着下单。",
+  "cta": "家里长辈转过这种卖惨视频吗？评论区报个数。"
+}

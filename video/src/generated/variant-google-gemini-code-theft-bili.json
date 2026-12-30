@@ -1,0 +1,25 @@
+{
+  "slug": "google-gemini-code-theft",
+  "platform": "bili",
+  "seed": 829140437,
+  "transitions": [
+    "slide-left",
+    "slide-up",
+    "dissolve",
+    "push-in",
+    "dip-black"
+  ],
+  "statCards": {
+    "7": {
+      "big": "-1.6%",
+      "label": "披露当天股价"
+    },
+    "3": {
+      "big": "员工凭据",
+      "label": "入口漏洞所在"
+    }
+  },
+  "voice": "zh-CN-XiaoyiNeural",
+  "hook": "两款公开模型的代码被拿走，到底丢了什么？",
+  "cta": "你觉得代码副本算不算核心资产？投币收藏聊聊。"
+}

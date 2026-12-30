@@ -1,0 +1,81 @@
+{
+  "title": "黄仁勋道歉，\n股价还跌四成",
+  "date": "12.23",
+  "voice": "zh-CN-XiaoyiNeural",
+  "fps": 30,
+  "audio": "media/clips-huang-yearend-apology-letter-bili/r1/narration.mp3",
+  "audioDurationSeconds": 50.521,
+  "durationInFrames": 1525,
+  "captions": [
+    {
+      "text": "带了公司三十三年，年终信开头一句却是认错。",
+      "startMs": 190,
+      "endMs": 3830,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "12月21日，黄仁勋给英伟达全员发信，开头先说失望。",
+      "startMs": 3960,
+      "endMs": 9351,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "11月12日他辞去总裁和董事，23日董事会全票请回。",
+      "startMs": 9491,
+      "endMs": 15173,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "中间十一天，股价和员工心情一起坐过山车。",
+      "startMs": 15313,
+      "endMs": 19545,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "复职后全员会上，他说我伤害了你们所有人。",
+      "startMs": 19685,
+      "endMs": 23584,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "信里列成绩：新处理器、硅光子芯片、AI工厂投产。",
+      "startMs": 23724,
+      "endMs": 28928,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "也列整改：新增董事会监督，换上合规安全负责人。",
+      "startMs": 29068,
+      "endMs": 33887,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "数字更直白：股价仍比10月高点跌超四成，上周反弹11%。",
+      "startMs": 34027,
+      "endMs": 40441,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "所以这封信安抚的不是股价，是人心和位子。",
+      "startMs": 40601,
+      "endMs": 44506,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "道歉能换回四成跌幅吗？评论区聊聊，顺手投币收藏。",
+      "startMs": 44666,
+      "endMs": 50122,
+      "timestampMs": null,
+      "confidence": null
+    }
+  ]
+}

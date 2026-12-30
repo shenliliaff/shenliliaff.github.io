@@ -1,0 +1,29 @@
+{
+  "slug": "google-gemini-code-theft",
+  "platform": "dy",
+  "seed": 1667476518,
+  "transitions": [
+    "slide-up",
+    "dissolve",
+    "dip-black",
+    "slide-left",
+    "push-in"
+  ],
+  "statCards": {
+    "7": {
+      "big": "-1.6%",
+      "label": "披露当天股价"
+    },
+    "1": {
+      "big": "2天",
+      "label": "圣诞前后被进入"
+    },
+    "3": {
+      "big": "员工凭据",
+      "label": "入口漏洞所在"
+    }
+  },
+  "voice": "zh-CN-YunxiNeural",
+  "hook": "谷歌代码被偷，靠的不是黑客。",
+  "cta": "还敢把简历传给AI吗？敢打1，不敢打2。"
+}

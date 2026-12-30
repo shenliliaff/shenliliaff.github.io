@@ -1,0 +1,29 @@
+{
+  "slug": "xiaohai-ai-digital-human",
+  "platform": "bili",
+  "seed": 2397518285,
+  "transitions": [
+    "dip-black",
+    "slide-left",
+    "dissolve",
+    "slide-up",
+    "push-in"
+  ],
+  "statCards": {
+    "6": {
+      "big": "10个",
+      "label": "一晚能生成的身世"
+    },
+    "3": {
+      "big": "6.4万个",
+      "label": "处置相关账号"
+    },
+    "2": {
+      "big": "30.1万条",
+      "label": "清理违法违规短视频"
+    }
+  },
+  "voice": "zh-CN-XiaoyiNeural",
+  "hook": "一条卖惨短视频背后，是一整条被AI压低成本的情感陷阱产业链。",
+  "cta": "怎么给长辈识别这种视频？评论区聊聊，投币收藏。"
+}

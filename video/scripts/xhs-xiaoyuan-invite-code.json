@@ -1,0 +1,101 @@
+{
+  "slug": "xiaoyuan-invite-code",
+  "seed": 123001,
+  "series": "AI夜读:01",
+  "title": "试AI点外卖前\n先看注销这行",
+  "date": "12.29",
+  "voice": "zh-CN-XiaoxiaoNeural",
+  "fps": 30,
+  "audio": "media/clips-xiaoyuan-invite-code/r1/narration.mp3",
+  "captions": "generated/captions-xiaoyuan-invite-code-r1.json",
+  "timeline": "generated/timeline-xiaoyuan-invite-code-r1.json",
+  "sentences": [
+    {
+      "text": "试AI点外卖前，先看注销这行。",
+      "rate": "+44%"
+    },
+    {
+      "text": "腾讯新出的小元，能替你订餐厅、点外卖、叫车。",
+      "pauseAfterMs": 220,
+      "rate": "-2%"
+    },
+    {
+      "text": "安卓今天铺开，苹果也更新了，免费，但进门要邀请码。",
+      "pauseAfterMs": 220,
+      "rate": "-2%"
+    },
+    {
+      "text": "没码只能填问卷排队，317兆装完先吃个闭门羹。",
+      "pauseAfterMs": 220,
+      "rate": "-2%"
+    },
+    {
+      "text": "更抓人的是，下单和打电话前会先问你一句。",
+      "pauseAfterMs": 220,
+      "rate": "-2%"
+    },
+    {
+      "text": "可应用隐私栏里，位置、联系人、健康数据都列着。",
+      "pauseAfterMs": 220,
+      "rate": "-2%"
+    },
+    {
+      "text": "更要紧的是，它和元宝共用一套账号。",
+      "pauseAfterMs": 220,
+      "rate": "-2%"
+    },
+    {
+      "text": "隐私指引写着：注销小元，元宝账号会同时注销。",
+      "pauseAfterMs": 220,
+      "rate": "-2%"
+    },
+    {
+      "text": "你在元宝攒的聊天记录，为试个新App就一起清零。",
+      "pauseAfterMs": 260,
+      "rate": "-2%"
+    },
+    {
+      "text": "你在AI里攒过几年聊天记录？评论区报个数。",
+      "pauseAfterMs": 480,
+      "rate": "-4%",
+      "pitch": "-2Hz"
+    }
+  ],
+  "variants": {
+    "xhs": {
+      "hook": "试AI点外卖前，先看注销这行。",
+      "hookRate": "+44%",
+      "cta": "你在AI里攒过几年聊天记录？评论区报个数。",
+      "title": "试AI点外卖前\n先看注销这行"
+    },
+    "dy": {
+      "hook": "免费装个AI，注销时连旧账一起清。",
+      "hookRate": "+40%",
+      "cta": "先排队还是先放弃？打1或2。",
+      "title": "装之前先看这行"
+    },
+    "bili": {
+      "hook": "能替你点外卖的AI，为什么进门前先要一份信任？",
+      "hookRate": "+12%",
+      "cta": "你愿意把订单和记忆交给它吗？投币收藏聊聊。",
+      "title": "小元为什么把账号绑在一起"
+    }
+  },
+  "statCardCandidates": [
+    {
+      "idx": 3,
+      "big": "317兆",
+      "label": "装完还要等邀请码"
+    },
+    {
+      "idx": 5,
+      "big": "8项",
+      "label": "隐私栏关联身份数据"
+    },
+    {
+      "idx": 7,
+      "big": "同时注销",
+      "label": "小元与元宝共用账号"
+    }
+  ]
+}

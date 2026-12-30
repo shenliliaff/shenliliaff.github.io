@@ -37,3 +37,7 @@ output/wechat/**/*.mp3
 
 # 课程：整体迁移到私有仓库 AICourse，主仓库不再收录 docs/course/
 docs/course/
+
+# 运营中台本地运行数据与缓存
+ops/dashboard/data/
+ops/dashboard/__pycache__/

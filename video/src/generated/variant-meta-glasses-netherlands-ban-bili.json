@@ -1,0 +1,25 @@
+{
+  "slug": "meta-glasses-netherlands-ban",
+  "platform": "bili",
+  "seed": 316900097,
+  "transitions": [
+    "slide-left",
+    "dip-black",
+    "slide-up",
+    "dissolve",
+    "push-in"
+  ],
+  "statCards": {
+    "1": {
+      "big": "10万欧元/天",
+      "label": "不执行停售的罚单，封顶1000万"
+    },
+    "8": {
+      "big": "740万副",
+      "label": "去年销量，18%销往西欧"
+    }
+  },
+  "voice": "zh-CN-XiaoyiNeural",
+  "hook": "为什么一副眼镜，能让荷兰下禁令停售，还开出每天十万欧元的罚单？",
+  "cta": "投币收藏：一盏小灯够不够扛起知情权？评论区聊聊。"
+}

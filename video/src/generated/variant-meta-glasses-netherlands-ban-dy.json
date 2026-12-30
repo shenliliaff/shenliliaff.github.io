@@ -1,0 +1,29 @@
+{
+  "slug": "meta-glasses-netherlands-ban",
+  "platform": "dy",
+  "seed": 3042670881,
+  "transitions": [
+    "slide-up",
+    "push-in",
+    "dip-black",
+    "dissolve",
+    "slide-left"
+  ],
+  "statCards": {
+    "8": {
+      "big": "340万副",
+      "label": "今年上半年销量"
+    },
+    "7": {
+      "big": "740万副",
+      "label": "去年这类眼镜的销量"
+    },
+    "2": {
+      "big": "10万欧元/天",
+      "label": "不执行停售的罚单，封顶1000万"
+    }
+  },
+  "voice": "zh-CN-YunxiNeural",
+  "hook": "对面那副眼镜，可能正在录你。",
+  "cta": "继续戴还是先别买？评论区打1或2。"
+}

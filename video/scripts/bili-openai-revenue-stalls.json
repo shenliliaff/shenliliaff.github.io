@@ -1,0 +1,101 @@
+{
+  "slug": "openai-revenue-stalls",
+  "seed": 122902,
+  "series": "AI夜读:01",
+  "title": "12亿用户为什么撑不住这张账",
+  "date": "12.29",
+  "voice": "zh-CN-XiaoyiNeural",
+  "fps": 30,
+  "audio": "media/clips-openai-revenue-stalls-bili/r1/narration.mp3",
+  "captions": "generated/captions-openai-revenue-stalls-bili-r1.json",
+  "timeline": "generated/timeline-openai-revenue-stalls-bili-r1.json",
+  "sentences": [
+    {
+      "text": "12亿用户撑不起500亿美元？算力账到底怎么算不平？",
+      "rate": "+10%"
+    },
+    {
+      "text": "OpenAI的账，卡在500亿美元上。",
+      "pauseAfterMs": 220,
+      "rate": "-2%"
+    },
+    {
+      "text": "9月底是这个数，11月底还是这个数。",
+      "pauseAfterMs": 220,
+      "rate": "-2%"
+    },
+    {
+      "text": "比内部预期低了近两成，企业客户先慢了下来。",
+      "pauseAfterMs": 220,
+      "rate": "-2%"
+    },
+    {
+      "text": "11月环比只涨3%，刚起步的广告也没达标。",
+      "pauseAfterMs": 220,
+      "rate": "-2%"
+    },
+    {
+      "text": "可最近一个季度，现金消耗约135亿美元。",
+      "pauseAfterMs": 220,
+      "rate": "-2%"
+    },
+    {
+      "text": "到2030年，还承诺投入约6000亿美元算力。",
+      "pauseAfterMs": 220,
+      "rate": "-2%"
+    },
+    {
+      "text": "内部备忘录说得直白：以后先看营收，不看人数。",
+      "pauseAfterMs": 220,
+      "rate": "-2%"
+    },
+    {
+      "text": "免费那一档，往后可能多广告，或把好功能挪进会员。",
+      "pauseAfterMs": 260,
+      "rate": "-2%"
+    },
+    {
+      "text": "你觉得免费档会先加广告还是先涨价？投币收藏，评论区深聊。",
+      "pauseAfterMs": 480,
+      "rate": "-4%",
+      "pitch": "-2Hz"
+    }
+  ],
+  "variants": {
+    "xhs": {
+      "hook": "12亿人白用的AI，开始算广告账了。",
+      "hookRate": "+40%",
+      "cta": "你愿意看广告还是开会员？评论区报个数。",
+      "title": "免费AI要塞广告了"
+    },
+    "dy": {
+      "hook": "12亿人在用，收入三个月一分没涨。",
+      "hookRate": "+38%",
+      "cta": "继续免费用，还是愿意付费？评论区打1或2。",
+      "title": "12亿人用，钱却没涨"
+    },
+    "bili": {
+      "hook": "12亿用户撑不起500亿美元？算力账到底怎么算不平？",
+      "hookRate": "+10%",
+      "cta": "你觉得免费档会先加广告还是先涨价？投币收藏，评论区深聊。",
+      "title": "12亿用户为什么撑不住这张账"
+    }
+  },
+  "statCardCandidates": [
+    {
+      "idx": 1,
+      "big": "12亿",
+      "label": "消费者用户数"
+    },
+    {
+      "idx": 5,
+      "big": "135亿",
+      "label": "单季现金消耗（美元）"
+    },
+    {
+      "idx": 6,
+      "big": "6000亿",
+      "label": "算力投入承诺（美元）"
+    }
+  ]
+}

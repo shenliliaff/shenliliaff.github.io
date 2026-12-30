@@ -1,0 +1,29 @@
+{
+  "slug": "openai-revenue-stalls",
+  "platform": "dy",
+  "seed": 3077138020,
+  "transitions": [
+    "slide-left",
+    "slide-up",
+    "dissolve",
+    "push-in",
+    "dip-black"
+  ],
+  "statCards": {
+    "1": {
+      "big": "12亿",
+      "label": "消费者用户数"
+    },
+    "6": {
+      "big": "6000亿",
+      "label": "算力投入承诺（美元）"
+    },
+    "5": {
+      "big": "135亿",
+      "label": "单季现金消耗（美元）"
+    }
+  },
+  "voice": "zh-CN-YunxiNeural",
+  "hook": "12亿人在用，收入三个月一分没涨。",
+  "cta": "继续免费用，还是愿意付费？评论区打1或2。"
+}

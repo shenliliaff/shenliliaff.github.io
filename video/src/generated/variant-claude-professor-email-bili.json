@@ -1,0 +1,29 @@
+{
+  "slug": "claude-professor-email",
+  "platform": "bili",
+  "seed": 2298946995,
+  "transitions": [
+    "slide-up",
+    "slide-left",
+    "dip-black",
+    "dissolve",
+    "push-in"
+  ],
+  "statCards": {
+    "6": {
+      "big": "默认开启",
+      "label": "聊天可用于训练"
+    },
+    "2": {
+      "big": "1封",
+      "label": "来自AI公司的邮件"
+    },
+    "8": {
+      "big": "3类内容",
+      "label": "简历·合同·方案"
+    }
+  },
+  "voice": "zh-CN-XiaoyiNeural",
+  "hook": "跟AI聊过的未公开想法，为什么会让研究者收到一封邮件？",
+  "cta": "你会把训练开关当成默认必查项吗？投币收藏，评论区聊聊。"
+}

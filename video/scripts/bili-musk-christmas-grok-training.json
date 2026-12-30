@@ -1,0 +1,110 @@
+{
+  "slug": "musk-christmas-grok-training",
+  "seed": 122602,
+  "series": "AI夜读:01",
+  "title": "为什么半年能压成20天，这笔账怎么算",
+  "date": "12.26",
+  "voice": "zh-CN-XiaoyiNeural",
+  "fps": 30,
+  "audio": "media/clips-musk-christmas-grok-training-bili/r1/narration.mp3",
+  "captions": "generated/captions-musk-christmas-grok-training-bili-r1.json",
+  "timeline": "generated/timeline-musk-christmas-grok-training-bili-r1.json",
+  "sentences": [
+    {
+      "text": "半年压成20天，马斯克这笔账到底怎么算？",
+      "rate": "+10%"
+    },
+    {
+      "text": "他说22万块英伟达GB300，20天训完3.6万亿参数。",
+      "pauseAfterMs": 260,
+      "rate": "-2%"
+    },
+    {
+      "text": "前后约130万亿token，旧软件得干半年多。",
+      "pauseAfterMs": 260,
+      "rate": "-2%"
+    },
+    {
+      "text": "旧版基于谷歌JAX，只能调动约4.5万块卡。",
+      "pauseAfterMs": 260,
+      "rate": "-2%"
+    },
+    {
+      "text": "他们用C加加重写训练栈，让22万块卡齐跑。",
+      "pauseAfterMs": 260,
+      "rate": "-2%"
+    },
+    {
+      "text": "可芯片也从4.5万涨到22万，差不多五倍。",
+      "pauseAfterMs": 260,
+      "rate": "-2%"
+    },
+    {
+      "text": "同一批硬件没跑过对照，提速多少只能靠信。",
+      "pauseAfterMs": 260,
+      "rate": "-2%"
+    },
+    {
+      "text": "第三方指数里，Grok 4.7是34分，头部模型59分以上。",
+      "pauseAfterMs": 260,
+      "rate": "-2%"
+    },
+    {
+      "text": "钱能买卡，调顺溜的人不好买。",
+      "pauseAfterMs": 300,
+      "rate": "-2%"
+    },
+    {
+      "text": "这20天是软件赢还是卡堆出来的？投币收藏，评论区聊聊。",
+      "pauseAfterMs": 480,
+      "rate": "-4%",
+      "pitch": "-2Hz"
+    }
+  ],
+  "statCardCandidates": [
+    {
+      "idx": 1,
+      "big": "22万块GB300",
+      "label": "马斯克说的训练集群规模"
+    },
+    {
+      "idx": 5,
+      "big": "4.5万 → 22万",
+      "label": "芯片数也涨了差不多五倍"
+    },
+    {
+      "idx": 7,
+      "big": "34分 vs 59分+",
+      "label": "第三方智能指数，Grok 4.7与头部模型"
+    }
+  ],
+  "variants": {
+    "xhs": {
+      "hook": "半年压成20天，你信吗？",
+      "hookRate": "+30%",
+      "cta": "你猜是真提速还是堆卡？评论区报个数。",
+      "ctaPauseMs": 480,
+      "ctaRate": "-4%",
+      "ctaPitch": "-2Hz",
+      "title": "20天训完\n你信吗"
+    },
+    "dy": {
+      "hook": "半年压成20天，别急着信。",
+      "hookRate": "+30%",
+      "cta": "信提速还是信堆卡？评论区打1或2。",
+      "ctaPauseMs": 480,
+      "ctaRate": "-4%",
+      "ctaPitch": "-2Hz",
+      "title": "20天训完\n猫腻在哪"
+    },
+    "bili": {
+      "hook": "半年压成20天，马斯克这笔账到底怎么算？",
+      "hookRate": "+10%",
+      "cta": "这20天是软件赢还是卡堆出来的？投币收藏，评论区聊聊。",
+      "ctaPauseMs": 480,
+      "ctaRate": "-4%",
+      "ctaPitch": "-2Hz",
+      "title": "为什么半年能压成20天，这笔账怎么算"
+    }
+  }
+}

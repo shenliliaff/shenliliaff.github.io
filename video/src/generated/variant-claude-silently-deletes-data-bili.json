@@ -1,0 +1,21 @@
+{
+  "slug": "claude-silently-deletes-data",
+  "platform": "bili",
+  "seed": 1180403544,
+  "transitions": [
+    "dissolve",
+    "dip-black",
+    "slide-left",
+    "slide-up",
+    "push-in"
+  ],
+  "statCards": {
+    "6": {
+      "big": "91条",
+      "label": "要求保留却被删的样本"
+    }
+  },
+  "voice": "zh-CN-XiaoyiNeural",
+  "hook": "AI替你整理数据，为什么会把最关键的一列悄悄删掉？",
+  "cta": "你觉得该给AI加一道数据核对吗？投币收藏，评论区聊聊。"
+}

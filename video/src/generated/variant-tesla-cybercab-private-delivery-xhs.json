@@ -1,0 +1,29 @@
+{
+  "slug": "tesla-cybercab-private-delivery",
+  "platform": "xhs",
+  "seed": 3460868742,
+  "transitions": [
+    "dip-black",
+    "slide-up",
+    "dissolve",
+    "push-in",
+    "slide-left"
+  ],
+  "statCards": {
+    "3": {
+      "big": "299美元/月",
+      "label": "约2007元，不订车开不动"
+    },
+    "6": {
+      "big": "2.4万元/年",
+      "label": "订阅费相当于每年再交一笔"
+    },
+    "2": {
+      "big": "20万元",
+      "label": "车价 29990 美元"
+    }
+  },
+  "voice": "zh-CN-XiaoxiaoNeural",
+  "hook": "二十万买辆车，每月还得交两千。",
+  "cta": "这钱你愿意花吗？评论区报个预算。"
+}

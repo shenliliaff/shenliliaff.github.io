@@ -1,0 +1,101 @@
+{
+  "slug": "ai-hackers-payment-accounts",
+  "seed": 122701,
+  "series": "AI夜读:01",
+  "title": "钱从自家系统划走",
+  "date": "12.27",
+  "voice": "zh-CN-YunxiNeural",
+  "fps": 30,
+  "audio": "media/clips-ai-hackers-payment-accounts-dy/r1/narration.mp3",
+  "captions": "generated/captions-ai-hackers-payment-accounts-dy-r1.json",
+  "timeline": "generated/timeline-ai-hackers-payment-accounts-dy-r1.json",
+  "sentences": [
+    {
+      "text": "钱不是被骗走的，是从自家系统划走的。",
+      "rate": "+32%"
+    },
+    {
+      "text": "不是短信骗的，是自家付款系统发出的指令。",
+      "pauseAfterMs": 240,
+      "rate": "-2%"
+    },
+    {
+      "text": "据财新报道，50多家支付机构的端口被盯上。",
+      "pauseAfterMs": 240,
+      "rate": "-2%"
+    },
+    {
+      "text": "有人借AI找漏洞，改了公司ERP里的一段代码。",
+      "pauseAfterMs": 240,
+      "rate": "-2%"
+    },
+    {
+      "text": "再借银企直连，直接让银行把钱划出去。",
+      "pauseAfterMs": 240,
+      "rate": "-2%"
+    },
+    {
+      "text": "两位业内人士证实，有一家损了大几百万元。",
+      "pauseAfterMs": 240,
+      "rate": "-2%"
+    },
+    {
+      "text": "钱走的是合法通道，看着跟平时付款没两样。",
+      "pauseAfterMs": 240,
+      "rate": "-2%"
+    },
+    {
+      "text": "出事的不止企业端，转包出去的接口更难查。",
+      "pauseAfterMs": 240,
+      "rate": "-2%"
+    },
+    {
+      "text": "财务今晚就核对两件事：二次审核和白名单。",
+      "pauseAfterMs": 280,
+      "rate": "-2%"
+    },
+    {
+      "text": "自动付款要不要加人工确认？要打1，不要打2。",
+      "pauseAfterMs": 480,
+      "rate": "-4%",
+      "pitch": "-2Hz"
+    }
+  ],
+  "variants": {
+    "xhs": {
+      "hook": "公司账户少了大几百万，钱是正常划走的。",
+      "hookRate": "+32%",
+      "cta": "你们公司付款要第二个人确认吗？评论区报个数。",
+      "title": "账户少了\n大几百万"
+    },
+    "dy": {
+      "hook": "钱不是被骗走的，是从自家系统划走的。",
+      "hookRate": "+32%",
+      "cta": "自动付款要不要加人工确认？要打1，不要打2。",
+      "title": "钱从自家系统划走"
+    },
+    "bili": {
+      "hook": "企业账户的钱为什么能被正常划走，这笔账怎么算？",
+      "hookRate": "+10%",
+      "cta": "你会给自动付款加一道人工锁吗？投币收藏，评论区聊聊。",
+      "title": "为什么一笔正常划款，能带走大几百万元"
+    }
+  },
+  "statCardCandidates": [
+    {
+      "idx": 2,
+      "big": "50多家",
+      "label": "支付机构端口被波及"
+    },
+    {
+      "idx": 5,
+      "big": "大几百万元",
+      "label": "单家企业确认资损"
+    },
+    {
+      "idx": 8,
+      "big": "2件事",
+      "label": "二次审核与白名单"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "slug": "your-pc-mines-at-night",
+  "platform": "bili",
+  "seed": 2514240916,
+  "transitions": [
+    "dip-black",
+    "push-in",
+    "slide-left",
+    "dissolve",
+    "slide-up"
+  ],
+  "statCards": {
+    "4": {
+      "big": "7种",
+      "label": "后台同时跑的程序"
+    },
+    "7": {
+      "big": "Token",
+      "label": "按月充的钱被偷用"
+    },
+    "5": {
+      "big": "18款",
+      "label": "浏览器被盯上"
+    }
+  },
+  "voice": "zh-CN-XiaoyiNeural",
+  "hook": "半夜风扇自己拉满，你的GPU到底在替谁干活？",
+  "cta": "你查过自己机器的后台服务吗？投币收藏，评论区聊聊。"
+}
