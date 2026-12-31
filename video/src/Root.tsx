@@ -108,6 +108,12 @@ import timelineGoogleGeminiCodeTheftDy from "./generated/timeline-google-gemini-
 import variantGoogleGeminiCodeTheftDy from "./generated/variant-google-gemini-code-theft-dy.json";
 import timelineHuangNvidiaCustomersLeaveBili from "./generated/timeline-huang-nvidia-customers-leave-bili-r1.json";
 import variantHuangNvidiaCustomersLeaveBili from "./generated/variant-huang-nvidia-customers-leave-bili.json";
+import timelineClaudeDesktopTrackers from "./generated/timeline-claude-desktop-trackers-r1.json";
+import variantClaudeDesktopTrackersXhs from "./generated/variant-claude-desktop-trackers-xhs.json";
+import timelineSpacexClaudeGrokDy from "./generated/timeline-spacex-claude-grok-dy-r1.json";
+import variantSpacexClaudeGrokDy from "./generated/variant-spacex-claude-grok-dy.json";
+import timelineSpacexClaudeGrokBili from "./generated/timeline-spacex-claude-grok-bili-r1.json";
+import variantSpacexClaudeGrokBili from "./generated/variant-spacex-claude-grok-bili.json";
 export const RemotionRoot: React.FC = () => {
   return (
     <>
@@ -2680,6 +2686,80 @@ export const RemotionRoot: React.FC = () => {
             { src: "media/clips-huang-nvidia-customers-leave-bili/r1/c4-business-graphs.mp4", frames: 210, startFrom: 0, focal: "50% 45%", playbackRate: 0.85, motion: "pan-right" },
           ],
           quoteIdx: timelineHuangNvidiaCustomersLeaveBili.captions.length - 1,
+        }}
+      />
+      <Composition
+        id="XhsClaudeDesktopTrackers"
+        component={XhsVideo}
+        durationInFrames={timelineClaudeDesktopTrackers.durationInFrames}
+        fps={timelineClaudeDesktopTrackers.fps}
+        width={1080}
+        height={1920}
+        defaultProps={{
+          title: timelineClaudeDesktopTrackers.title,
+          date: timelineClaudeDesktopTrackers.date,
+          audioSrc: timelineClaudeDesktopTrackers.audio,
+          bgmSrc: "media/clips-claude-desktop-trackers/r1/score.mp3",
+          captions: timelineClaudeDesktopTrackers.captions,
+          transitions: variantClaudeDesktopTrackersXhs.transitions,
+          statCards: variantClaudeDesktopTrackersXhs.statCards,
+          clips: [
+            { src: "media/clips-claude-desktop-trackers/r1/c1-home-office.mp4", frames: 250, startFrom: 0, focal: "50% 50%", playbackRate: 1, motion: "push" },
+            { src: "media/clips-claude-desktop-trackers/r1/c2-hands-laptop.mp4", frames: 250, startFrom: 0, focal: "50% 55%", playbackRate: 1, motion: "pan-left" },
+            { src: "media/clips-claude-desktop-trackers/r1/c3-meeting-table.mp4", frames: 270, startFrom: 0, focal: "50% 50%", playbackRate: 1, motion: "pull" },
+            { src: "media/clips-claude-desktop-trackers/r1/c4-man-computer.mp4", frames: 239, startFrom: 0, focal: "50% 45%", playbackRate: 1, motion: "pan-right" },
+          ],
+          quoteIdx: timelineClaudeDesktopTrackers.captions.length - 1,
+        }}
+      />
+      <Composition
+        id="DySpacexClaudeGrok"
+        component={XhsVideo}
+        durationInFrames={timelineSpacexClaudeGrokDy.durationInFrames}
+        fps={timelineSpacexClaudeGrokDy.fps}
+        width={1080}
+        height={1920}
+        defaultProps={{
+          title: timelineSpacexClaudeGrokDy.title,
+          date: timelineSpacexClaudeGrokDy.date,
+          audioSrc: timelineSpacexClaudeGrokDy.audio,
+          bgmSrc: "media/clips-spacex-claude-grok-dy/r1/score.mp3",
+          captions: timelineSpacexClaudeGrokDy.captions,
+          transitions: variantSpacexClaudeGrokDy.transitions,
+          statCards: variantSpacexClaudeGrokDy.statCards,
+          clips: [
+            { src: "media/clips-spacex-claude-grok-dy/r1/c1-glass-corridor.mp4", frames: 110, startFrom: 0, focal: "50% 50%", playbackRate: 1, motion: "push" },
+            { src: "media/clips-spacex-claude-grok-dy/r1/c2-analyze-data.mp4", frames: 140, startFrom: 0, focal: "50% 50%", playbackRate: 1, motion: "pan-left" },
+            { src: "media/clips-spacex-claude-grok-dy/r1/c3-writing.mp4", frames: 140, startFrom: 0, focal: "50% 55%", playbackRate: 1, motion: "pull" },
+            { src: "media/clips-spacex-claude-grok-dy/r1/c4-signing.mp4", frames: 380, startFrom: 0, focal: "50% 45%", playbackRate: 1, motion: "pan-right" },
+            { src: "media/clips-spacex-claude-grok-dy/r1/c5-coworkers-talk.mp4", frames: 384, startFrom: 0, focal: "50% 45%", playbackRate: 1, motion: "push" },
+          ],
+          quoteIdx: timelineSpacexClaudeGrokDy.captions.length - 1,
+          captionAnchor: "middle",
+        }}
+      />
+      <Composition
+        id="BiliSpacexClaudeGrok"
+        component={XhsVideo}
+        durationInFrames={timelineSpacexClaudeGrokBili.durationInFrames}
+        fps={timelineSpacexClaudeGrokBili.fps}
+        width={1080}
+        height={1920}
+        defaultProps={{
+          title: timelineSpacexClaudeGrokBili.title,
+          date: timelineSpacexClaudeGrokBili.date,
+          audioSrc: timelineSpacexClaudeGrokBili.audio,
+          bgmSrc: "media/clips-spacex-claude-grok-bili/r1/score.mp3",
+          captions: timelineSpacexClaudeGrokBili.captions,
+          transitions: variantSpacexClaudeGrokBili.transitions,
+          statCards: variantSpacexClaudeGrokBili.statCards,
+          clips: [
+            { src: "media/clips-spacex-claude-grok-bili/r1/c1-stairs-talk.mp4", frames: 280, startFrom: 0, focal: "50% 50%", playbackRate: 1, motion: "push" },
+            { src: "media/clips-spacex-claude-grok-bili/r1/c2-whiteboard.mp4", frames: 285, startFrom: 0, focal: "50% 45%", playbackRate: 1, motion: "pan-left" },
+            { src: "media/clips-spacex-claude-grok-bili/r1/c3-meeting.mp4", frames: 380, startFrom: 0, focal: "50% 50%", playbackRate: 1, motion: "pull" },
+            { src: "media/clips-spacex-claude-grok-bili/r1/c5b-meeting-leave.mp4", frames: 371, startFrom: 0, focal: "50% 50%", playbackRate: 1, motion: "pan-right" },
+          ],
+          quoteIdx: timelineSpacexClaudeGrokBili.captions.length - 1,
         }}
       />
     </>

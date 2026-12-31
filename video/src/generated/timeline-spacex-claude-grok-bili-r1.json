@@ -1,0 +1,81 @@
+{
+  "title": "卖算力又抄作业，账怎么算",
+  "date": "12.31",
+  "voice": "zh-CN-XiaoyiNeural",
+  "fps": 30,
+  "audio": "media/clips-spacex-claude-grok-bili/r1/narration.mp3",
+  "audioDurationSeconds": 43.546,
+  "durationInFrames": 1316,
+  "captions": [
+    {
+      "text": "为什么卖算力的公司，被曝抄了客户的作业？",
+      "startMs": 190,
+      "endMs": 3277,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "过去一年多，工程师反复比对两家模型的回答。",
+      "startMs": 3357,
+      "endMs": 7405,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "原计划收一百万条解题样本，停在十万条。",
+      "startMs": 7475,
+      "endMs": 11294,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "企业账号停用，就换个人账号继续调用。",
+      "startMs": 11364,
+      "endMs": 14991,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "个人账号被停，又借第三方服务绕道。",
+      "startMs": 15061,
+      "endMs": 18362,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "钱的一端更微妙：算力协议最高1205亿美元，月租约31亿。",
+      "startMs": 18432,
+      "endMs": 24845,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "你更在意模型归属，还是员工自由选工具？投个币投票。",
+      "startMs": 24925,
+      "endMs": 30127,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "本人称那点示例无关紧要，停用也是自己先下的。",
+      "startMs": 30207,
+      "endMs": 34236,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "可数百人的训练项目确实关了，限制落到了工位上。",
+      "startMs": 34306,
+      "endMs": 38538,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "这算行业常态还是越界，评论区聊聊，顺手收藏。",
+      "startMs": 38608,
+      "endMs": 43202,
+      "timestampMs": null,
+      "confidence": null
+    }
+  ]
+}

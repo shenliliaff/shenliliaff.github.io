@@ -1,0 +1,25 @@
+{
+  "slug": "claude-desktop-trackers",
+  "platform": "xhs",
+  "seed": 1785680832,
+  "transitions": [
+    "dip-black",
+    "push-in",
+    "slide-up",
+    "dissolve",
+    "slide-left"
+  ],
+  "statCards": {
+    "2": {
+      "big": "185项",
+      "label": "隐藏扫描器的检测能力"
+    },
+    "4": {
+      "big": "9个",
+      "label": "道歉后仍未改动的文件"
+    }
+  },
+  "voice": "zh-CN-XiaoxiaoNeural",
+  "hook": "你没登录，它已传出77项数据。",
+  "cta": "你电脑装了几个AI桌面端，评论区报个数？"
+}

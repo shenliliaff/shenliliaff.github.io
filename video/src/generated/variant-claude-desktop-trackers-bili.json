@@ -1,0 +1,21 @@
+{
+  "slug": "claude-desktop-trackers",
+  "platform": "bili",
+  "seed": 3114390245,
+  "transitions": [
+    "slide-up",
+    "dissolve",
+    "slide-left",
+    "dip-black",
+    "push-in"
+  ],
+  "statCards": {
+    "4": {
+      "big": "9个",
+      "label": "道歉后仍未改动的文件"
+    }
+  },
+  "voice": "zh-CN-XiaoyiNeural",
+  "hook": "为什么一款桌面AI，没登录就开始传77项设备数据？",
+  "cta": "这算反欺诈还是越界，评论区聊聊，顺手收藏。"
+}

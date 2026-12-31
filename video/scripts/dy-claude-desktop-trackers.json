@@ -1,0 +1,88 @@
+{
+  "title": "没登录就传数据",
+  "date": "12.31",
+  "voice": "zh-CN-YunxiNeural",
+  "fps": 30,
+  "slug": "claude-desktop-trackers",
+  "seed": 123101,
+  "series": "AI夜读:01",
+  "audio": "media/clips-claude-desktop-trackers-dy/r1/narration.mp3",
+  "captions": "generated/captions-claude-desktop-trackers-dy-r1.json",
+  "timeline": "generated/timeline-claude-desktop-trackers-dy-r1.json",
+  "variants": {
+    "xhs": {
+      "hook": "你没登录，它已传出77项数据。",
+      "hookRate": "+36%",
+      "cta": "你电脑装了几个AI桌面端，评论区报个数？",
+      "ctaPauseMs": 380,
+      "title": "没登录也在传数据"
+    },
+    "dy": {
+      "hook": "没登录，电脑已经在传数据了。",
+      "hookRate": "+34%",
+      "cta": "接着用还是先关权限，打1或2？",
+      "ctaPauseMs": 180,
+      "title": "没登录就传数据"
+    },
+    "bili": {
+      "hook": "为什么一款桌面AI，没登录就开始传77项设备数据？",
+      "hookRate": "+10%",
+      "cta": "这算反欺诈还是越界，评论区聊聊，顺手收藏。",
+      "ctaPauseMs": 420,
+      "title": "没登录就传77项，删干净了吗"
+    }
+  },
+  "statCardCandidates": [
+    {
+      "idx": 1,
+      "big": "77项",
+      "label": "未登录就发出的设备数据"
+    },
+    {
+      "idx": 2,
+      "big": "185项",
+      "label": "隐藏扫描器的检测能力"
+    },
+    {
+      "idx": 4,
+      "big": "9个",
+      "label": "道歉后仍未改动的文件"
+    }
+  ],
+  "sentences": [
+    {
+      "text": "没登录，电脑已经在传数据了。",
+      "rate": "+34%"
+    },
+    {
+      "text": "另一套隐藏扫描器，跨三大系统查185项。",
+      "pauseAfterMs": 180
+    },
+    {
+      "text": "厂商承认超标，说不到10%账号受影响，正在删。",
+      "pauseAfterMs": 180
+    },
+    {
+      "text": "可新版安装包里，九个相关文件一个字节没动。",
+      "pauseAfterMs": 180
+    },
+    {
+      "text": "退出账号后，账户标识还在往外发。",
+      "pauseAfterMs": 180
+    },
+    {
+      "text": "还有组件能读23项设备信息，可被远程开启。",
+      "pauseAfterMs": 180
+    },
+    {
+      "text": "反欺诈能理解，别在你没点头时扫整台电脑。",
+      "pauseAfterMs": 200
+    },
+    {
+      "text": "接着用还是先关权限，打1或2？",
+      "pauseAfterMs": 180,
+      "rate": "-4%",
+      "pitch": "-2Hz"
+    }
+  ]
+}

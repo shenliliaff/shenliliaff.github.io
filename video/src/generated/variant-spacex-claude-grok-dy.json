@@ -1,0 +1,29 @@
+{
+  "slug": "spacex-claude-grok",
+  "platform": "dy",
+  "seed": 1686293814,
+  "transitions": [
+    "slide-up",
+    "dip-black",
+    "dissolve",
+    "push-in",
+    "slide-left"
+  ],
+  "statCards": {
+    "3": {
+      "big": "10万条",
+      "label": "停手前攒下的编程示例"
+    },
+    "7": {
+      "big": "数百人",
+      "label": "被叫停的训练项目涉及人数"
+    },
+    "6": {
+      "big": "1205亿美元",
+      "label": "两家签下的算力协议上限"
+    }
+  },
+  "voice": "zh-CN-YunxiNeural",
+  "hook": "一边收租金，一边抄作业。",
+  "cta": "公司该管员工用哪家AI吗？支持打1，反对打2。"
+}

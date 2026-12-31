@@ -1,0 +1,88 @@
+{
+  "title": "收着租金抄作业",
+  "date": "12.31",
+  "voice": "zh-CN-YunxiNeural",
+  "fps": 30,
+  "audio": "media/clips-spacex-claude-grok-dy/r1/narration.mp3",
+  "audioDurationSeconds": 38.139,
+  "durationInFrames": 1154,
+  "captions": [
+    {
+      "text": "一边收租金，一边抄作业。",
+      "startMs": 190,
+      "endMs": 1768,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "一家AI公司，把机房租给了对手。",
+      "startMs": 2048,
+      "endMs": 5007,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "对手的工程师，却在攒它家的解题步骤。",
+      "startMs": 5062,
+      "endMs": 8150,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "原计划一百万条，停手时攒了十万条。",
+      "startMs": 8205,
+      "endMs": 11823,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "企业号停用，就换个人号继续调用。",
+      "startMs": 11878,
+      "endMs": 14655,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "个人号也停了，又借第三方服务绕道。",
+      "startMs": 14710,
+      "endMs": 17736,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "算力合同最高1205亿美元，月租约31亿。",
+      "startMs": 17791,
+      "endMs": 21957,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "交涉后，涉及数百人的训练项目被关掉。",
+      "startMs": 22012,
+      "endMs": 25980,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "当事人回应说，那点示例无关紧要。",
+      "startMs": 26035,
+      "endMs": 29178,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "还称是自己先停的，不是被对方断了权限。",
+      "startMs": 29233,
+      "endMs": 32535,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "公司该管员工用哪家AI吗？支持打1，反对打2。",
+      "startMs": 32590,
+      "endMs": 38023,
+      "timestampMs": null,
+      "confidence": null
+    }
+  ]
+}

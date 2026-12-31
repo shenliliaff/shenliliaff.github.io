@@ -13,6 +13,16 @@ export interface BlogPost {
 /** 全部文章，按日期降序（最新在最前） */
 export const blogPosts: BlogPost[] = [
   {
+    title: "十二月：道歉信、过山车，和一根一千八的内存条",
+    date: "2026-12-31",
+    url: "/blog/2026-12-monthly-review.html",
+  },
+  {
+    title: "交了 4199 元学 AI，老人手机银行被偷偷卸了",
+    date: "2026-12-31",
+    url: "/blog/2026-12-31-ai-training-scam-elderly.html",
+  },
+  {
     title: "一边卖算力一边偷师，马斯克几百名员工被封号",
     date: "2026-12-31",
     url: "/blog/2026-12-31-spacex-claude-grok.html",

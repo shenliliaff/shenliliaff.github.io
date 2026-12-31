@@ -1,0 +1,100 @@
+{
+  "title": "收着租金抄作业",
+  "date": "12.31",
+  "voice": "zh-CN-YunxiNeural",
+  "fps": 30,
+  "slug": "spacex-claude-grok",
+  "seed": 123102,
+  "series": "AI夜读:01",
+  "audio": "media/clips-spacex-claude-grok-dy/r1/narration.mp3",
+  "captions": "generated/captions-spacex-claude-grok-dy-r1.json",
+  "timeline": "generated/timeline-spacex-claude-grok-dy-r1.json",
+  "variants": {
+    "xhs": {
+      "hook": "公司装哪个AI，可能已经不由你选了。",
+      "hookRate": "+32%",
+      "cta": "你公司允许用几家AI，评论区报个数？",
+      "ctaPauseMs": 380,
+      "title": "公司开始管你用哪个AI"
+    },
+    "dy": {
+      "hook": "一边收租金，一边抄作业。",
+      "hookRate": "+36%",
+      "cta": "公司该管员工用哪家AI吗？支持打1，反对打2。",
+      "ctaPauseMs": 180,
+      "title": "收着租金抄作业"
+    },
+    "bili": {
+      "hook": "为什么卖算力的公司，被曝抄了客户的作业？",
+      "hookRate": "+10%",
+      "cta": "这算行业常态还是越界，评论区聊聊，顺手收藏。",
+      "ctaPauseMs": 420,
+      "title": "卖算力又抄作业，账怎么算"
+    }
+  },
+  "statCardCandidates": [
+    {
+      "idx": 3,
+      "big": "10万条",
+      "label": "停手前攒下的编程示例"
+    },
+    {
+      "idx": 4,
+      "big": "1205亿美元",
+      "label": "两家签下的算力协议上限"
+    },
+    {
+      "idx": 7,
+      "big": "数百人",
+      "label": "被叫停的训练项目涉及人数"
+    }
+  ],
+  "sentences": [
+    {
+      "text": "一边收租金，一边抄作业。",
+      "rate": "+36%"
+    },
+    {
+      "text": "一家AI公司，把机房租给了对手。",
+      "pauseAfterMs": 170
+    },
+    {
+      "text": "对手的工程师，却在攒它家的解题步骤。",
+      "pauseAfterMs": 170
+    },
+    {
+      "text": "原计划一百万条，停手时攒了十万条。",
+      "pauseAfterMs": 170
+    },
+    {
+      "text": "企业号停用，就换个人号继续调用。",
+      "pauseAfterMs": 170
+    },
+    {
+      "text": "个人号也停了，又借第三方服务绕道。",
+      "pauseAfterMs": 170
+    },
+    {
+      "text": "算力合同最高1205亿美元，月租约31亿。",
+      "pauseAfterMs": 170
+    },
+    {
+      "text": "交涉后，涉及数百人的训练项目被关掉。",
+      "pauseAfterMs": 170
+    },
+    {
+      "text": "当事人回应说，那点示例无关紧要。",
+      "pauseAfterMs": 170
+    },
+    {
+      "text": "还称是自己先停的，不是被对方断了权限。",
+      "pauseAfterMs": 170
+    },
+    {
+      "text": "公司该管员工用哪家AI吗？支持打1，反对打2。",
+      "pauseAfterMs": 180,
+      "rate": "-4%",
+      "pitch": "-2Hz"
+    }
+  ]
+}

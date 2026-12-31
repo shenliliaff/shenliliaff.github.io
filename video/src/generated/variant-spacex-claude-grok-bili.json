@@ -1,0 +1,25 @@
+{
+  "slug": "spacex-claude-grok",
+  "platform": "bili",
+  "seed": 2203136353,
+  "transitions": [
+    "dissolve",
+    "slide-left",
+    "dip-black",
+    "push-in",
+    "slide-up"
+  ],
+  "statCards": {
+    "2": {
+      "big": "10万条",
+      "label": "停手前攒下的编程示例"
+    },
+    "5": {
+      "big": "1205亿美元",
+      "label": "算力协议金额上限"
+    }
+  },
+  "voice": "zh-CN-XiaoyiNeural",
+  "hook": "为什么卖算力的公司，被曝抄了客户的作业？",
+  "cta": "这算行业常态还是越界，评论区聊聊，顺手收藏。"
+}

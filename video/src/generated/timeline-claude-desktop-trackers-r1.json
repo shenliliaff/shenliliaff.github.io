@@ -1,0 +1,67 @@
+{
+  "title": "没登录也在传数据",
+  "date": "12.31",
+  "voice": "zh-CN-XiaoxiaoNeural",
+  "fps": 30,
+  "audio": "media/clips-claude-desktop-trackers/r1/narration.mp3",
+  "audioDurationSeconds": 33.306,
+  "durationInFrames": 1009,
+  "captions": [
+    {
+      "text": "你没登录，它已传出77项数据。",
+      "startMs": 190,
+      "endMs": 2419,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "另一套隐藏扫描器，跨三大系统查185项。",
+      "startMs": 2699,
+      "endMs": 7213,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "厂商承认超标，说不到10%账号受影响，正在删。",
+      "startMs": 7273,
+      "endMs": 12256,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "可新版安装包里，九个相关文件一个字节没动。",
+      "startMs": 12316,
+      "endMs": 16491,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "退出账号后，账户标识还在往外发。",
+      "startMs": 16551,
+      "endMs": 19921,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "还有组件能读23项设备信息，可被远程开启。",
+      "startMs": 19981,
+      "endMs": 24545,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "反欺诈能理解，别在你没点头时扫整台电脑。",
+      "startMs": 24605,
+      "endMs": 28833,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "你电脑装了几个AI桌面端，评论区报个数？",
+      "startMs": 28903,
+      "endMs": 33001,
+      "timestampMs": null,
+      "confidence": null
+    }
+  ]
+}

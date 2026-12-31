@@ -1,0 +1,97 @@
+{
+  "title": "卖算力又抄作业，账怎么算",
+  "date": "12.31",
+  "voice": "zh-CN-XiaoyiNeural",
+  "fps": 30,
+  "slug": "spacex-claude-grok",
+  "seed": 123102,
+  "series": "AI夜读:01",
+  "audio": "media/clips-spacex-claude-grok-bili/r1/narration.mp3",
+  "captions": "generated/captions-spacex-claude-grok-bili-r1.json",
+  "timeline": "generated/timeline-spacex-claude-grok-bili-r1.json",
+  "variants": {
+    "xhs": {
+      "hook": "公司装哪个AI，可能已经不由你选了。",
+      "hookRate": "+32%",
+      "cta": "你公司允许用几家AI，评论区报个数？",
+      "ctaPauseMs": 380,
+      "title": "公司开始管你用哪个AI"
+    },
+    "dy": {
+      "hook": "一边收租金，一边抄作业。",
+      "hookRate": "+36%",
+      "cta": "公司该管员工用哪家AI吗？支持打1，反对打2。",
+      "ctaPauseMs": 180,
+      "title": "收着租金抄作业"
+    },
+    "bili": {
+      "hook": "为什么卖算力的公司，被曝抄了客户的作业？",
+      "hookRate": "+10%",
+      "cta": "这算行业常态还是越界，评论区聊聊，顺手收藏。",
+      "ctaPauseMs": 420,
+      "title": "卖算力又抄作业，账怎么算"
+    }
+  },
+  "statCardCandidates": [
+    {
+      "idx": 3,
+      "big": "10万条",
+      "label": "停手前攒下的编程示例"
+    },
+    {
+      "idx": 4,
+      "big": "1205亿美元",
+      "label": "两家签下的算力协议上限"
+    },
+    {
+      "idx": 7,
+      "big": "数百人",
+      "label": "被叫停的训练项目涉及人数"
+    }
+  ],
+  "sentences": [
+    {
+      "text": "为什么卖算力的公司，被曝抄了客户的作业？",
+      "rate": "+10%",
+      "pauseAfterMs": 220
+    },
+    {
+      "text": "过去一年多，工程师反复比对两家模型的回答。",
+      "pauseAfterMs": 200
+    },
+    {
+      "text": "原计划收一百万条解题样本，停在十万条。",
+      "pauseAfterMs": 200
+    },
+    {
+      "text": "企业账号停用，就换个人账号继续调用。",
+      "pauseAfterMs": 200
+    },
+    {
+      "text": "个人账号被停，又借第三方服务绕道。",
+      "pauseAfterMs": 200
+    },
+    {
+      "text": "钱的一端更微妙：算力协议最高1205亿美元，月租约31亿。",
+      "pauseAfterMs": 220
+    },
+    {
+      "text": "你更在意模型归属，还是员工自由选工具？投个币投票。",
+      "pauseAfterMs": 220
+    },
+    {
+      "text": "本人称那点示例无关紧要，停用也是自己先下的。",
+      "pauseAfterMs": 200
+    },
+    {
+      "text": "可数百人的训练项目确实关了，限制落到了工位上。",
+      "pauseAfterMs": 200
+    },
+    {
+      "text": "这算行业常态还是越界，评论区聊聊，顺手收藏。",
+      "pauseAfterMs": 420,
+      "rate": "-4%",
+      "pitch": "-2Hz"
+    }
+  ]
+}

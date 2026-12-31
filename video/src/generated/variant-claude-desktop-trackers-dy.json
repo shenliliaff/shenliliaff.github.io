@@ -1,0 +1,29 @@
+{
+  "slug": "claude-desktop-trackers",
+  "platform": "dy",
+  "seed": 190462769,
+  "transitions": [
+    "push-in",
+    "slide-up",
+    "dip-black",
+    "slide-left",
+    "dissolve"
+  ],
+  "statCards": {
+    "1": {
+      "big": "77项",
+      "label": "未登录就发出的设备数据"
+    },
+    "2": {
+      "big": "185项",
+      "label": "隐藏扫描器的检测能力"
+    },
+    "4": {
+      "big": "9个",
+      "label": "道歉后仍未改动的文件"
+    }
+  },
+  "voice": "zh-CN-YunxiNeural",
+  "hook": "没登录，电脑已经在传数据了。",
+  "cta": "接着用还是先关权限，打1或2？"
+}

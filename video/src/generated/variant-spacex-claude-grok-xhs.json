@@ -1,0 +1,29 @@
+{
+  "slug": "spacex-claude-grok",
+  "platform": "xhs",
+  "seed": 3655394708,
+  "transitions": [
+    "slide-left",
+    "push-in",
+    "slide-up",
+    "dip-black",
+    "dissolve"
+  ],
+  "statCards": {
+    "7": {
+      "big": "数百人",
+      "label": "被叫停的训练项目涉及人数"
+    },
+    "3": {
+      "big": "10万条",
+      "label": "停手前攒下的编程示例"
+    },
+    "4": {
+      "big": "1205亿美元",
+      "label": "两家签下的算力协议上限"
+    }
+  },
+  "voice": "zh-CN-XiaoxiaoNeural",
+  "hook": "公司装哪个AI，可能已经不由你选了。",
+  "cta": "你公司允许用几家AI，评论区报个数？"
+}
