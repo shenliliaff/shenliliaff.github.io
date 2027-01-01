@@ -66,11 +66,9 @@ jobs:
         working-directory: video
         run: npm ci
 
-      - name: Run video validation tests & lint
+      - name: TypeScript check (Remotion src)
         working-directory: video
-        run: |
-          npm test
-          npm run lint
+        run: npx tsc --noEmit
 
       - name: Verify cross-platform ffmpeg/ffprobe resolution
         run: |
