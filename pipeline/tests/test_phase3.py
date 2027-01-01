@@ -35,9 +35,11 @@ class Phase3RenderAndDeliveryTest(unittest.TestCase):
     def test_readme_copy_is_clean_and_blocks_forbidden_disclaimers(self) -> None:
         job, errs = load_and_validate_job(REPO_ROOT / "jobs" / "example-2027-01-01-jd-joyai-xhs.json")
         self.assertEqual(errs, [])
-        readme = render_readme_copy(job, extra_files=["xhs.mp4", "cover-blog.webp"])
+        readme = render_readme_copy(job, extra_files=["2027-01-01-xhs-jd-joyai-first-order.mp4", "cover-blog.webp"])
         self.assertIn("小红书", readme)
-        self.assertIn("Prompt 1:", readme)
+        self.assertNotIn("Prompt 1", readme)
+        self.assertNotIn("Nano Banana", readme)
+        self.assertNotIn("rclone", readme)
         self.assertEqual(sanitize_copy_text(readme), [])
 
         bad_job = {**job, "title": "演示视频（由 AI 生成 1080x1920）"}
@@ -60,7 +62,9 @@ class Phase3RenderAndDeliveryTest(unittest.TestCase):
                 blog_cover=fake_webp,
             )
             bundle_dir = Path(manifest["bundleDir"])
-            self.assertTrue((bundle_dir / "xhs.mp4").is_file())
+            self.assertTrue((bundle_dir / "2027-01-01-xhs-jd-joyai-first-order.mp4").is_file())
+            self.assertTrue((bundle_dir / "2027-01-01-xhs-jd-joyai-first-order-交付配套.md").is_file())
+            self.assertTrue((bundle_dir / "cover-prompts.internal.txt").is_file())
             self.assertTrue((bundle_dir / "cover-blog.webp").is_file())
             self.assertTrue((bundle_dir / "README-copy.txt").is_file())
             self.assertTrue((bundle_dir / "delivery-manifest.json").is_file())
@@ -68,9 +72,9 @@ class Phase3RenderAndDeliveryTest(unittest.TestCase):
             calls: list[list[str]] = []
             with mock.patch("pipeline.render.delivery._rclone_bin", return_value="/usr/local/bin/rclone"), \
                  mock.patch("pipeline.render.delivery._run_rclone", side_effect=lambda args, timeout=300: calls.append(args) or ""):
-                remote = upload_delivery_bundle(bundle_dir, job["date"], job["slug"])
+                remote = upload_delivery_bundle(bundle_dir, job["date"], "xhs-jd-joyai-first-order")
 
-            self.assertEqual(remote, "gdrive:fengsKB-publish/2027-01-01/jd-joyai-first-order")
+            self.assertEqual(remote, "gdrive:fengsKB-publish/2027-01-01/xhs-jd-joyai-first-order")
             self.assertEqual(calls[0][0], "copy")
             self.assertEqual(calls[0][2], remote)
 
@@ -93,7 +97,8 @@ class Phase3RenderAndDeliveryTest(unittest.TestCase):
             clip_entries=[("media/demo/c1.mp4", 10.0), ("media/demo/c2.mp4", 12.0), ("media/demo/c3.mp4", 8.0)],
         )
         self.assertGreater(props["durationInFrames"], 700)
-        self.assertEqual(len(props["clips"]), 3)
+        self.assertGreaterEqual(len(props["clips"]), 3)
+        self.assertEqual(sum(c["frames"] for c in props["clips"]), props["durationInFrames"])
         self.assertEqual(props["captionAnchor"], "bottom")
 
         dy_props = build_remotion_props(

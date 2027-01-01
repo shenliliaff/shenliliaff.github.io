@@ -1,6 +1,6 @@
-# Antigravity Cloud Automation：每日早报（北京时间 07:00）
+# Antigravity Cloud Automation：每日 AI 前沿动态早报（北京时间 07:40）
 
-> 建议 Cron（UTC）：`0 23 * * *`（对应 Asia/Shanghai 每天 `07:00`）
+> 建议 Cron（UTC）：`40 23 * * *`（对应 Asia/Shanghai 每天 `07:40`，刚好衔接 `08:05` 封面收件箱同步与 `08:15` 每日四轨内容生产）
 > 运行前提：务必先阅读 `.agents/rules/00-core-safety.md`、`.agents/rules/10-editorial-and-hot.md`。
 > **配额熔断（D9）**：遇到任何配额/限流报错立即停机并汇报，不重试不扣超额费。
 

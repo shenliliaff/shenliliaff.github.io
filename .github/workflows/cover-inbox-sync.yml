@@ -1,0 +1,65 @@
+name: Pre-Production Nano Banana Cover Inbox Sync
+
+on:
+  schedule:
+    # Daily 08:05 Asia/Shanghai (UTC 00:05) — 10 minutes BEFORE 08:15 four-track production
+    - cron: "5 0 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  drain-cover-inbox:
+    name: Drain gdrive:fengsKB-inbox/covers/ & Pre-Process Blog + WeChat Covers
+    runs-on: ubuntu-latest
+    env:
+      RCLONE_CONFIG_GDRIVE: ${{ secrets.RCLONE_CONFIG_GDRIVE }}
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Skip gracefully if RCLONE_CONFIG_GDRIVE not configured
+        if: env.RCLONE_CONFIG_GDRIVE == ''
+        run: echo "::warning::RCLONE_CONFIG_GDRIVE not configured; skipping cover inbox sync."
+
+      - name: Install rclone & Pillow (isolated venv)
+        if: env.RCLONE_CONFIG_GDRIVE != ''
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq rclone python3-venv
+          python3 -m venv /tmp/fengskb-cover-venv
+          /tmp/fengskb-cover-venv/bin/pip install --quiet --upgrade pip Pillow
+          echo "/tmp/fengskb-cover-venv/bin" >> "$GITHUB_PATH"
+
+      - name: Configure rclone (drive.file least-privilege scope)
+        if: env.RCLONE_CONFIG_GDRIVE != ''
+        run: |
+          mkdir -p ~/.config/rclone
+          printf '%s\n' "$RCLONE_CONFIG_GDRIVE" > ~/.config/rclone/rclone.conf
+          chmod 600 ~/.config/rclone/rclone.conf
+
+      - name: Drain inbox, optimize blog WebP + WeChat 1800x766 PNG, archive raw to _processed/
+        if: env.RCLONE_CONFIG_GDRIVE != ''
+        run: |
+          python3 -m pipeline cover process-inbox > /tmp/cover-inbox-result.json
+          cat /tmp/cover-inbox-result.json
+          if [ -d output/wechat ]; then
+            rclone copy output/wechat gdrive:fengsKB-publish/covers-ready/wechat
+          fi
+          python3 - <<'PY'
+          import json, pathlib, subprocess
+          items = json.loads(pathlib.Path("/tmp/cover-inbox-result.json").read_text(encoding="utf-8"))
+          for it in items:
+              blog_cov = pathlib.Path(it["blogCover"])
+              if blog_cov.is_file():
+                  subprocess.run(
+                      ["rclone", "copy", str(blog_cov), "gdrive:fengsKB-publish/covers-ready/blog"],
+                      check=True,
+                  )
+          print(f"Pre-processed {len(items)} cover(s) before production.")
+          PY
+
+      - name: Cleanup rclone credentials
+        if: always()
+        run: rm -f ~/.config/rclone/rclone.conf

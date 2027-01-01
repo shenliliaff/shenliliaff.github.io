@@ -1,4 +1,14 @@
-"""End-to-end cloud video job runner: 7-source fetch -> edge-tts -> mood BGM -> Remotion render -> Drive delivery."""
+"""End-to-end platform-differentiated cloud video runner.
+
+Pipeline stages:
+  1. Platform profile resolution (`xhs` / `dy` / `bili` — distinct pacing, voice, caption anchor,
+     pause cadence, statCard count, filename prefix, and target duration window).
+  2. 7-source media fetch + hard QC (1080p preferred, brightness >= 95, dark < 35%, 7-day dHash dedup).
+  3. Humanized Chinese TTS (`edge-tts` + `voice_common`, enforcing Douyin pause <= 220ms).
+  4. Mood BGM resolution (Drive `bgm-pool/<mood>` or deterministic synth fallback).
+  5. Remotion render via reusable `FengsKBJobVideo` with `playbackRate` strictly in [0.85, 1.0].
+  6. Platform-specific companion Markdown + `README-copy.txt` + optional Google Drive upload.
+"""
 
 from __future__ import annotations
 
@@ -12,6 +22,13 @@ import sys
 from pipeline.audio.bgm import resolve_bgm
 from pipeline.config import VIDEO_ROOT, ensure_video_scripts_on_path
 from pipeline.render.delivery import build_delivery_bundle, upload_delivery_bundle
+from pipeline.render.profiles import (
+    align_clips_to_captions,
+    deterministic_transitions,
+    get_profile,
+    normalize_sentences_for_platform,
+    output_video_filename,
+)
 
 MOTION_CYCLE = ("push", "pan-left", "pull", "pan-right")
 
@@ -41,32 +58,38 @@ def build_remotion_props(
     bgm_rel: str,
     clip_entries: list[tuple[str, float]],
 ) -> dict:
-    """Build deterministic XhsVideoProps payload for FengsKBJobVideo composition."""
-    fps = int((job.get("narration") or {}).get("fps", 30))
-    total_frames = max(90, math.ceil((duration_sec + 0.6) * fps))
+    """Build platform-differentiated, caption-synced XhsVideoProps payload for FengsKBJobVideo."""
     platform = job["platform"]
-    caption_anchor = "middle" if platform == "dy" else "bottom"
+    prof = get_profile(platform)
+    fps = int((job.get("narration") or {}).get("fps", 30))
+    total_frames = max(90, math.ceil((duration_sec + 0.5) * fps))
 
-    n = max(1, len(clip_entries))
-    base_frames = total_frames // n
-    rem = total_frames - base_frames * n
+    synced_plan = align_clips_to_captions(
+        captions=captions,
+        total_frames=total_frames,
+        clip_entries=clip_entries,
+        platform=platform,
+        fps=fps,
+    )
     clips: list[dict] = []
-    for i, (rel_src, clip_dur_sec) in enumerate(clip_entries):
-        seg_frames = base_frames + (rem if i == n - 1 else 0)
-        needed_sec = (seg_frames + 20) / float(fps)
-        # Slow playback slightly if source clip is shorter than segment so video never freezes
-        rate = min(1.0, max(0.25, round((clip_dur_sec * 0.92) / max(0.5, needed_sec), 3)))
+    for i, (rel_src, seg_frames, rate, start_from) in enumerate(synced_plan):
         clips.append({
             "src": rel_src,
             "frames": seg_frames,
-            "startFrom": 0,
+            "startFrom": start_from,
             "focal": "50% 50%",
             "playbackRate": rate,
             "motion": MOTION_CYCLE[i % len(MOTION_CYCLE)],
         })
 
+    # Respect per-platform statCard ceiling (Bilibili trims to max 2; XHS/DY allow up to 3)
     raw_cards = job.get("statCards") or {}
-    stat_cards = {str(k): v for k, v in raw_cards.items()}
+    sorted_items = list(raw_cards.items())[: prof.max_stat_cards]
+    stat_cards = {str(k): v for k, v in sorted_items}
+
+    transitions = job.get("transitions") or deterministic_transitions(
+        int(job.get("seed", 20270101)), job["slug"], platform
+    )
 
     return {
         "durationInFrames": total_frames,
@@ -76,10 +99,11 @@ def build_remotion_props(
         "bgmSrc": bgm_rel,
         "bgmVolume": 0.16,
         "captions": captions,
+        "transitions": transitions,
         "clips": clips,
         "statCards": stat_cards,
         "quoteIdx": max(0, len(captions) - 1),
-        "captionAnchor": caption_anchor,
+        "captionAnchor": prof.caption_anchor,
     }
 
 
@@ -88,13 +112,18 @@ def run_video_job(
     job: dict,
     upload: bool = False,
     record_history: bool = False,
-    crf: int = 22,
+    strict_duration: bool = False,
+    crf: int = 20,
     concurrency: int = 2,
 ) -> dict:
     slug = job["slug"]
     batch = job.get("batch", "r1")
     platform = job["platform"]
-    media_dir = VIDEO_ROOT / "public" / "media" / f"clips-{slug}" / batch
+    prof = get_profile(platform)
+
+    # Platform-isolated media folder (xhs / dy / B) so three tracks never overwrite each other
+    dir_suffix = "" if platform == "xhs" else f"-{prof.file_prefix}"
+    media_dir = VIDEO_ROOT / "public" / "media" / f"clips-{slug}{dir_suffix}" / batch
     media_dir.mkdir(parents=True, exist_ok=True)
 
     # 1. Fetch & QC real footage via unified 7-source CLI
@@ -116,7 +145,7 @@ def run_video_job(
     media_manifest = json.loads(manifest_path.read_text(encoding="utf-8"))
     selected = media_manifest.get("selected") or []
     if not selected:
-        raise RuntimeError(f"No clips passed QC for job {slug}: {media_manifest.get('gaps')}")
+        raise RuntimeError(f"No clips passed QC for job {slug} ({platform}): {media_manifest.get('gaps')}")
 
     clip_entries: list[tuple[str, float]] = []
     for item in selected:
@@ -124,17 +153,18 @@ def run_video_job(
         rel = clip_path.relative_to(VIDEO_ROOT / "public").as_posix()
         clip_entries.append((rel, probe_duration_sec(clip_path)))
 
-    # 2. Synthesize humanized Chinese voiceover via edge-tts + voice_common
+    # 2. Synthesize humanized Chinese voiceover with platform cadence rules
     ensure_video_scripts_on_path()
     import voice_common  # type: ignore
 
     nar = job["narration"]
-    voice_name = nar.get("voice", "zh-CN-XiaoxiaoNeural")
-    voice_mp3 = media_dir / "voice.mp3"
+    voice_name = nar.get("voice") or prof.default_voice
+    platform_sentences = normalize_sentences_for_platform(nar["sentences"], platform)
+    voice_mp3 = media_dir / "narration.mp3"
     voice_meta = media_dir / "voice-meta.jsonl"
     duration_sec, captions = asyncio.run(
         voice_common.synthesize_humanized(
-            sentences=nar["sentences"],
+            sentences=platform_sentences,
             voice=voice_name,
             audio=voice_mp3,
             metadata=voice_meta,
@@ -142,9 +172,18 @@ def run_video_job(
     )
     audio_rel = voice_mp3.relative_to(VIDEO_ROOT / "public").as_posix()
 
+    duration_warning = ""
+    if not (prof.min_sec <= duration_sec <= prof.max_sec):
+        duration_warning = (
+            f"{prof.label_cn} duration {duration_sec:.2f}s outside golden window "
+            f"[{prof.min_sec:.0f}s, {prof.max_sec:.0f}s]"
+        )
+        if strict_duration:
+            raise RuntimeError(duration_warning)
+
     # 3. Resolve mood BGM (Drive bgm-pool or deterministic synth fallback)
     bgm_cfg = job["bgm"]
-    bgm_mp3 = media_dir / "bgm.mp3"
+    bgm_mp3 = media_dir / "score.mp3"
     resolve_bgm(
         dest=bgm_mp3,
         mood=bgm_cfg["mood"],
@@ -154,7 +193,7 @@ def run_video_job(
     )
     bgm_rel = bgm_mp3.relative_to(VIDEO_ROOT / "public").as_posix()
 
-    # 4. Write dynamic Remotion props & render MP4
+    # 4. Write dynamic Remotion props & render platform-named MP4
     out_dir = VIDEO_ROOT / "out"
     out_dir.mkdir(parents=True, exist_ok=True)
     props = build_remotion_props(
@@ -165,10 +204,11 @@ def run_video_job(
         bgm_rel=bgm_rel,
         clip_entries=clip_entries,
     )
-    props_path = out_dir / f"{slug}-{platform}-props.json"
+    props_path = out_dir / f"{slug}-{prof.file_prefix}-props.json"
     props_path.write_text(json.dumps(props, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
 
-    mp4_path = out_dir / f"{job['date']}-{platform}-{slug}.mp4"
+    mp4_name = output_video_filename(job["date"], platform, slug)
+    mp4_path = out_dir / mp4_name
     subprocess.run(
         [
             "npx", "remotion", "render",
@@ -182,11 +222,18 @@ def run_video_job(
         check=True,
     )
 
-    # 5. Assemble standardized publishing bundle & optionally upload to Google Drive
+    # 5. Assemble standardized platform-specific bundle & optionally upload to Google Drive
     delivery = build_delivery_bundle(job=job, video_file=mp4_path)
     delivery["renderedVideo"] = str(mp4_path)
     delivery["durationSec"] = round(duration_sec, 2)
+    delivery["goldenWindowSec"] = [prof.min_sec, prof.max_sec]
     delivery["clipsUsed"] = len(clip_entries)
+    if duration_warning:
+        delivery["durationWarning"] = duration_warning
     if upload:
-        delivery["uploadedTo"] = upload_delivery_bundle(Path(delivery["bundleDir"]), job["date"], job["slug"])
+        delivery["uploadedTo"] = upload_delivery_bundle(
+            Path(delivery["bundleDir"]),
+            job["date"],
+            f"{prof.file_prefix}-{slug}",
+        )
     return delivery

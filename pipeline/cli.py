@@ -268,6 +268,8 @@ def _cmd_job_validate(args: argparse.Namespace) -> int:
 
 from pipeline.render.delivery import build_delivery_bundle, upload_delivery_bundle
 from pipeline.render.job_runner import run_video_job
+from pipeline.render.profiles import get_profile
+from pipeline.wechat.validator import upload_wechat_bundle, validate_wechat_bundle
 
 
 def _cmd_render_run(args: argparse.Namespace) -> int:
@@ -281,6 +283,7 @@ def _cmd_render_run(args: argparse.Namespace) -> int:
         job=job,
         upload=args.upload,
         record_history=args.record_history,
+        strict_duration=args.strict_duration,
         crf=args.crf,
         concurrency=args.concurrency,
     )
@@ -302,9 +305,22 @@ def _cmd_deliver(args: argparse.Namespace) -> int:
         wechat_cover=Path(args.wechat_cover) if args.wechat_cover else None,
     )
     if args.deliver_cmd == "upload":
-        remote = upload_delivery_bundle(Path(manifest["bundleDir"]), job["date"], job["slug"])
+        prof = get_profile(job["platform"])
+        remote = upload_delivery_bundle(Path(manifest["bundleDir"]), job["date"], f"{prof.file_prefix}-{job['slug']}")
         manifest["uploadedTo"] = remote
     print(json.dumps(manifest, ensure_ascii=False, indent=2))
+    return 0
+
+
+def _cmd_wechat(args: argparse.Namespace) -> int:
+    bundle_dir = Path(args.dir)
+    report = validate_wechat_bundle(bundle_dir)
+    if not report["passed"]:
+        print(json.dumps(report, ensure_ascii=False, indent=2), file=sys.stderr)
+        return 1
+    if args.wechat_cmd == "deliver":
+        report["uploadedTo"] = upload_wechat_bundle(bundle_dir, run_date=args.date or None, slug=args.slug or None)
+    print(json.dumps(report, ensure_ascii=False, indent=2))
     return 0
 
 
@@ -377,7 +393,8 @@ def build_parser() -> argparse.ArgumentParser:
     p_rr.add_argument("--job", required=True)
     p_rr.add_argument("--upload", action="store_true")
     p_rr.add_argument("--record-history", action="store_true")
-    p_rr.add_argument("--crf", type=int, default=22)
+    p_rr.add_argument("--strict-duration", action="store_true", help="Fail if narration falls outside platform golden window")
+    p_rr.add_argument("--crf", type=int, default=20)
     p_rr.add_argument("--concurrency", type=int, default=2)
     p_rr.set_defaults(func=_cmd_render_run)
 
@@ -385,8 +402,8 @@ def build_parser() -> argparse.ArgumentParser:
     p_del = sub.add_parser("deliver", help="Assemble standardized publishing bundle and upload to Google Drive")
     d_sub = p_del.add_subparsers(dest="deliver_cmd", required=True)
     for sub_name, help_text in (
-        ("build", "Assemble local README-copy.txt and media bundle"),
-        ("upload", "Assemble bundle and upload directly to gdrive:fengsKB-publish/<date>/<slug>/"),
+        ("build", "Assemble local platform companion MD, README-copy.txt, and media bundle"),
+        ("upload", "Assemble bundle and upload directly to gdrive:fengsKB-publish/<date>/<prefix>-<slug>/"),
     ):
         p_d = d_sub.add_parser(sub_name, help=help_text)
         p_d.add_argument("--job", required=True)
@@ -395,6 +412,19 @@ def build_parser() -> argparse.ArgumentParser:
         p_d.add_argument("--wechat-cover", default="")
         p_d.add_argument("--out-root", default="")
         p_d.set_defaults(func=_cmd_deliver)
+
+    # wechat
+    p_wc = sub.add_parser("wechat", help="Validate WeChat Official Account deliverables and upload to Google Drive")
+    w_sub = p_wc.add_subparsers(dest="wechat_cmd", required=True)
+    for sub_name, help_text in (
+        ("validate", "Validate pure UTF-8 Markdown, 3-6 H2 headings, <=120-char summary, and cover.png"),
+        ("deliver", "Validate and upload WeChat bundle to gdrive:fengsKB-publish/<date>/wechat-<slug>/"),
+    ):
+        p_w = w_sub.add_parser(sub_name, help=help_text)
+        p_w.add_argument("--dir", required=True, help="Path to output/wechat/<YYYY-MM-DD>-<slug>/")
+        p_w.add_argument("--date", default="")
+        p_w.add_argument("--slug", default="")
+        p_w.set_defaults(func=_cmd_wechat)
 
     return parser
 

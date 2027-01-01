@@ -1,0 +1,78 @@
+{
+  "slug": "google-gemini-price",
+  "date": "2027-01-01",
+  "platform": "dy",
+  "topic": "wallet",
+  "title": "谷歌悄然涨价一倍",
+  "seed": 20270102,
+  "batch": "r1",
+  "statCards": {
+    "1": {
+      "big": "+100%",
+      "label": "两款常用模型新年直接翻倍"
+    },
+    "4": {
+      "big": "$7.50",
+      "label": "每百万输出词元从3.75涨至7.50"
+    }
+  },
+  "altTitles": [
+    "一觉睡醒，谷歌两款常用服务直接翻倍",
+    "别怪工具变慢，上游新年零点涨价100%",
+    "免费额度要缩水？元旦这波涨价藏得太深"
+  ],
+  "tags": ["#科技观察", "#软件会员", "#普通人省钱", "#新年账单"],
+  "media": {
+    "orientation": "portrait",
+    "minWidth": 1280,
+    "minBrightness": 95,
+    "maxDarkRatio": 0.35,
+    "slots": [
+      {
+        "name": "c1-wake-phone",
+        "query": "person checking phone bright",
+        "sceneType": "phone-check",
+        "sources": ["flow-clips", "self-shot", "pixabay", "mixkit"]
+      },
+      {
+        "name": "c2-calculator-bill",
+        "query": "counting money calculator",
+        "sceneType": "cost-calculation",
+        "sources": ["pixabay", "mixkit", "wikimedia"]
+      },
+      {
+        "name": "c3-laptop-office",
+        "query": "laptop typing bright office",
+        "sceneType": "office-laptop",
+        "sources": ["pixabay", "mixkit", "internet-archive"]
+      },
+      {
+        "name": "c4-coffee-shop",
+        "query": "cafe restaurant menu",
+        "sceneType": "cafe-price",
+        "sources": ["pixabay", "mixkit", "wikimedia"]
+      }
+    ]
+  },
+  "bgm": {
+    "mood": "alert",
+    "provider": "pool-or-synth",
+    "bars": 16
+  },
+  "narration": {
+    "voice": "zh-CN-YunxiNeural",
+    "fps": 30,
+    "sentences": [
+      "元旦零点没发公告，谷歌两款常用服务价签直接翻倍。",
+      "每百万输入词元从七毛五涨到一块五，输出从三块七五涨到七块五。",
+      "缓存读取和语音合成价格也同步翻倍，整张价目表直接乘以二。",
+      "翻完定价页才看懂，这不是临时涨价，是去年八月的五折券到期了。",
+      "你以为不写代码就跟自己无关？其实关系比想象中近得多。",
+      "你手机里改图写纪要的软件，一个任务要在后台来回调用十几趟。",
+      "上游成本翻倍，最后无非变成三种结果：额度缩水、会员涨价，或者频繁排队。",
+      "就像楼下新开的馆子，前三个月悄悄半价，吃习惯了就恢复原价。",
+      "新的一年看见限时优惠，记得先看清到期日。",
+      "你常用的效率工具最近有没有变慢或涨价？有的打 1，还没变化的打 2。"
+    ]
+  }
+}

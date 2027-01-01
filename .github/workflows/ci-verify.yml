@@ -84,7 +84,8 @@ jobs:
           python3 -m pipeline bgm generate --out /tmp/phase1-bgm-smoke.mp3 --mood tech --provider synth --bars 2
           ls -lh /tmp/phase1-bgm-smoke.mp3
           python3 -m pipeline deliver build --job jobs/example-2027-01-01-jd-joyai-xhs.json --out-root /tmp/fengskb-deliver-smoke
-          ls -la /tmp/fengskb-deliver-smoke/2027-01-01/jd-joyai-first-order
+          ls -la /tmp/fengskb-deliver-smoke/2027-01-01/xhs-jd-joyai-first-order
+          python3 scripts/select-daily-candidates.py --now 2027-01-01T23:00:00+08:00 | head -n 20
 
       - name: Smoke render 1 still frame on Linux (with Noto CJK installed)
         working-directory: video

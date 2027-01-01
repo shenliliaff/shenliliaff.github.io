@@ -1,0 +1,78 @@
+{
+  "slug": "google-gemini-price",
+  "date": "2027-01-01",
+  "platform": "bili",
+  "topic": "ai-tech",
+  "title": "谷歌模型翻倍涨价真相怎么算",
+  "seed": 20270103,
+  "batch": "r1",
+  "statCards": {
+    "2": {
+      "big": "2倍",
+      "label": "输入0.75→1.50 · 输出3.75→7.50美元"
+    },
+    "6": {
+      "big": "18美元",
+      "label": "语音合成音频输出同步从9美元翻倍"
+    }
+  },
+  "altTitles": [
+    "为什么一觉睡醒谷歌两款模型价格直接翻倍？背后的账怎么算",
+    "元旦零点调价100%的真相：优惠券到期后会如何传导到普通用户",
+    "上游调用成本翻倍怎么算账？拆解新年第一天这场静悄悄的调价"
+  ],
+  "tags": ["人工智能", "科技科普", "开发者成本", "效率工具", "软件会员", "行业真相", "数码观察"],
+  "media": {
+    "orientation": "portrait",
+    "minWidth": 1280,
+    "minBrightness": 95,
+    "maxDarkRatio": 0.35,
+    "slots": [
+      {
+        "name": "c1-office-desk",
+        "query": "modern office desk computer",
+        "sceneType": "desk-analysis",
+        "sources": ["flow-clips", "self-shot", "pixabay", "mixkit"]
+      },
+      {
+        "name": "c2-server-tech",
+        "query": "data center technology bright",
+        "sceneType": "tech-infra",
+        "sources": ["pixabay", "mixkit", "wikimedia"]
+      },
+      {
+        "name": "c3-team-meeting",
+        "query": "business team discussion bright",
+        "sceneType": "team-meeting",
+        "sources": ["pixabay", "mixkit", "internet-archive"]
+      },
+      {
+        "name": "c4-workspace-notes",
+        "query": "writing notebook desk sunlit",
+        "sceneType": "notebook-plan",
+        "sources": ["pixabay", "mixkit", "wikimedia"]
+      }
+    ]
+  },
+  "bgm": {
+    "mood": "tech",
+    "provider": "pool-or-synth",
+    "bars": 16
+  },
+  "narration": {
+    "voice": "zh-CN-XiaoyiNeural",
+    "fps": 30,
+    "sentences": [
+      "二零二七年一月一日零点，谷歌没有发涨价公告，但两款主力模型的价签直接翻了一倍。",
+      "按官方定价页核对，付费档输入价从每百万词元零点七五美元涨到一点五美元，输出从三点七五涨到七点五美元。",
+      "缓存读取、缓存存储和优先通道同步翻倍，连语音合成输出也从九美元涨到了十八美元。",
+      "细看条款才明白，这其实不是临时涨价，而是去年八月那张半年五折体验券在年底正式到期。",
+      "免费测试档并没有动，真正受冲击的是背后靠付费调用撑起来的各类应用。",
+      "哪怕你平时不写一行代码，常用的一键改图、自动纪要软件背后一次任务也要来回调用十几趟。",
+      "上游接口成本翻倍后，应用方要么缩减免费额度，要么提高会员定价，要么拉长排队等待时间。",
+      "觉得这笔账算得清楚的朋友，可以先点个赞收藏一下，免得后面会员续费时踩坑。",
+      "说到底，去年便宜得疯狂的价格只是招揽客人的前期补贴，并不是长期真实成本。",
+      "你平时花钱订阅的效率工具里，哪一款最让你担心悄悄涨价？评论区聊聊，顺手三连。"
+    ]
+  }
+}
