@@ -3,7 +3,9 @@
  * 验证：1) 评论列表渲染种子评论 2) 匿名提交新评论并出现在列表 3) 各页面评论区存在
  */
 const fs=require('fs'),os=require('os'),path=require('path');const{spawn}=require('child_process');const http=require('http');
-const CHROME='C://Program Files\\Google\\Chrome\\Application\\chrome.exe',CDP_PORT=9337,STATIC_PORT=8903,WALINE_PORT=8364;
+const { execFileSync } = require('child_process');
+function resolveChrome(){if(process.env.CHROME_PATH)return process.env.CHROME_PATH;const c=process.platform==='darwin'?['/Applications/Google Chrome.app/Contents/MacOS/Google Chrome','/Applications/Chromium.app/Contents/MacOS/Chromium']:process.platform==='win32'?['C:/Program Files/Google/Chrome/Application/chrome.exe','C:/Program Files (x86)/Google/Chrome/Application/chrome.exe']:['google-chrome','google-chrome-stable','chromium','chromium-browser'];for(const p of c){if(path.isAbsolute(p)){if(fs.existsSync(p))return p;}else{try{return execFileSync('which',[p],{encoding:'utf8'}).trim();}catch{}}}throw new Error('Chrome not found; set CHROME_PATH');}
+const CHROME=resolveChrome(),CDP_PORT=9337,STATIC_PORT=8903,WALINE_PORT=8364;
 const DIST=path.join(__dirname,'..','docs','.vuepress','dist');const sleep=ms=>new Promise(r=>setTimeout(r,ms));
 const comments=[{objectId:'seed1',nick:'种子用户',mail:'',link:'',comment:'这是一条预先存在的测试评论',insertedAt:'2026-10-15T08:00:00.000Z',like:3,rid:null,sticky:false,browser:'Chrome',os:'Windows',label:'',addr:'',time:'2026-10-15 08:00'}];
 const ok=(res,data)=>res.end(JSON.stringify({errno:0,errmsg:'',data}));

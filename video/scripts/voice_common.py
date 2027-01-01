@@ -1,5 +1,7 @@
 """Shared natural-rate online synthesis and measured sentence timing."""
 
+from __future__ import annotations
+
 import array
 import json
 import math
@@ -12,9 +14,9 @@ import wave
 
 import edge_tts
 
+from platform_utils import find_ffmpeg, find_ffprobe
+
 ROOT = Path(__file__).resolve().parent.parent
-FFMPEG = ROOT / "node_modules" / "@remotion" / "compositor-win32-x64-msvc" / "ffmpeg.exe"
-FFPROBE = ROOT / "node_modules" / "@remotion" / "compositor-win32-x64-msvc" / "ffprobe.exe"
 SR = 44100
 
 
@@ -25,7 +27,7 @@ async def synthesize(text, voice, audio, metadata, offset_ms=250):
         connect_timeout=20, receive_timeout=60,
     ).save(str(audio), str(metadata))
     duration = float(subprocess.check_output([
-        str(FFPROBE), "-v", "error", "-show_entries", "format=duration",
+        str(find_ffprobe()), "-v", "error", "-show_entries", "format=duration",
         "-of", "default=noprint_wrappers=1:nokey=1", str(audio),
     ], text=True).strip())
     captions = []
@@ -55,7 +57,7 @@ async def synthesize(text, voice, audio, metadata, offset_ms=250):
 def _decode_mp3_mono(mp3_path: Path) -> list[float]:
     wav_path = mp3_path.with_suffix(".wav")
     subprocess.run([
-        str(FFMPEG), "-y", "-loglevel", "error",
+        str(find_ffmpeg()), "-y", "-loglevel", "error",
         "-i", str(mp3_path),
         "-ac", "1", "-ar", str(SR),
         "-c:a", "pcm_s16le",
@@ -315,7 +317,7 @@ async def synthesize_humanized(
             wf.writeframes(pcm_out.tobytes())
         subprocess.run(
             [
-                str(FFMPEG), "-y", "-loglevel", "error",
+                str(find_ffmpeg()), "-y", "-loglevel", "error",
                 "-i", str(tmp_wav),
                 "-c:a", "libmp3lame", "-b:a", "192k",
                 str(audio),
@@ -326,7 +328,7 @@ async def synthesize_humanized(
         tmp_wav.unlink(missing_ok=True)
 
     duration = float(subprocess.check_output([
-        str(FFPROBE), "-v", "error", "-show_entries", "format=duration",
+        str(find_ffprobe()), "-v", "error", "-show_entries", "format=duration",
         "-of", "default=noprint_wrappers=1:nokey=1", str(audio),
     ], text=True).strip())
 

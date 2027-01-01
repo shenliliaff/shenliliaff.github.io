@@ -1,0 +1,152 @@
+name: Phase 0 Cross-Platform Verify (Linux)
+
+on:
+  push:
+    branches:
+      - GeminiNeonV2
+  pull_request:
+    branches:
+      - main
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  verify-site-and-python:
+    name: Site Build & Python Cross-Platform Check
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Run Python cross-platform unit tests
+        run: |
+          python3 -m unittest discover -s video/scripts -p "test_*.py" -v
+
+      - name: Install pnpm
+        uses: pnpm/action-setup@v4
+        with:
+          version: 10
+          run_install: true
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: pnpm
+
+      - name: Build Docs & Measure Baseline
+        env:
+          NODE_OPTIONS: --max_old_space_size=8192
+        run: |
+          start_ts=$(date +%s)
+          pnpm run docs:prepare-reading
+          pnpm run docs:prepare-blog
+          pnpm run docs:build
+          end_ts=$(date +%s)
+          echo "Docs build elapsed: $((end_ts - start_ts))s"
+          python3 scripts/phase0-check.py
+
+  verify-video-linux:
+    name: Video Toolchain & Remotion Linux Smoke Test
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+          cache-dependency-path: video/package-lock.json
+
+      - name: Install video dependencies
+        working-directory: video
+        run: npm ci
+
+      - name: Run video validation tests & lint
+        working-directory: video
+        run: |
+          npm test
+          npm run lint
+
+      - name: Verify cross-platform ffmpeg/ffprobe resolution
+        run: |
+          python3 -c "import sys; sys.path.insert(0, 'video/scripts'); import platform_utils as u; print('ffmpeg:', u.find_ffmpeg()); print('ffprobe:', u.find_ffprobe())"
+
+      - name: Smoke render 1 still frame on Linux
+        working-directory: video
+        run: |
+          npx remotion still FengsKBV2 out/smoke-frame-30.png --frame=30
+          ls -lh out/smoke-frame-30.png
+
+  verify-phase0-integrations:
+    name: Phase 0 Secrets & Integrations Smoke Test
+    if: github.event_name != 'pull_request' || github.event.pull_request.head.repo.full_name == github.repository
+    runs-on: ubuntu-latest
+    env:
+      HAS_BOT_APP_ID: ${{ secrets.BOT_APP_ID != '' }}
+      HAS_BOT_APP_KEY: ${{ secrets.BOT_APP_PRIVATE_KEY != '' }}
+    steps:
+      - name: Test GitHub App Token Minting
+        if: env.HAS_BOT_APP_ID == 'true' && env.HAS_BOT_APP_KEY == 'true'
+        id: app-token
+        uses: actions/create-github-app-token@v1
+        with:
+          app-id: ${{ secrets.BOT_APP_ID }}
+          private-key: ${{ secrets.BOT_APP_PRIVATE_KEY }}
+
+      - name: Report GitHub App check
+        env:
+          HAS_TOKEN: ${{ steps.app-token.outputs.token != '' }}
+        run: |
+          if [ "$HAS_TOKEN" = "true" ]; then
+            echo "GitHub App token minted: OK"
+          else
+            echo "::warning::BOT_APP_ID / BOT_APP_PRIVATE_KEY not configured yet (skipped)"
+          fi
+
+      - name: Test Pixabay Videos API
+        env:
+          PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
+        run: |
+          if [ -z "$PIXABAY_API_KEY" ]; then
+            echo "::warning::PIXABAY_API_KEY not configured yet (skipped)"
+            exit 0
+          fi
+          python3 - <<'PY'
+          import json, os, urllib.parse, urllib.request
+          url = "https://pixabay.com/api/videos/?" + urllib.parse.urlencode({
+              "key": os.environ["PIXABAY_API_KEY"],
+              "q": "technology",
+              "per_page": "3",
+          })
+          req = urllib.request.Request(url, headers={"User-Agent": "fengsKB-phase0-verify/1.0"})
+          with urllib.request.urlopen(req, timeout=20) as resp:
+              data = json.loads(resp.read().decode("utf-8"))
+          hits = data.get("totalHits", 0)
+          assert hits > 0, f"Expected Pixabay hits > 0, got {hits}"
+          print(f"Pixabay Videos API: OK (totalHits={hits})")
+          PY
+
+      - name: Test Google Drive (rclone drive.file)
+        env:
+          RCLONE_CONFIG_GDRIVE: ${{ secrets.RCLONE_CONFIG_GDRIVE }}
+        run: |
+          if [ -z "$RCLONE_CONFIG_GDRIVE" ]; then
+            echo "::warning::RCLONE_CONFIG_GDRIVE not configured yet (skipped)"
+            exit 0
+          fi
+          sudo apt-get update -qq && sudo apt-get install -y -qq rclone
+          mkdir -p ~/.config/rclone
+          printf '%s\n' "$RCLONE_CONFIG_GDRIVE" > ~/.config/rclone/rclone.conf
+          chmod 600 ~/.config/rclone/rclone.conf
+          echo "Listing gdrive top-level folders (should only show rclone-created folders):"
+          rclone lsd gdrive:
+          echo "phase0-smoke-ok $(date -u +%FT%TZ)" > /tmp/phase0-smoke.txt
+          rclone copyto /tmp/phase0-smoke.txt gdrive:fengsKB-publish/.phase0-smoke.txt
+          rclone deletefile gdrive:fengsKB-publish/.phase0-smoke.txt
+          rm -f ~/.config/rclone/rclone.conf /tmp/phase0-smoke.txt
+          echo "Google Drive rclone read/write/delete: OK"

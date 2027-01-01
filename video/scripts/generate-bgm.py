@@ -14,9 +14,9 @@ import subprocess
 import tempfile
 import wave
 
+from platform_utils import find_ffmpeg, find_ffprobe
+
 ROOT = Path(__file__).resolve().parent.parent
-FFMPEG = ROOT / "node_modules" / "@remotion" / "compositor-win32-x64-msvc" / "ffmpeg.exe"
-FFPROBE = ROOT / "node_modules" / "@remotion" / "compositor-win32-x64-msvc" / "ffprobe.exe"
 
 SR = 44100
 BPM = 78.0
@@ -264,7 +264,7 @@ def main() -> None:
 
         subprocess.run(
             [
-                str(FFMPEG),
+                str(find_ffmpeg()),
                 "-y",
                 "-loglevel",
                 "error",
@@ -283,7 +283,7 @@ def main() -> None:
 
     dur = subprocess.check_output(
         [
-            str(FFPROBE),
+            str(find_ffprobe()),
             "-v",
             "error",
             "-show_entries",

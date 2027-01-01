@@ -13,7 +13,7 @@ import sys
 import tempfile
 from pathlib import Path
 
-CHROME = Path("C:/Program Files/Google/Chrome/Application/chrome.exe")
+from platform_utils import find_chrome
 
 PAGE = """<!doctype html><html><head><meta charset="utf-8"><style>
 body { margin: 0; font-family: "PingFang SC", "Microsoft YaHei", "Hiragino Sans GB", sans-serif; }
@@ -59,7 +59,7 @@ def main() -> None:
         html_path = Path(tmp) / "measure.html"
         html_path.write_text(page, encoding="utf-8")
         result = subprocess.check_output(
-            [str(CHROME), "--headless=new", "--disable-gpu", "--allow-file-access-from-files",
+            [str(find_chrome()), "--headless=new", "--disable-gpu", "--allow-file-access-from-files",
              "--virtual-time-budget=2000", "--dump-dom", html_path.as_uri()],
             text=True,
             encoding="utf-8",

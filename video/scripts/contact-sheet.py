@@ -14,16 +14,16 @@ import sys
 import zlib
 from pathlib import Path
 
+from platform_utils import find_ffmpeg, find_ffprobe
+
 ROOT = Path(__file__).resolve().parent.parent
-FFMPEG = ROOT / "node_modules" / "@remotion" / "compositor-win32-x64-msvc" / "ffmpeg.exe"
-FFPROBE = ROOT / "node_modules" / "@remotion" / "compositor-win32-x64-msvc" / "ffprobe.exe"
 COLS, ROWS, TW, TH = 3, 4, 640, 360
 BG = (32, 32, 32)
 
 
 def probe(path: Path) -> tuple[int, int, float]:
     info = json.loads(subprocess.check_output(
-        [str(FFPROBE), "-v", "error", "-select_streams", "v:0",
+        [str(find_ffprobe()), "-v", "error", "-select_streams", "v:0",
          "-show_entries", "stream=width,height:format=duration", "-of", "json", str(path)],
         text=True,
     ))
@@ -33,7 +33,7 @@ def probe(path: Path) -> tuple[int, int, float]:
 
 def tile_rgb(path: Path, at_sec: float, w: int, h: int) -> bytes:
     png = subprocess.check_output(
-        [str(FFMPEG), "-v", "error", "-ss", f"{at_sec:.3f}", "-i", str(path),
+        [str(find_ffmpeg()), "-v", "error", "-ss", f"{at_sec:.3f}", "-i", str(path),
          "-frames:v", "1", "-vf", f"scale={w}:{h}", "-f", "image2pipe", "-c:v", "png", "-"],
     )
     return decode_png_rgb(png, w, h)

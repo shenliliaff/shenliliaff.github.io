@@ -1,5 +1,7 @@
 """Generate humanized single-track narration with natural pauses and measured captions for XhsVideo articles."""
 
+from __future__ import annotations
+
 import argparse
 import asyncio
 import json
