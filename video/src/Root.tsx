@@ -2770,7 +2770,7 @@ export const RemotionRoot: React.FC = () => {
         width={1080}
         height={1920}
         calculateMetadata={({ props }) => ({
-          durationInFrames: Math.max(90, props.durationInFrames ?? 900),
+          durationInFrames: Math.max(90, Number(props.durationInFrames) || 900),
         })}
         defaultProps={{
           durationInFrames: 900,
