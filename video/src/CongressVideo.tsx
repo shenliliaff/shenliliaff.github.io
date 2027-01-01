@@ -13,7 +13,7 @@ import {
 import captions from "./generated/captions-congress.json";
 
 const FPS = 30;
-const TOTAL_FRAMES = 2425; // 80.83s，完整音频 80.83s
+// 2425 帧 ≈ 80.83s，完整音频 80.83s
 const COVER_TITLE_1 = "出口管制，不是一堵墙";
 const COVER_TITLE_2 = "是一摞补丁";
 const COVER_SUB = "黄仁勋这周去国会 · 一个关于芯片的真实问题";

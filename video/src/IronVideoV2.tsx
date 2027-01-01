@@ -13,7 +13,7 @@ import {
 import captions from "./generated/captions-iron.json";
 
 const FPS = 30;
-const TOTAL_FRAMES = 3710; // 123.64s
+// 3710 帧 ≈ 123.64s
 const COVER_TITLE_1 = "机器人把老板叫成了雷军";
 const COVER_TITLE_2 = "然后它真去上班了";
 const COVER_SUB = "从像不像人，到能不能接班 · 一份岗位说明书";
