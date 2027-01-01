@@ -120,6 +120,7 @@ def convert_blog_to_wechat(blog_path: Path, out_root: Path | None = None) -> Pat
         _draw_clean_pillow_cover(cover_path, slug)
         cover_note = "Pillow 原创绘制，非外部付费接口生图（零水印、零文字）"
 
+    rel_blog = blog_path.resolve().relative_to(REPO_ROOT).as_posix() if blog_path.resolve().is_relative_to(REPO_ROOT) else blog_path.as_posix()
     notes_md = (
         f"# 公众号编校说明（{date_str} / {slug}）\n\n"
         f"- **首选标题**：{title}\n"
@@ -127,7 +128,7 @@ def convert_blog_to_wechat(blog_path: Path, out_root: Path | None = None) -> Pat
         f"- **备选标题 2（数字对比）**：从 3.75 到 7.50 美元，两款常用主力模型元旦齐涨 100%\n"
         f"- **备选标题 3（品牌动作）**：一觉睡醒谷歌取消五折优惠，普通用户的会员账单要变了\n"
         f"- **摘要**：{summary}\n"
-        f"- **原文路径**：`{blog_path.relative_to(REPO_ROOT).as_posix()}`\n"
+        f"- **原文路径**：`{rel_blog}`\n"
         f"- **封面说明**：{cover_note}\n"
         f"- **状态**：已通过纯 Markdown / 3-6 小标题 / ≤120 字摘要 / 洁净文本自动校验，待作者手动发布。\n"
     )
