@@ -6,6 +6,12 @@
   "title": "2027第一单竟是AI自动付的款",
   "seed": 20270101,
   "batch": "r1",
+  "statCards": {
+    "2": {
+      "big": "00:00",
+      "label": "AI分身零点自动下单付款"
+    }
+  },
   "media": {
     "orientation": "portrait",
     "minWidth": 1280,
@@ -14,19 +20,19 @@
     "slots": [
       {
         "name": "c1-phone-pay",
-        "query": "smartphone online shopping payment bright",
+        "query": "smartphone shopping",
         "sceneType": "mobile-payment",
         "sources": ["flow-clips", "self-shot", "pixabay", "mixkit"]
       },
       {
         "name": "c2-gift-box",
-        "query": "red gift box shopping celebration bright",
+        "query": "gift box",
         "sceneType": "shopping-gift",
         "sources": ["pixabay", "mixkit", "wikimedia"]
       },
       {
         "name": "c3-delivery",
-        "query": "package delivery courier home door bright",
+        "query": "delivery box",
         "sceneType": "delivery-arrival",
         "sources": ["pixabay", "mixkit", "internet-archive"]
       }

@@ -267,6 +267,25 @@ def _cmd_job_validate(args: argparse.Namespace) -> int:
 
 
 from pipeline.render.delivery import build_delivery_bundle, upload_delivery_bundle
+from pipeline.render.job_runner import run_video_job
+
+
+def _cmd_render_run(args: argparse.Namespace) -> int:
+    job_path = Path(args.job)
+    job, errs = load_and_validate_job(job_path)
+    if errs:
+        print("Invalid job:", errs, file=sys.stderr)
+        return 2
+    result = run_video_job(
+        job_path=job_path,
+        job=job,
+        upload=args.upload,
+        record_history=args.record_history,
+        crf=args.crf,
+        concurrency=args.concurrency,
+    )
+    print(json.dumps(result, ensure_ascii=False, indent=2))
+    return 0
 
 
 def _cmd_deliver(args: argparse.Namespace) -> int:
@@ -350,6 +369,17 @@ def build_parser() -> argparse.ArgumentParser:
     p_jv = j_sub.add_parser("validate", help="Validate a job JSON file")
     p_jv.add_argument("job")
     p_jv.set_defaults(func=_cmd_job_validate)
+
+    # render
+    p_ren = sub.add_parser("render", help="End-to-end cloud video rendering from a job JSON")
+    r_sub = p_ren.add_subparsers(dest="render_cmd", required=True)
+    p_rr = r_sub.add_parser("run", help="Fetch footage, synthesize TTS + BGM, render MP4, and optionally upload to Drive")
+    p_rr.add_argument("--job", required=True)
+    p_rr.add_argument("--upload", action="store_true")
+    p_rr.add_argument("--record-history", action="store_true")
+    p_rr.add_argument("--crf", type=int, default=22)
+    p_rr.add_argument("--concurrency", type=int, default=2)
+    p_rr.set_defaults(func=_cmd_render_run)
 
     # deliver
     p_del = sub.add_parser("deliver", help="Assemble standardized publishing bundle and upload to Google Drive")

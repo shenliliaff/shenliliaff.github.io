@@ -2762,6 +2762,30 @@ export const RemotionRoot: React.FC = () => {
           quoteIdx: timelineSpacexClaudeGrokBili.captions.length - 1,
         }}
       />
+      <Composition
+        id="FengsKBJobVideo"
+        component={XhsVideo}
+        durationInFrames={900}
+        fps={30}
+        width={1080}
+        height={1920}
+        calculateMetadata={({ props }) => ({
+          durationInFrames: Math.max(90, props.durationInFrames ?? 900),
+        })}
+        defaultProps={{
+          durationInFrames: 900,
+          title: "fengsKB",
+          date: "2027-01-01",
+          audioSrc: "",
+          bgmSrc: "",
+          bgmVolume: 0.18,
+          captions: [],
+          clips: [],
+          statCards: {},
+          quoteIdx: 0,
+          captionAnchor: "bottom" as "bottom" | "middle",
+        }}
+      />
     </>
   );
 };

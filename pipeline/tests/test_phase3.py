@@ -77,7 +77,37 @@ class Phase3RenderAndDeliveryTest(unittest.TestCase):
     def test_render_workflow_installs_noto_cjk(self) -> None:
         wf = (REPO_ROOT / ".github" / "workflows" / "render-and-deliver.yml").read_text(encoding="utf-8")
         self.assertIn("fonts-noto-cjk", wf)
-        self.assertIn("pipeline deliver", wf)
+        self.assertIn("pipeline render run", wf)
+
+    def test_remotion_props_builder_and_root_registration(self) -> None:
+        from pipeline.render.job_runner import build_remotion_props
+
+        job, errs = load_and_validate_job(REPO_ROOT / "jobs" / "example-2027-01-01-jd-joyai-xhs.json")
+        self.assertEqual(errs, [])
+        props = build_remotion_props(
+            job=job,
+            duration_sec=24.5,
+            captions=[{"text": "测试", "startMs": 0, "endMs": 2000}],
+            audio_rel="media/demo/voice.mp3",
+            bgm_rel="media/demo/bgm.mp3",
+            clip_entries=[("media/demo/c1.mp4", 10.0), ("media/demo/c2.mp4", 12.0), ("media/demo/c3.mp4", 8.0)],
+        )
+        self.assertGreater(props["durationInFrames"], 700)
+        self.assertEqual(len(props["clips"]), 3)
+        self.assertEqual(props["captionAnchor"], "bottom")
+
+        dy_props = build_remotion_props(
+            job={**job, "platform": "dy"},
+            duration_sec=24.5,
+            captions=[{"text": "测试", "startMs": 0, "endMs": 2000}],
+            audio_rel="media/demo/voice.mp3",
+            bgm_rel="media/demo/bgm.mp3",
+            clip_entries=[("media/demo/c1.mp4", 10.0)],
+        )
+        self.assertEqual(dy_props["captionAnchor"], "middle")
+
+        root_tsx = (REPO_ROOT / "video" / "src" / "Root.tsx").read_text(encoding="utf-8")
+        self.assertIn('id="FengsKBJobVideo"', root_tsx)
 
 
 if __name__ == "__main__":

@@ -1,22 +1,24 @@
 name: Cloud Video Render & Google Drive Delivery (Linux)
 
 on:
+  push:
+    branches:
+      - GeminiNeonV2
+    paths:
+      - "jobs/*.json"
+      - ".github/workflows/render-and-deliver.yml"
   workflow_dispatch:
     inputs:
       job_file:
         description: "Path to video job JSON (e.g. jobs/example-2027-01-01-jd-joyai-xhs.json)"
         required: true
         default: "jobs/example-2027-01-01-jd-joyai-xhs.json"
-      composition_id:
-        description: "Optional Remotion composition ID to render (leave empty to build bundle only)"
-        required: false
-        default: ""
       process_cover_inbox:
         description: "Pull & convert raw covers from gdrive:fengsKB-inbox/covers/ first"
         type: boolean
         default: false
       upload_to_drive:
-        description: "Upload finished delivery bundle directly to gdrive:fengsKB-publish/"
+        description: "Upload finished MP4 + README-copy.txt directly to gdrive:fengsKB-publish/"
         type: boolean
         default: true
 
@@ -25,11 +27,13 @@ permissions:
 
 jobs:
   render-and-deliver:
-    name: Render on Linux (Noto CJK) & Deliver to Google Drive
+    name: Render Real Video on Linux (Noto CJK) & Deliver to Google Drive
     runs-on: ubuntu-latest
     env:
       PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
       RCLONE_CONFIG_GDRIVE: ${{ secrets.RCLONE_CONFIG_GDRIVE }}
+      JOB_FILE: ${{ inputs.job_file || 'jobs/example-2027-01-01-jd-joyai-xhs.json' }}
+      DO_UPLOAD: ${{ github.event_name == 'push' && 'true' || inputs.upload_to_drive }}
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
@@ -37,10 +41,12 @@ jobs:
       - name: Install Linux CJK fonts (Noto Sans CJK), rclone & Python media tools
         run: |
           sudo apt-get update -qq
-          sudo apt-get install -y -qq fonts-noto-cjk fontconfig rclone
+          sudo apt-get install -y -qq fonts-noto-cjk fontconfig rclone python3-venv
           fc-cache -fv > /dev/null
-          fc-list :lang=zh | head -n 5
-          python3 -m pip install --quiet --upgrade pip Pillow edge-tts
+          fc-list :lang=zh | grep -i "Noto" | head -n 5
+          python3 -m venv /tmp/fengskb-venv
+          /tmp/fengskb-venv/bin/pip install --quiet --upgrade pip Pillow edge-tts
+          echo "/tmp/fengskb-venv/bin" >> "$GITHUB_PATH"
 
       - name: Configure rclone (drive.file least-privilege scope)
         if: env.RCLONE_CONFIG_GDRIVE != ''
@@ -64,61 +70,20 @@ jobs:
         if: inputs.process_cover_inbox == true && env.RCLONE_CONFIG_GDRIVE != ''
         run: python3 -m pipeline cover process-inbox
 
-      - name: Validate job JSON
-        run: python3 -m pipeline job validate "${{ inputs.job_file }}"
-
-      - name: Fetch 7-source footage & generate mood BGM
-        id: media-prep
+      - name: Run full end-to-end cloud render (7-source fetch + QC + edge-tts + BGM + Remotion MP4 + Drive delivery)
         run: |
-          python3 - <<'PY'
-          import json, os, pathlib, subprocess, sys
-          job_path = pathlib.Path(os.environ["JOB_FILE"])
-          job = json.loads(job_path.read_text(encoding="utf-8"))
-          slug = job["slug"]
-          mood = job["bgm"]["mood"]
-          bars = str(job["bgm"].get("bars", 16))
-          seed = str(job.get("seed", 20270101))
-          bgm_out = pathlib.Path("video/public/media") / f"bgm-{slug}.mp3"
-          bgm_out.parent.mkdir(parents=True, exist_ok=True)
-          rc = subprocess.run([
-              sys.executable, "-m", "pipeline", "bgm", "generate",
-              "--out", str(bgm_out), "--mood", mood, "--bars", bars, "--seed", seed,
-          ]).returncode
-          if rc == 42:
-              print("::error::D9 Quota Circuit-Breaker triggered (exit 42). Task halted.")
-              sys.exit(42)
-          if rc != 0:
-              sys.exit(rc)
-          print(f"BGM ready: {bgm_out}")
-          PY
-        env:
-          JOB_FILE: ${{ inputs.job_file }}
-
-      - name: Render Remotion composition (when composition_id provided)
-        if: inputs.composition_id != ''
-        working-directory: video
-        env:
-          COMP_ID: ${{ inputs.composition_id }}
-        run: |
-          mkdir -p out
-          npx remotion render "$COMP_ID" "out/${COMP_ID}.mp4"
-          ls -lh "out/${COMP_ID}.mp4"
-
-      - name: Assemble clean README-copy.txt bundle & upload to Google Drive
-        env:
-          JOB_FILE: ${{ inputs.job_file }}
-          COMP_ID: ${{ inputs.composition_id }}
-          DO_UPLOAD: ${{ inputs.upload_to_drive }}
-        run: |
-          VIDEO_ARG=""
-          if [ -n "$COMP_ID" ] && [ -f "video/out/${COMP_ID}.mp4" ]; then
-            VIDEO_ARG="--video video/out/${COMP_ID}.mp4"
-          fi
+          UPLOAD_FLAG=""
           if [ "$DO_UPLOAD" = "true" ] && [ -n "$RCLONE_CONFIG_GDRIVE" ]; then
-            python3 -m pipeline deliver upload --job "$JOB_FILE" $VIDEO_ARG
-          else
-            python3 -m pipeline deliver build --job "$JOB_FILE" $VIDEO_ARG
+            UPLOAD_FLAG="--upload"
           fi
+          python3 -m pipeline render run --job "$JOB_FILE" $UPLOAD_FLAG
+
+      - name: Upload preview bundle as GitHub Actions Artifact (7-day retention)
+        uses: actions/upload-artifact@v4
+        with:
+          name: fengskb-video-delivery-bundle
+          path: output/publish/
+          retention-days: 7
 
       - name: Cleanup rclone credentials
         if: always()

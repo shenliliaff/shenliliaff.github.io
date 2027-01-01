@@ -38,6 +38,7 @@ export interface XhsStatCard {
 }
 
 export interface XhsVideoProps {
+  durationInFrames?: number;
   title?: string;
   date?: string;
   tag?: string;
@@ -384,7 +385,7 @@ export const XhsVideo: React.FC<XhsVideoProps> = ({
         />
       )}
 
-      <Audio src={staticFile(audioSrc)} />
+      {audioSrc && <Audio src={staticFile(audioSrc)} />}
     </AbsoluteFill>
   );
 };
