@@ -106,6 +106,7 @@ def _resolve_cover_targets(raw_stem: str) -> tuple[str, str]:
 def process_drive_inbox(include_wechat: bool = True, archive: bool = True) -> list[dict]:
     if not _rclone_bin():
         raise FileNotFoundError("rclone is required to pull covers from Google Drive inbox")
+    _run_rclone(["mkdir", GDRIVE_INBOX_COVERS_DIR], timeout=30)
     raw = _run_rclone(["lsjson", "--files-only", GDRIVE_INBOX_COVERS_DIR], timeout=30)
     items = [
         item["Path"] for item in json.loads(raw or "[]")

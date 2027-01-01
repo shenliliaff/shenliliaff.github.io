@@ -57,9 +57,20 @@ jobs:
           printf '%s\n' "$RCLONE_CONFIG_GDRIVE" > ~/.config/rclone/rclone.conf
           chmod 600 ~/.config/rclone/rclone.conf
 
-      - name: Step 0 ($0 Pre-Production) - Drain manual Nano Banana cover inbox + free Pillow watermark trim
+      - name: Step 0 ($0 Pre-Production) - Ensure Drive folders exist & drain manual Nano Banana cover inbox
         if: env.DO_INBOX == 'true' && env.RCLONE_CONFIG_GDRIVE != ''
         run: |
+          for dir in \
+            gdrive:fengsKB-publish \
+            gdrive:fengsKB-inbox/covers \
+            gdrive:fengsKB-assets/flow-clips/wallet \
+            gdrive:fengsKB-assets/flow-clips/ai-tech \
+            gdrive:fengsKB-assets/flow-clips/workplace \
+            gdrive:fengsKB-assets/flow-clips/privacy \
+            gdrive:fengsKB-assets/bgm-pool \
+            gdrive:fengsKB-assets/self-shot; do
+            rclone mkdir "$dir"
+          done
           python3 -m pipeline cover process-inbox > /tmp/pre-inbox.json
           cat /tmp/pre-inbox.json
 
