@@ -1,4 +1,4 @@
-name: Phase 0 Cross-Platform Verify (Linux)
+name: CI Cross-Platform Verify (Linux)
 
 on:
   push:
@@ -21,7 +21,7 @@ jobs:
         with:
           fetch-depth: 0
 
-      - name: Run Python cross-platform & Phase 1 unit tests
+      - name: Run Python cross-platform, Phase 1 & Phase 2 unit tests
         run: |
           python3 -m unittest discover -s video/scripts -p "test_*.py" -v
           python3 -m unittest discover -s pipeline/tests -p "test_*.py" -v

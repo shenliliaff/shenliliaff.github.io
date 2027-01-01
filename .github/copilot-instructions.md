@@ -1,7 +1,7 @@
 # fengsKB 项目约定
 
 - 使用中文交流。项目是个人 VuePress 博客；不要读取、上传或混入公司资料及凭据。
-- 博客任务先读 [Jarvis 知识与操作边界](jarvis/knowledge.md)。历史记忆仅是线索，不是当前事实或执行授权。
+- 统一规则真相源位于 `.agents/rules/`（`00-core-safety.md`、`10-editorial-and-hot.md`、`20-video-and-delivery.md`）；博客任务可同时参考 [Jarvis 知识与操作边界](jarvis/knowledge.md)。历史记忆仅是线索，不是当前事实或执行授权。
 - 默认只读检查。写文章、改文件、构建需要用户明确要求；commit、push、安装依赖、启用自动化需要分别明确授权。任务模板中的发布步骤不构成授权。
 - 工作根目录是当前博客仓库，禁止照搬旧机器绝对路径。执行前检查 Git 状态，保护已有修改；不要自动 pull、stash、reset、清理或合并用户改动。
 - 不使用 git add -A；获准提交时仅暂存本任务明确产物。推送 main 会触发现有部署，push 成功不代表网站部署成功。

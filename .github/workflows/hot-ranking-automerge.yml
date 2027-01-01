@@ -1,0 +1,87 @@
+name: Hot Ranking 7-Gate Auto-Merge (GitHub App)
+
+on:
+  pull_request:
+    branches:
+      - main
+    types:
+      - opened
+      - synchronize
+      - reopened
+      - ready_for_review
+    paths:
+      - "data/hot/*.json"
+
+permissions:
+  contents: read
+  pull-requests: write
+
+jobs:
+  hot-ranking-gates-and-automerge:
+    name: Evaluate 7 Gates & Auto-Merge Hot-Only PR
+    if: github.event.pull_request.draft == false && github.event.pull_request.head.repo.full_name == github.repository
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout PR head (with base history)
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Fetch base branch
+        run: git fetch origin "${{ github.base_ref }}"
+
+      - name: Gates 1-5 (Author, Strict Hot-Only Scope, Schema, Append-Only, Live URLs)
+        id: gates
+        continue-on-error: true
+        run: |
+          python3 scripts/check-hot-pr-gates.py \
+            --base-ref "origin/${{ github.base_ref }}" \
+            --head-ref HEAD \
+            --author "${{ github.event.pull_request.user.login }}" \
+            --same-repo \
+            --max-new 10 \
+            --check-urls \
+            --json-out /tmp/hot-gate-report.json
+
+      - name: Stop gracefully if PR is not hot-only or failed gates
+        if: steps.gates.outcome != 'success'
+        run: |
+          echo "PR did not qualify for automatic hot-ranking merge (will remain open for manual review)."
+          cat /tmp/hot-gate-report.json || true
+
+      - name: Gate 6a - Install pnpm
+        if: steps.gates.outcome == 'success'
+        uses: pnpm/action-setup@v4
+        with:
+          version: 10
+          run_install: true
+
+      - name: Gate 6b - Setup Node.js
+        if: steps.gates.outcome == 'success'
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: pnpm
+
+      - name: Gate 6c - Full VuePress Build Verification
+        if: steps.gates.outcome == 'success'
+        env:
+          NODE_OPTIONS: --max_old_space_size=4096
+        run: pnpm run docs:build
+
+      - name: Gate 7a - Mint GitHub App Token (so merge triggers main.yml deploy)
+        if: steps.gates.outcome == 'success'
+        id: app-token
+        uses: actions/create-github-app-token@v1
+        with:
+          app-id: ${{ secrets.BOT_APP_ID }}
+          private-key: ${{ secrets.BOT_APP_PRIVATE_KEY }}
+
+      - name: Gate 7b - Squash-Merge Hot-Only PR via GitHub App
+        if: steps.gates.outcome == 'success'
+        env:
+          GH_TOKEN: ${{ steps.app-token.outputs.token }}
+          PR_NUMBER: ${{ github.event.pull_request.number }}
+        run: |
+          gh pr comment "$PR_NUMBER" --body "✅ 热点榜单 7 项自动门禁全部通过（同仓白名单作者、仅变更 \`data/hot/YYYY-MM.json\`、只增不删、5 条 keyPoints、禁 homepage、一手链接存活、VuePress 全量构建通过）。将由 GitHub App 自动合并并触发部署。"
+          gh pr merge "$PR_NUMBER" --squash --delete-branch
