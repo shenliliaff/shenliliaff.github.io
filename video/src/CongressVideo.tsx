@@ -42,7 +42,7 @@ export const CongressCover: React.FC = () => {
   const rise = spring({ frame, fps: 30, config: { damping: 200, mass: 0.7 } });
   return (
     <AbsoluteFill
-      style={{ background: "#0a0d0f", fontFamily: '"PingFang SC", "Microsoft YaHei", "Hiragino Sans GB", sans-serif' }}
+      style={{ background: "#0a0d0f", fontFamily: '"PingFang SC", "Noto Sans CJK SC", "Microsoft YaHei", "Hiragino Sans GB", sans-serif' }}
     >
       <Img
         src={staticFile("media/congress-cover-bg.png")}
@@ -105,7 +105,7 @@ export const CongressVideo: React.FC = () => {
 
   return (
     <AbsoluteFill
-      style={{ background: "#0a0d0f", fontFamily: '"PingFang SC", "Microsoft YaHei", "Hiragino Sans GB", sans-serif' }}
+      style={{ background: "#0a0d0f", fontFamily: '"PingFang SC", "Noto Sans CJK SC", "Microsoft YaHei", "Hiragino Sans GB", sans-serif' }}
     >
       {/* 背景分镜：竖屏居中 cover，左上角 AI 角标被裁掉 */}
       {CLIPS.map((c, i) => (

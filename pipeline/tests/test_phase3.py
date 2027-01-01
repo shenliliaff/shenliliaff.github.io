@@ -1,0 +1,84 @@
+"""Phase 3 unit tests: Linux CJK font fallbacks, clean publishing copy guard, delivery bundle & Drive upload."""
+
+from __future__ import annotations
+
+import json
+from pathlib import Path
+import tempfile
+import unittest
+from unittest import mock
+
+from pipeline.cli import load_and_validate_job
+from pipeline.config import REPO_ROOT
+from pipeline.render.delivery import (
+    build_delivery_bundle,
+    render_readme_copy,
+    sanitize_copy_text,
+    upload_delivery_bundle,
+)
+
+
+class Phase3RenderAndDeliveryTest(unittest.TestCase):
+    def test_video_components_include_noto_cjk_fallback(self) -> None:
+        templates = [
+            "XhsVideo.tsx",
+            "TalkingVideo.tsx",
+            "BloggerFull.tsx",
+            "CongressVideo.tsx",
+            "IronVideo.tsx",
+            "IronVideoV2.tsx",
+        ]
+        for name in templates:
+            text = (REPO_ROOT / "video" / "src" / name).read_text(encoding="utf-8")
+            self.assertIn("Noto Sans CJK SC", text, f"{name} missing Linux CJK font fallback")
+
+    def test_readme_copy_is_clean_and_blocks_forbidden_disclaimers(self) -> None:
+        job, errs = load_and_validate_job(REPO_ROOT / "jobs" / "example-2027-01-01-jd-joyai-xhs.json")
+        self.assertEqual(errs, [])
+        readme = render_readme_copy(job, extra_files=["xhs.mp4", "cover-blog.webp"])
+        self.assertIn("小红书", readme)
+        self.assertIn("Prompt 1:", readme)
+        self.assertEqual(sanitize_copy_text(readme), [])
+
+        bad_job = {**job, "title": "演示视频（由 AI 生成 1080x1920）"}
+        with self.assertRaises(ValueError):
+            render_readme_copy(bad_job)
+
+    def test_delivery_bundle_and_drive_upload(self) -> None:
+        job, _ = load_and_validate_job(REPO_ROOT / "jobs" / "example-2027-01-01-jd-joyai-xhs.json")
+        with tempfile.TemporaryDirectory() as tmp:
+            tmp_dir = Path(tmp)
+            fake_mp4 = tmp_dir / "fake.mp4"
+            fake_mp4.write_bytes(b"mp4-bytes")
+            fake_webp = tmp_dir / "cover.webp"
+            fake_webp.write_bytes(b"webp-bytes")
+
+            manifest = build_delivery_bundle(
+                job=job,
+                out_root=tmp_dir / "publish",
+                video_file=fake_mp4,
+                blog_cover=fake_webp,
+            )
+            bundle_dir = Path(manifest["bundleDir"])
+            self.assertTrue((bundle_dir / "xhs.mp4").is_file())
+            self.assertTrue((bundle_dir / "cover-blog.webp").is_file())
+            self.assertTrue((bundle_dir / "README-copy.txt").is_file())
+            self.assertTrue((bundle_dir / "delivery-manifest.json").is_file())
+
+            calls: list[list[str]] = []
+            with mock.patch("pipeline.render.delivery._rclone_bin", return_value="/usr/local/bin/rclone"), \
+                 mock.patch("pipeline.render.delivery._run_rclone", side_effect=lambda args, timeout=300: calls.append(args) or ""):
+                remote = upload_delivery_bundle(bundle_dir, job["date"], job["slug"])
+
+            self.assertEqual(remote, "gdrive:fengsKB-publish/2027-01-01/jd-joyai-first-order")
+            self.assertEqual(calls[0][0], "copy")
+            self.assertEqual(calls[0][2], remote)
+
+    def test_render_workflow_installs_noto_cjk(self) -> None:
+        wf = (REPO_ROOT / ".github" / "workflows" / "render-and-deliver.yml").read_text(encoding="utf-8")
+        self.assertIn("fonts-noto-cjk", wf)
+        self.assertIn("pipeline deliver", wf)
+
+
+if __name__ == "__main__":
+    unittest.main()

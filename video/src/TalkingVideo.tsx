@@ -90,7 +90,7 @@ export const TalkingVideo: React.FC = () => {
   const progress = Math.min(frame / TOTAL_FRAMES, 1);
 
   return (
-    <AbsoluteFill style={{ background: "#051b13", fontFamily: '"Microsoft YaHei", "PingFang SC", sans-serif' }}>
+    <AbsoluteFill style={{ background: "#051b13", fontFamily: '"Microsoft YaHei", "PingFang SC", "Noto Sans CJK SC", sans-serif' }}>
       {/* ── 背景时间轴 ── */}
       <Sequence from={0} durationInFrames={KB_IN}>
         <CoverKenBurns mode="in" durationInFrames={KB_IN} />

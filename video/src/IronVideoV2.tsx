@@ -45,7 +45,7 @@ export const IronCoverV2: React.FC = () => {
   const rise = spring({ frame, fps: 30, config: { damping: 200, mass: 0.7 } });
   return (
     <AbsoluteFill
-      style={{ background: "#0a0d0f", fontFamily: '"PingFang SC", "Microsoft YaHei", "Hiragino Sans GB", sans-serif' }}
+      style={{ background: "#0a0d0f", fontFamily: '"PingFang SC", "Noto Sans CJK SC", "Microsoft YaHei", "Hiragino Sans GB", sans-serif' }}
     >
       <Img
         src={staticFile("media/iron-cover-new.png")}
@@ -114,7 +114,7 @@ export const IronVideoV2: React.FC = () => {
 
   return (
     <AbsoluteFill
-      style={{ background: "#0a0d0f", fontFamily: '"PingFang SC", "Microsoft YaHei", "Hiragino Sans GB", sans-serif' }}
+      style={{ background: "#0a0d0f", fontFamily: '"PingFang SC", "Noto Sans CJK SC", "Microsoft YaHei", "Hiragino Sans GB", sans-serif' }}
     >
       {SEGS.map((s, i) => (
         <Sequence key={i} from={i * SEG} durationInFrames={SEG}>

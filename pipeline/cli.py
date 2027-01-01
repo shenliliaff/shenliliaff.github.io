@@ -266,6 +266,29 @@ def _cmd_job_validate(args: argparse.Namespace) -> int:
     return 0
 
 
+from pipeline.render.delivery import build_delivery_bundle, upload_delivery_bundle
+
+
+def _cmd_deliver(args: argparse.Namespace) -> int:
+    job, errs = load_and_validate_job(Path(args.job))
+    if errs:
+        print("Invalid job:", errs, file=sys.stderr)
+        return 2
+    out_root = Path(args.out_root) if args.out_root else None
+    manifest = build_delivery_bundle(
+        job=job,
+        out_root=out_root,
+        video_file=Path(args.video) if args.video else None,
+        blog_cover=Path(args.blog_cover) if args.blog_cover else None,
+        wechat_cover=Path(args.wechat_cover) if args.wechat_cover else None,
+    )
+    if args.deliver_cmd == "upload":
+        remote = upload_delivery_bundle(Path(manifest["bundleDir"]), job["date"], job["slug"])
+        manifest["uploadedTo"] = remote
+    print(json.dumps(manifest, ensure_ascii=False, indent=2))
+    return 0
+
+
 def build_parser() -> argparse.ArgumentParser:
     parser = argparse.ArgumentParser(prog="python3 -m pipeline", description=__doc__)
     sub = parser.add_subparsers(dest="group", required=True)
@@ -327,6 +350,21 @@ def build_parser() -> argparse.ArgumentParser:
     p_jv = j_sub.add_parser("validate", help="Validate a job JSON file")
     p_jv.add_argument("job")
     p_jv.set_defaults(func=_cmd_job_validate)
+
+    # deliver
+    p_del = sub.add_parser("deliver", help="Assemble standardized publishing bundle and upload to Google Drive")
+    d_sub = p_del.add_subparsers(dest="deliver_cmd", required=True)
+    for sub_name, help_text in (
+        ("build", "Assemble local README-copy.txt and media bundle"),
+        ("upload", "Assemble bundle and upload directly to gdrive:fengsKB-publish/<date>/<slug>/"),
+    ):
+        p_d = d_sub.add_parser(sub_name, help=help_text)
+        p_d.add_argument("--job", required=True)
+        p_d.add_argument("--video", default="")
+        p_d.add_argument("--blog-cover", default="")
+        p_d.add_argument("--wechat-cover", default="")
+        p_d.add_argument("--out-root", default="")
+        p_d.set_defaults(func=_cmd_deliver)
 
     return parser
 

@@ -63,6 +63,13 @@ jobs:
           cache: npm
           cache-dependency-path: video/package-lock.json
 
+      - name: Install Linux CJK fonts (Noto Sans CJK) for Chinese Remotion rendering
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq fonts-noto-cjk fontconfig
+          fc-cache -fv > /dev/null
+          fc-list :lang=zh | grep -i "Noto" | head -n 5
+
       - name: Install video dependencies
         working-directory: video
         run: npm ci
@@ -71,13 +78,15 @@ jobs:
         working-directory: video
         run: npx tsc --noEmit
 
-      - name: Verify cross-platform ffmpeg/ffprobe & unified BGM synth on Linux
+      - name: Verify cross-platform ffmpeg/ffprobe, unified BGM synth & delivery bundle on Linux
         run: |
           python3 -c "import sys; sys.path.insert(0, 'video/scripts'); import platform_utils as u; print('ffmpeg:', u.find_ffmpeg()); print('ffprobe:', u.find_ffprobe())"
           python3 -m pipeline bgm generate --out /tmp/phase1-bgm-smoke.mp3 --mood tech --provider synth --bars 2
           ls -lh /tmp/phase1-bgm-smoke.mp3
+          python3 -m pipeline deliver build --job jobs/example-2027-01-01-jd-joyai-xhs.json --out-root /tmp/fengskb-deliver-smoke
+          ls -la /tmp/fengskb-deliver-smoke/2027-01-01/jd-joyai-first-order
 
-      - name: Smoke render 1 still frame on Linux
+      - name: Smoke render 1 still frame on Linux (with Noto CJK installed)
         working-directory: video
         run: |
           npx remotion still FengsKBV2 out/smoke-frame-30.png --frame=30

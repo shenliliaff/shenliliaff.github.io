@@ -215,7 +215,7 @@ export const XhsVideo: React.FC<XhsVideoProps> = ({
 
   return (
     <AbsoluteFill
-      style={{ background: "#0c0c0d", fontFamily: '"PingFang SC", "Microsoft YaHei", "Hiragino Sans GB", sans-serif' }}
+      style={{ background: "#0c0c0d", fontFamily: '"PingFang SC", "Noto Sans CJK SC", "Microsoft YaHei", "Hiragino Sans GB", sans-serif' }}
     >
       {bg}
 

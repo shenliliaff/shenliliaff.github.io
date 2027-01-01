@@ -1,0 +1,125 @@
+name: Cloud Video Render & Google Drive Delivery (Linux)
+
+on:
+  workflow_dispatch:
+    inputs:
+      job_file:
+        description: "Path to video job JSON (e.g. jobs/example-2027-01-01-jd-joyai-xhs.json)"
+        required: true
+        default: "jobs/example-2027-01-01-jd-joyai-xhs.json"
+      composition_id:
+        description: "Optional Remotion composition ID to render (leave empty to build bundle only)"
+        required: false
+        default: ""
+      process_cover_inbox:
+        description: "Pull & convert raw covers from gdrive:fengsKB-inbox/covers/ first"
+        type: boolean
+        default: false
+      upload_to_drive:
+        description: "Upload finished delivery bundle directly to gdrive:fengsKB-publish/"
+        type: boolean
+        default: true
+
+permissions:
+  contents: read
+
+jobs:
+  render-and-deliver:
+    name: Render on Linux (Noto CJK) & Deliver to Google Drive
+    runs-on: ubuntu-latest
+    env:
+      PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
+      RCLONE_CONFIG_GDRIVE: ${{ secrets.RCLONE_CONFIG_GDRIVE }}
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Install Linux CJK fonts (Noto Sans CJK), rclone & Python media tools
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq fonts-noto-cjk fontconfig rclone
+          fc-cache -fv > /dev/null
+          fc-list :lang=zh | head -n 5
+          python3 -m pip install --quiet --upgrade pip Pillow edge-tts
+
+      - name: Configure rclone (drive.file least-privilege scope)
+        if: env.RCLONE_CONFIG_GDRIVE != ''
+        run: |
+          mkdir -p ~/.config/rclone
+          printf '%s\n' "$RCLONE_CONFIG_GDRIVE" > ~/.config/rclone/rclone.conf
+          chmod 600 ~/.config/rclone/rclone.conf
+
+      - name: Setup Node.js & video dependencies
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+          cache-dependency-path: video/package-lock.json
+
+      - name: Install video npm dependencies
+        working-directory: video
+        run: npm ci
+
+      - name: Optional - Process Google Drive manual Nano Banana cover inbox
+        if: inputs.process_cover_inbox == true && env.RCLONE_CONFIG_GDRIVE != ''
+        run: python3 -m pipeline cover process-inbox
+
+      - name: Validate job JSON
+        run: python3 -m pipeline job validate "${{ inputs.job_file }}"
+
+      - name: Fetch 7-source footage & generate mood BGM
+        id: media-prep
+        run: |
+          python3 - <<'PY'
+          import json, os, pathlib, subprocess, sys
+          job_path = pathlib.Path(os.environ["JOB_FILE"])
+          job = json.loads(job_path.read_text(encoding="utf-8"))
+          slug = job["slug"]
+          mood = job["bgm"]["mood"]
+          bars = str(job["bgm"].get("bars", 16))
+          seed = str(job.get("seed", 20270101))
+          bgm_out = pathlib.Path("video/public/media") / f"bgm-{slug}.mp3"
+          bgm_out.parent.mkdir(parents=True, exist_ok=True)
+          rc = subprocess.run([
+              sys.executable, "-m", "pipeline", "bgm", "generate",
+              "--out", str(bgm_out), "--mood", mood, "--bars", bars, "--seed", seed,
+          ]).returncode
+          if rc == 42:
+              print("::error::D9 Quota Circuit-Breaker triggered (exit 42). Task halted.")
+              sys.exit(42)
+          if rc != 0:
+              sys.exit(rc)
+          print(f"BGM ready: {bgm_out}")
+          PY
+        env:
+          JOB_FILE: ${{ inputs.job_file }}
+
+      - name: Render Remotion composition (when composition_id provided)
+        if: inputs.composition_id != ''
+        working-directory: video
+        env:
+          COMP_ID: ${{ inputs.composition_id }}
+        run: |
+          mkdir -p out
+          npx remotion render "$COMP_ID" "out/${COMP_ID}.mp4"
+          ls -lh "out/${COMP_ID}.mp4"
+
+      - name: Assemble clean README-copy.txt bundle & upload to Google Drive
+        env:
+          JOB_FILE: ${{ inputs.job_file }}
+          COMP_ID: ${{ inputs.composition_id }}
+          DO_UPLOAD: ${{ inputs.upload_to_drive }}
+        run: |
+          VIDEO_ARG=""
+          if [ -n "$COMP_ID" ] && [ -f "video/out/${COMP_ID}.mp4" ]; then
+            VIDEO_ARG="--video video/out/${COMP_ID}.mp4"
+          fi
+          if [ "$DO_UPLOAD" = "true" ] && [ -n "$RCLONE_CONFIG_GDRIVE" ]; then
+            python3 -m pipeline deliver upload --job "$JOB_FILE" $VIDEO_ARG
+          else
+            python3 -m pipeline deliver build --job "$JOB_FILE" $VIDEO_ARG
+          fi
+
+      - name: Cleanup rclone credentials
+        if: always()
+        run: rm -f ~/.config/rclone/rclone.conf

@@ -34,7 +34,7 @@ function Surface({
       style={{
         backgroundColor: ink,
         color: "#f4f5ed",
-        fontFamily: '"Microsoft YaHei", sans-serif',
+        fontFamily: '"Microsoft YaHei", "Noto Sans CJK SC", sans-serif',
         overflow: "hidden",
       }}
     >
@@ -675,7 +675,7 @@ export function BloggerFull() {
             bottom: 53,
             display: "flex",
             justifyContent: "center",
-            fontFamily: '"Microsoft YaHei", sans-serif',
+            fontFamily: '"Microsoft YaHei", "Noto Sans CJK SC", sans-serif',
           }}
         >
           <div
