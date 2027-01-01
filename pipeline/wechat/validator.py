@@ -105,6 +105,9 @@ def validate_wechat_bundle(bundle_dir: Path) -> dict:
             info["summaryLength"] = len(summary)
             if len(summary) > MAX_SUMMARY_CHARS:
                 errors.append(f"editor-notes.md 摘要 exceeds {MAX_SUMMARY_CHARS} chars ({len(summary)} chars)")
+        notes_violations = sanitize_copy_text(notes_text)
+        if notes_violations:
+            errors.append(f"editor-notes.md violates clean-copy rule: {notes_violations}")
 
     # 3. cover.png checks
     if not cover_path.is_file():
@@ -122,8 +125,8 @@ def validate_wechat_bundle(bundle_dir: Path) -> dict:
         if size_bytes > MAX_COVER_BYTES:
             warnings.append(f"cover.png exceeds 2 MB ({size_bytes // 1024} KB)")
 
-    # 4. Ensure no leftover intermediate PNG/HTML files
-    allowed = {"article.md", "editor-notes.md", "cover.png", "delivery-manifest.json"}
+    # 4. Ensure no leftover intermediate PNG/HTML files (internal prompt file is explicitly allowed)
+    allowed = {"article.md", "editor-notes.md", "cover.png", "cover-prompts.internal.txt", "delivery-manifest.json"}
     extras = [p.name for p in bundle_dir.iterdir() if p.is_file() and p.name not in allowed]
     if extras:
         errors.append(f"Unexpected extra files in WeChat deliverable dir (clean before delivery): {extras}")

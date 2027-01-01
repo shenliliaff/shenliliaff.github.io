@@ -54,20 +54,47 @@ def _load_candidate_scanner():
 
 
 class Phase5FourTrackAndSkillsTest(unittest.TestCase):
-    def test_24h_candidate_scanner_reads_real_blog_window(self) -> None:
+    def test_24h_candidate_scanner_enforces_selective_quality_gates(self) -> None:
         mod = _load_candidate_scanner()
         report = mod.scan_window(datetime(2027, 1, 1, 23, 0, tzinfo=CST))
         self.assertEqual(report["today"], "2027-01-01")
+        self.assertEqual(report["policy"], "quality_first_selective_0_to_4_tracks")
         self.assertGreaterEqual(report["windowCount"], 2)
+        self.assertGreaterEqual(report["selectedTracksCount"], 1)
         sel = report["fourTrackSelection"]
         self.assertEqual(set(sel.keys()), {"wechat", "xhs", "dy", "bili"})
-        for track in sel.values():
+        for key in report["selectedTracks"]:
+            track = sel[key]
+            self.assertIsNotNone(track)
             self.assertIn("relevance3s", track["scores"])
             self.assertIn("reason", track)
 
+        # Empty 24h window MUST produce 0 tracks and skip all 4 (NO stale 7-day fallback!)
         empty = mod.scan_window(datetime(2030, 6, 1, 8, 15, tzinfo=CST))
         self.assertTrue(empty["emptyWindow"])
+        self.assertEqual(empty["selectedTracksCount"], 0)
+        self.assertEqual(empty["selectedTracks"], [])
+        self.assertEqual(set(empty["skippedTracks"].keys()), {"wechat", "xhs", "dy", "bili"})
         self.assertIn("08:30", empty["retryHint"])
+
+        # Low-quality / off-topic single article must be skipped rather than force-filled
+        with tempfile.TemporaryDirectory() as tmp:
+            weak_blog = Path(tmp) / "2027-02-01-minor-note.md"
+            weak_blog.write_text(
+                "---\n"
+                "title: 某海外小团队更新内部测试版本号\n"
+                "date: 2027-02-01\n"
+                'writtenAt: "08:00"\n'
+                "category:\n"
+                "  - 人工智能\n"
+                "---\n\n"
+                "一条普通开发日志，与普通人钱包、日常场景无关，也没有大厂或反差数据。\n",
+                encoding="utf-8",
+            )
+            weak_rep = mod.scan_window(datetime(2027, 2, 1, 8, 15, tzinfo=CST), blog_dir=Path(tmp))
+            self.assertEqual(weak_rep["windowCount"], 1)
+            self.assertEqual(weak_rep["selectedTracksCount"], 0)
+            self.assertEqual(set(weak_rep["skippedTracks"].keys()), {"wechat", "xhs", "dy", "bili"})
 
     def test_three_platform_profiles_differ_properly(self) -> None:
         # All 3 platform example job specs validate cleanly
@@ -181,18 +208,63 @@ class Phase5FourTrackAndSkillsTest(unittest.TestCase):
             self.assertIn("120", joined)
             self.assertIn("extra files", joined)
 
-    def test_pre_production_cover_inbox_and_refactored_skills(self) -> None:
-        sync_wf = (REPO_ROOT / ".github" / "workflows" / "cover-inbox-sync.yml").read_text(encoding="utf-8")
-        self.assertIn('cron: "5 0 * * *"', sync_wf)
-        self.assertIn("pipeline cover process-inbox", sync_wf)
+    def test_unique_realistic_cover_prompts_across_all_four_pipelines(self) -> None:
+        from pipeline.cover.prompts import build_platform_cover_prompts, render_internal_cover_prompts_txt
+
+        seen_prompts: set[str] = set()
+        expected_specs = {
+            "wechat": ("1800×766", "2.35:1"),
+            "xhs": ("1200×1600", "3:4"),
+            "dy": ("1080×1920", "9:16"),
+            "bili": ("1920×1080", "16:9"),
+        }
+        title = "谷歌 Gemini 元旦取消五折优惠，价格直接翻倍"
+        body = "2027年元旦零点起，Google Gemini 批处理定价从 3.75 美元涨到 7.50 美元，账单成本翻倍。"
+        for plat, (res, ratio) in expected_specs.items():
+            info = build_platform_cover_prompts(
+                platform=plat,
+                title=title,
+                body_text=body,
+                slug="google-gemini-price",
+                date_str="2027-01-01",
+            )
+            self.assertEqual(info["resolution"], res)
+            self.assertEqual(info["aspectRatio"], ratio)
+            txt = render_internal_cover_prompts_txt(
+                platform=plat,
+                title=title,
+                body_text=body,
+                slug="google-gemini-price",
+                date_str="2027-01-01",
+            )
+            self.assertIn(res, txt)
+            self.assertIn(ratio, txt)
+            self.assertNotIn("xianxia", txt.lower())
+            self.assertNotIn("cel-shad", txt.lower())
+            self.assertIn("ZERO watermarks", txt)
+            self.assertIn("NO AI-art plastic gloss", txt)
+            for p in info["prompts"]:
+                self.assertNotIn(p, seen_prompts, f"Duplicate cover prompt detected for {plat}")
+                self.assertNotRegex(p, r"[\u4e00-\u9fff]", f"Chinese chars leaked into English prompt for {plat}")
+                self.assertNotIn("Google", p)
+                seen_prompts.add(p)
+
+        # Even 4 platforms on the exact same article produce 8 completely distinct prompts
+        self.assertEqual(len(seen_prompts), 8)
+
+    def test_removed_hot_swap_inbox_and_refactored_skills(self) -> None:
+        self.assertFalse((REPO_ROOT / ".github" / "workflows" / "cover-inbox-sync.yml").exists())
 
         render_wf = (REPO_ROOT / ".github" / "workflows" / "render-and-deliver.yml").read_text(encoding="utf-8")
-        self.assertIn("default: true", render_wf)
-        self.assertLess(render_wf.index("process-inbox"), render_wf.index("pipeline render run"))
+        self.assertNotIn("process-inbox", render_wf)
+        self.assertIn("wechat_blog != ''", render_wf)
+        self.assertIn("pipeline render run", render_wf)
 
         four_track = (REPO_ROOT / ".agents" / "automations" / "daily-four-track.md").read_text(encoding="utf-8")
         self.assertIn("08:15", four_track)
-        self.assertIn("cover process-inbox", four_track)
+        self.assertIn("值得出再出", four_track)
+        self.assertIn("cover-prompts.internal.txt", four_track)
+        self.assertNotIn("cover process-inbox", four_track)
         self.assertIn("select-daily-candidates.py", four_track)
 
         skills = [
@@ -207,6 +279,8 @@ class Phase5FourTrackAndSkillsTest(unittest.TestCase):
             self.assertNotIn("compositor-win32-x64-msvc", text, f"Legacy Windows path remains in {sk}")
             self.assertNotIn('tag: "抖音 · 画面示意"', text)
             self.assertNotIn('tag: "B站 · 画面示意"', text)
+            self.assertNotIn("cover process-inbox", text)
+            self.assertIn("cover-prompts.internal.txt", text)
             self.assertIn("pipeline", text)
 
 

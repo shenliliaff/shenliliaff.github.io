@@ -8,15 +8,13 @@ on:
       - "jobs/*.json"
       - ".github/workflows/render-and-deliver.yml"
       - "pipeline/render/**"
+      - "pipeline/cover/**"
       - "scripts/build-wechat-from-blog.py"
+      - "scripts/select-daily-candidates.py"
   workflow_dispatch:
     inputs:
-      process_cover_inbox:
-        description: "Pre-production Step ($0 free Pillow+rclone): drain gdrive:fengsKB-inbox/covers/ first"
-        type: boolean
-        default: true
       upload_to_drive:
-        description: "Upload all 4 tracks directly to gdrive:fengsKB-publish/<date>/"
+        description: "Upload produced tracks directly to gdrive:fengsKB-publish/<date>/"
         type: boolean
         default: true
       target_now:
@@ -29,26 +27,23 @@ permissions:
 
 jobs:
   step0-precheck-and-select:
-    name: Step 0-1 · Pre-Inbox ($0) + 24h 4D Auto-Selection
+    name: Step 1 · 24h Selective Quality-Gated Selection (0-4 Tracks)
     runs-on: ubuntu-latest
     env:
       RCLONE_CONFIG_GDRIVE: ${{ secrets.RCLONE_CONFIG_GDRIVE }}
-      DO_INBOX: ${{ github.event_name == 'push' && 'true' || inputs.process_cover_inbox }}
       DO_UPLOAD: ${{ github.event_name == 'push' && 'true' || inputs.upload_to_drive }}
       TARGET_NOW: ${{ inputs.target_now || '2027-01-01T23:00:00+08:00' }}
     outputs:
       wechat_blog: ${{ steps.select.outputs.wechat_blog }}
       run_date: ${{ steps.select.outputs.run_date }}
+      selected_tracks: ${{ steps.select.outputs.selected_tracks }}
     steps:
       - uses: actions/checkout@v4
 
-      - name: Install rclone & Pillow ($0 free local tools)
+      - name: Install rclone ($0 free local tools)
         run: |
           sudo apt-get update -qq
-          sudo apt-get install -y -qq rclone python3-venv
-          python3 -m venv /tmp/fengskb-pre-venv
-          /tmp/fengskb-pre-venv/bin/pip install --quiet --upgrade pip Pillow
-          echo "/tmp/fengskb-pre-venv/bin" >> "$GITHUB_PATH"
+          sudo apt-get install -y -qq rclone
 
       - name: Configure rclone (drive.file least-privilege scope)
         if: env.RCLONE_CONFIG_GDRIVE != ''
@@ -57,13 +52,7 @@ jobs:
           printf '%s\n' "$RCLONE_CONFIG_GDRIVE" > ~/.config/rclone/rclone.conf
           chmod 600 ~/.config/rclone/rclone.conf
 
-      - name: Step 0 ($0 Pre-Production) - Drain manual Nano Banana cover inbox (lightweight, zero burst calls)
-        if: env.DO_INBOX == 'true' && env.RCLONE_CONFIG_GDRIVE != ''
-        run: |
-          python3 -m pipeline cover process-inbox > /tmp/pre-inbox.json
-          cat /tmp/pre-inbox.json
-
-      - name: Step 1 - 24h Window Scan & 4-Dimensional Autonomous Selection
+      - name: Step 1 - 24h Window Scan & Selective Quality-Gated Selection
         id: select
         run: |
           mkdir -p output/selection
@@ -72,14 +61,17 @@ jobs:
           import json, os, pathlib
           data = json.loads(pathlib.Path("output/selection/four-track-selection.json").read_text(encoding="utf-8"))
           sel = data.get("fourTrackSelection") or {}
-          wc = sel.get("wechat") or {}
+          wc = sel.get("wechat")
+          selected_keys = data.get("selectedTracks") or []
           with open(os.environ["GITHUB_OUTPUT"], "a", encoding="utf-8") as fh:
-              fh.write(f"wechat_blog={wc.get('path', 'docs/blog/2027-01-01-google-gemini-flash-price-doubles.md')}\n")
+              fh.write(f"wechat_blog={wc['path'] if wc else ''}\n")
               fh.write(f"run_date={data.get('today', '2027-01-01')}\n")
-          print("Selected 4 tracks:", json.dumps({k: v["title"] for k, v in sel.items()}, ensure_ascii=False))
+              fh.write(f"selected_tracks={','.join(selected_keys)}\n")
+          print("Selected tracks:", selected_keys)
+          print("Skipped tracks:", json.dumps(data.get("skippedTracks") or {}, ensure_ascii=False))
           PY
 
-      - name: Upload 4-track selection report to Google Drive
+      - name: Upload selective report to Google Drive
         if: env.DO_UPLOAD == 'true' && env.RCLONE_CONFIG_GDRIVE != ''
         run: |
           rclone copyto output/selection/four-track-selection.json "gdrive:fengsKB-publish/${{ steps.select.outputs.run_date }}/four-track-selection.json"
@@ -89,8 +81,9 @@ jobs:
         run: rm -f ~/.config/rclone/rclone.conf
 
   track-a-wechat:
-    name: Track A · WeChat Pure Markdown + 1800x766 Cover ($0)
+    name: Track A · WeChat Pure Markdown + Realistic Cover Prompts ($0)
     needs: step0-precheck-and-select
+    if: needs.step0-precheck-and-select.outputs.wechat_blog != ''
     runs-on: ubuntu-latest
     env:
       RCLONE_CONFIG_GDRIVE: ${{ secrets.RCLONE_CONFIG_GDRIVE }}
@@ -113,7 +106,7 @@ jobs:
           printf '%s\n' "$RCLONE_CONFIG_GDRIVE" > ~/.config/rclone/rclone.conf
           chmod 600 ~/.config/rclone/rclone.conf
 
-      - name: Build, validate & deliver Track A WeChat bundle
+      - name: Build, validate & deliver Track A WeChat bundle (with WeChat cover-prompts.internal.txt)
         run: |
           UPLOAD_FLAG=""
           if [ "$DO_UPLOAD" = "true" ] && [ -n "$RCLONE_CONFIG_GDRIVE" ]; then

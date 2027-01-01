@@ -100,14 +100,44 @@ def score_candidate(title: str, text: str, risk_hits: list[str]) -> dict:
     }
 
 
-def assign_four_tracks(pool: list[dict]) -> dict[str, dict]:
-    """Autonomously select best candidate for each of the 4 tracks (diverse when >=2 candidates)."""
-    if not pool:
-        return {}
+TRACK_QUALITY_GATES: dict[str, dict[str, int]] = {
+    "wechat": {"minTotal": 13, "minSafety": 3, "minRelevance": 3, "minFit": 14},
+    "xhs": {"minTotal": 13, "minSafety": 3, "minRelevance": 3, "minFit": 14},
+    "dy": {"minTotal": 13, "minSafety": 3, "minRelevance": 3, "minFit": 15},
+    "bili": {"minTotal": 13, "minSafety": 3, "minRelevance": 3, "minFit": 14},
+}
 
-    def pick(track: str, reason_tpl: str, prefer_unused: set[str] | None = None) -> dict:
+
+def assign_four_tracks(pool: list[dict]) -> tuple[dict[str, dict | None], dict[str, str]]:
+    """Select ONLY tracks that genuinely clear quality gates (0-4 tracks; never force-fill)."""
+    selected: dict[str, dict | None] = {"wechat": None, "xhs": None, "dy": None, "bili": None}
+    skipped: dict[str, str] = {}
+
+    if not pool:
+        for track in ("wechat", "xhs", "dy", "bili"):
+            skipped[track] = "24 小时选题窗内无新稿件，遵循「值得出再出」原则跳过本轨，不硬凑旧稿。"
+        return selected, skipped
+
+    def pick(track: str, reason_tpl: str, prefer_unused: set[str] | None = None) -> dict | None:
+        gate = TRACK_QUALITY_GATES[track]
+        eligible = [
+            c for c in pool
+            if c["scores"]["total"] >= gate["minTotal"]
+            and c["scores"]["safety"] >= gate["minSafety"]
+            and c["scores"]["relevance3s"] >= gate["minRelevance"]
+            and c["scores"]["platformFit"][track] >= gate["minFit"]
+        ]
+        if not eligible:
+            best = max(pool, key=lambda c: c["scores"]["platformFit"][track])
+            skipped[track] = (
+                f"窗口内无稿件达到本轨门槛（最高适配分 {best['scores']['platformFit'][track]}/{gate['minFit']}，"
+                f"总分 {best['scores']['total']}/{gate['minTotal']}，安全度 {best['scores']['safety']}/{gate['minSafety']}），"
+                "宁缺毋滥跳过本轨。"
+            )
+            return None
+
         ranked = sorted(
-            pool,
+            eligible,
             key=lambda c: (
                 c["scores"]["platformFit"][track] + (1 if prefer_unused and c["slug"] not in prefer_unused else 0),
                 c["scores"]["safety"],
@@ -125,22 +155,34 @@ def assign_four_tracks(pool: list[dict]) -> dict[str, dict]:
             "scores": top["scores"],
             "needsDesensitize": top["needsDesensitize"],
             "riskKeywords": top["riskKeywords"],
-            "reason": reason_tpl.format(title=top["title"], total=top["scores"]["total"], rel=top["scores"]["relevance3s"], safe=top["scores"]["safety"]),
+            "reason": reason_tpl.format(
+                title=top["title"],
+                total=top["scores"]["total"],
+                rel=top["scores"]["relevance3s"],
+                safe=top["scores"]["safety"],
+            ),
         }
 
-    wechat_pick = pick("wechat", "综合与深度最高（总分 {total}/20，安全度 {safe}/5），适合公众号结构化深挖：《{title}》")
-    used = {wechat_pick["slug"]}
-    xhs_pick = pick("xhs", "钱包/生活场景 3 秒相关性强（{rel}/5，安全度 {safe}/5），适合小红书生活化口播：《{title}》", prefer_unused=used)
-    used.add(xhs_pick["slug"])
-    dy_pick = pick("dy", "强反差数字与 2 秒防坑钩子突出（总分 {total}/20），适合抖音快切二选一互动：《{title}》")
-    bili_pick = pick("bili", "信息密度与「怎么算账/真相」深度足（总分 {total}/20），适合 B 站 42-50s 深度拆解：《{title}》")
+    used: set[str] = set()
+    wc = pick("wechat", "达到公众号深度门槛（总分 {total}/20，安全度 {safe}/5），值得出：《{title}》")
+    if wc:
+        selected["wechat"] = wc
+        used.add(wc["slug"])
 
-    return {
-        "wechat": wechat_pick,
-        "xhs": xhs_pick,
-        "dy": dy_pick,
-        "bili": bili_pick,
-    }
+    xhs = pick("xhs", "钱包/生活场景 3 秒相关性达标（{rel}/5，安全度 {safe}/5），值得出小红书：《{title}》", prefer_unused=used)
+    if xhs:
+        selected["xhs"] = xhs
+        used.add(xhs["slug"])
+
+    dy = pick("dy", "反差数字与 2 秒防坑钩子达标（总分 {total}/20），值得出抖音：《{title}》")
+    if dy:
+        selected["dy"] = dy
+
+    bili = pick("bili", "信息密度与「为什么/怎么算」深度达标（总分 {total}/20），值得出 B 站：《{title}》")
+    if bili:
+        selected["bili"] = bili
+
+    return selected, skipped
 
 
 def scan_window(now_cst: datetime, window_hours: int = 24, blog_dir: Path = BLOG_DIR) -> dict:
@@ -148,8 +190,6 @@ def scan_window(now_cst: datetime, window_hours: int = 24, blog_dir: Path = BLOG
     start_dt = end_dt - timedelta(hours=window_hours)
 
     candidates: list[dict] = []
-    recent_fallback: list[dict] = []
-    fallback_start = end_dt - timedelta(days=7)
 
     for md_path in sorted(blog_dir.glob("*.md"), reverse=True):
         if md_path.name.endswith("-monthly-review.md"):
@@ -184,12 +224,10 @@ def scan_window(now_cst: datetime, window_hours: int = 24, blog_dir: Path = BLOG
         }
         if start_dt <= pub_dt <= end_dt:
             candidates.append(entry)
-        elif fallback_start <= pub_dt < start_dt and len(recent_fallback) < 6:
-            recent_fallback.append(entry)
 
     candidates.sort(key=lambda x: x["scores"]["total"], reverse=True)
-    selection_pool = candidates if candidates else recent_fallback
-    assignments = assign_four_tracks(selection_pool)
+    assignments, skipped = assign_four_tracks(candidates)
+    active_tracks = [k for k, v in assignments.items() if v is not None]
 
     return {
         "today": end_dt.strftime("%Y-%m-%d"),
@@ -197,9 +235,12 @@ def scan_window(now_cst: datetime, window_hours: int = 24, blog_dir: Path = BLOG
         "windowEnd": end_dt.isoformat(),
         "windowCount": len(candidates),
         "emptyWindow": len(candidates) == 0,
-        "retryHint": "窗口暂无文章，若当前早于 08:30 请延至 08:30 后复查一次" if not candidates else "",
+        "retryHint": "窗口暂无文章，若当前早于 08:30 请延至 08:30 后复查一次；仍无则今日零产出" if not candidates else "",
+        "policy": "quality_first_selective_0_to_4_tracks",
+        "selectedTracks": active_tracks,
+        "selectedTracksCount": len(active_tracks),
+        "skippedTracks": skipped,
         "candidates": candidates,
-        "recentFallback": recent_fallback if len(candidates) < 4 else [],
         "fourTrackSelection": assignments,
     }
 

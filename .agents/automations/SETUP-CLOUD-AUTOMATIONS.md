@@ -1,16 +1,15 @@
 # Antigravity Web Cloud Automations 配置手册（4 条定时任务 · 1:1 承接原 WorkBuddy 全部任务）
 
-> 目标：让你在 **Mac 关机** 状态下，靠 **Google AI Pro 自带的 Antigravity Cloud Automations + GitHub Actions** 零额外 API 费全自动承接你原先 WorkBuddy 的 **全部 4 条定时任务**（外加 1 条 GitHub Actions 自动前置封面收件箱同步）。
+> 目标：让你在 **Mac 关机** 状态下，靠 **Google AI Pro 自带的 Antigravity Cloud Automations + GitHub Actions** 零额外 API 费全自动承接全部 **4 条定时任务**（按质择优、值得出再出，每条产出的管线自带独立写实科技封面提示词 `cover-prompts.internal.txt`，由你之后按 Nano Banana 额度手动生图即可，不再维护复杂的封面收件箱热替换流程）。
 
 ---
 
 ## 0. 每日自动运行时间轴（Asia/Shanghai）
 
 ```text
-07:40  [Antigravity Cloud #1] 每日 AI 前沿动态（写 1–2 篇博客 + 封面 + 热点榜单 PR）
-08:05  [GitHub Actions 自动]  cover-inbox-sync.yml（自动清空 gdrive:fengsKB-inbox/covers/ 手动精修封面）
-08:15  [Antigravity Cloud #2] 每日四轨内容生产（先复检封面收件箱 → 公众号 1 篇 + 小红书/抖音/B站各 1 条 → 直传 Drive）
-21:00  [Antigravity Cloud #3] AI 动态·晚间补跑（亚欧当天最多补 1 篇 + 热点榜单 PR）
+07:40  [Antigravity Cloud #1] 每日 AI 前沿动态（按质写 0–2 篇博客 + 热点榜单 PR）
+08:15  [Antigravity Cloud #2] 每日按质择优内容生产（值得出再出 0–4 轨：公众号/小红书/抖音/B站各自独立生成 + 独立写实 cover-prompts.internal.txt → 直传 Drive）
+21:00  [Antigravity Cloud #3] AI 动态·晚间补跑（亚欧当天值得写才补最多 1 篇 + 热点榜单 PR）
 月末23:00 [Antigravity Cloud #4] 每月 AI 时事总结（28–31 日先判真正月末，核查撰稿 + NotebookLM 打包清单）
 ```
 
@@ -31,9 +30,9 @@
 
 | # | 任务名称 | 北京时间（UTC Cron） | 粘贴指令（直接复制） |
 |---|---|---|---|
-| 1 | `fengsKB-morning-brief` | 每天 `07:40`（`40 23 * * *`） | `读取 .agents/rules/ 全部规则，严格按照 .agents/automations/morning-brief.md 执行今日早报任务。绝不直推 main；遇任何配额上限立刻停机并通知我。` |
-| 2 | `fengsKB-daily-four-track` | 每天 `08:15`（`15 0 * * *`） | `读取 .agents/rules/ 全部规则与 .github/skills/ 下 4 个平台 skill，严格按照 .agents/automations/daily-four-track.md 执行每日四轨内容生产（先清空封面收件箱，再独立生产公众号+小红书+抖音+B站，质量优先、不 commit/push）。遇配额上限立刻停机通知我。` |
-| 3 | `fengsKB-evening-brief` | 每天 `21:00`（`0 13 * * *`） | `读取 .agents/rules/ 全部规则，严格按照 .agents/automations/evening-brief.md 执行晚间亚欧补跑任务。绝不直推 main；遇配额上限立刻停机通知我。` |
-| 4 | `fengsKB-monthly-review` | 每月 28–31 日 `23:00`（`0 15 28-31 * *`） | `读取 .agents/rules/ 全部规则，严格按照 .agents/automations/monthly-review.md 执行月末复盘任务（先判断今天是否真正月末）。绝不直推 main；遇配额上限立刻停机通知我。` |
+| 1 | `fengsKB-morning-brief` | 每天 `07:40`（`40 23 * * *`） | `读取 .agents/rules/ 全部规则，严格按照 .agents/automations/morning-brief.md 执行今日早报任务（无过关选题直接零产出）。绝不直推 main；遇任何配额上限立刻停机并通知我。` |
+| 2 | `fengsKB-daily-four-track` | 每天 `08:15`（`15 0 * * *`） | `读取 .agents/rules/ 全部规则与 .github/skills/ 下 4 个平台 skill，严格按照 .agents/automations/daily-four-track.md 执行每日按质择优内容生产（不必强求四轨全出，值得出的轨道才出；每个产出管线自带独立不重复的写实科技感 cover-prompts.internal.txt，不 commit/push）。遇配额上限立刻停机通知我。` |
+| 3 | `fengsKB-evening-brief` | 每天 `21:00`（`0 13 * * *`） | `读取 .agents/rules/ 全部规则，严格按照 .agents/automations/evening-brief.md 执行晚间亚欧补跑任务（宁缺毋滥）。绝不直推 main；遇任何配额上限立刻停机并通知我。` |
+| 4 | `fengsKB-monthly-review` | 每月 28–31 日 `23:00`（`0 15 28-31 * *`） | `读取 .agents/rules/ 全部规则，严格按照 .agents/automations/monthly-review.md 执行月末复盘任务（先判断今天是否真正月末）。绝不直推 main；遇任何配额上限立刻停机并通知我。` |
 
-> 说明：每天 `08:05` 的前置封面收件箱同步（`.github/workflows/cover-inbox-sync.yml`）与热点榜单 7 门禁自动合并（`.github/workflows/hot-ranking-automerge.yml`）均由 **GitHub Actions 自动托管**，合入 `main` 后零配置自动运行。
+> 说明：热点榜单 7 门禁自动合并（`.github/workflows/hot-ranking-automerge.yml`）与云端视频渲染交付（`.github/workflows/render-and-deliver.yml`）由 **GitHub Actions 自动托管**，合入 `main` 后零配置自动运行；原 `cover-inbox-sync.yml` 已移除，所有平台封面改为各轨自带独立 `cover-prompts.internal.txt` 供作者按额度手动生图。

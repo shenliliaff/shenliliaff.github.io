@@ -17,6 +17,10 @@ import re
 import shutil
 
 from pipeline.config import GDRIVE_PUBLISH_DIR, REPO_ROOT
+from pipeline.cover.prompts import (
+    build_platform_cover_prompts,
+    render_internal_cover_prompts_txt,
+)
 from pipeline.media_sources.gdrive_pool import _rclone_bin, _run_rclone
 from pipeline.render.profiles import (
     get_profile,
@@ -56,29 +60,24 @@ def sanitize_copy_text(text: str) -> list[str]:
     return hits
 
 
-def default_cover_prompts(job: dict) -> list[str]:
-    """Build 2 internal-only manual Nano Banana cover prompts (NEVER mixed into publishing copy)."""
-    title = job.get("title", "")
-    topic = job.get("topic", "ai-tech")
-    theme_scene = {
-        "wallet": "a luminous jade ledger and floating golden coins dissolving into glowing digital light streams in an atmospheric pavilion",
-        "ai-tech": "a translucent celestial crystal astrolabe illuminating a serene studio desk with emerald accent light (#00893D)",
-        "workplace": "an airy sunlit modern scholar studio blending traditional ink architecture with subtle floating holographic scrolls",
-        "privacy": "an ornate translucent jade seal guarding glowing sound-wave ribbons inside a quiet mist-filled courtyard",
-    }.get(topic, "a serene architectural courtyard illuminated by warm golden hour light and subtle emerald accents (#00893D)")
+def _job_content_text(job: dict) -> str:
+    sentences = (job.get("narration") or {}).get("sentences") or []
+    plain_sents = [s["text"] if isinstance(s, dict) else str(s) for s in sentences]
+    alt_titles = job.get("altTitles") or []
+    tags = job.get("tags") or []
+    return "\n".join([*alt_titles, *plain_sents, " ".join(tags)])
 
-    return [
-        (
-            f"Oriental xianxia 3D animated film still inspired by '{title}', adult proportions, stylized animated features, "
-            f"subsurface scattering, cinematic warm-and-emerald (#00893D accent) lighting, {theme_scene}, "
-            "3:2 aspect ratio, clean composition, ultra-detailed, zero text, zero watermark, no logos."
-        ),
-        (
-            f"2D theatrical anime film still with ink-cel shading inspired by '{title}', clean atmospheric depth, "
-            f"{theme_scene}, warm daylight with subtle emerald (#00893D) rim highlight, "
-            "3:2 aspect ratio, balanced negative space, zero text, zero watermark, no letters."
-        ),
-    ]
+
+def default_cover_prompts(job: dict) -> list[str]:
+    """Build 2 platform-specific, content-grounded photorealistic tech cover prompts (NEVER mixed into publishing copy)."""
+    info = build_platform_cover_prompts(
+        platform=job.get("platform", "xhs"),
+        title=job.get("title", ""),
+        body_text=_job_content_text(job),
+        slug=job.get("slug", ""),
+        date_str=job.get("date", ""),
+    )
+    return list(info["prompts"])
 
 
 def render_companion_markdown(job: dict, extra_files: list[str] | None = None) -> str:
@@ -189,11 +188,13 @@ def build_delivery_bundle(
     (bundle_dir / "README-copy.txt").write_text(companion_text, encoding="utf-8")
 
     # Internal-only cover prompt file (strictly separated from publishing copy!)
-    prompts = job.get("coverPrompts") or default_cover_prompts(job)
-    internal_prompts = (
-        f"# 内部手动制图参考（勿复制到发布正文）\n"
-        f"1: {prompts[0]}\n"
-        f"2: {prompts[1] if len(prompts) > 1 else prompts[0]}\n"
+    internal_prompts = render_internal_cover_prompts_txt(
+        platform=job["platform"],
+        title=job["title"],
+        body_text=_job_content_text(job),
+        slug=job["slug"],
+        date_str=job["date"],
+        custom_prompts=job.get("coverPrompts"),
     )
     (bundle_dir / "cover-prompts.internal.txt").write_text(internal_prompts, encoding="utf-8")
 
