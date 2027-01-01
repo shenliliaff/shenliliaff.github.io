@@ -21,9 +21,12 @@ jobs:
         with:
           fetch-depth: 0
 
-      - name: Run Python cross-platform unit tests
+      - name: Run Python cross-platform & Phase 1 unit tests
         run: |
           python3 -m unittest discover -s video/scripts -p "test_*.py" -v
+          python3 -m unittest discover -s pipeline/tests -p "test_*.py" -v
+          python3 scripts/validate-hot.py
+          python3 -m pipeline job validate jobs/example-2027-01-01-jd-joyai-xhs.json
 
       - name: Install pnpm
         uses: pnpm/action-setup@v4
@@ -37,13 +40,11 @@ jobs:
           node-version: 20
           cache: pnpm
 
-      - name: Build Docs & Measure Baseline
+      - name: Build Docs & Measure Baseline (4GB heap after hot-ranking split)
         env:
-          NODE_OPTIONS: --max_old_space_size=8192
+          NODE_OPTIONS: --max_old_space_size=4096
         run: |
           start_ts=$(date +%s)
-          pnpm run docs:prepare-reading
-          pnpm run docs:prepare-blog
           pnpm run docs:build
           end_ts=$(date +%s)
           echo "Docs build elapsed: $((end_ts - start_ts))s"
@@ -70,9 +71,11 @@ jobs:
         working-directory: video
         run: npx tsc --noEmit
 
-      - name: Verify cross-platform ffmpeg/ffprobe resolution
+      - name: Verify cross-platform ffmpeg/ffprobe & unified BGM synth on Linux
         run: |
           python3 -c "import sys; sys.path.insert(0, 'video/scripts'); import platform_utils as u; print('ffmpeg:', u.find_ffmpeg()); print('ffprobe:', u.find_ffprobe())"
+          python3 -m pipeline bgm generate --out /tmp/phase1-bgm-smoke.mp3 --mood tech --provider synth --bars 2
+          ls -lh /tmp/phase1-bgm-smoke.mp3
 
       - name: Smoke render 1 still frame on Linux
         working-directory: video

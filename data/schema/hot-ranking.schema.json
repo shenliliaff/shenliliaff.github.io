@@ -1,0 +1,103 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://ai.upcloudtech.cn/schema/hot-ranking.schema.json",
+  "title": "fengsKB Monthly Hot Ranking",
+  "description": "Monthly list of verified first-hand AI hot events stored in data/hot/YYYY-MM.json.",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+      "id",
+      "title",
+      "summary",
+      "org",
+      "category",
+      "date",
+      "heat",
+      "authority",
+      "precision",
+      "sourceName",
+      "sourceUrl"
+    ],
+    "properties": {
+      "id": {
+        "type": "string",
+        "pattern": "^[a-z0-9][a-z0-9-]{2,96}$"
+      },
+      "title": {
+        "type": "string",
+        "minLength": 4
+      },
+      "summary": {
+        "type": "string",
+        "minLength": 10
+      },
+      "keyPoints": {
+        "type": "array",
+        "minItems": 1,
+        "items": {
+          "type": "string",
+          "minLength": 4
+        }
+      },
+      "org": {
+        "type": "string",
+        "minLength": 1
+      },
+      "category": {
+        "type": "string",
+        "enum": [
+          "模型发布",
+          "产品发布",
+          "安全对齐",
+          "硬件航天",
+          "行业动态",
+          "学术公益",
+          "开源项目"
+        ]
+      },
+      "date": {
+        "type": "string",
+        "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+      },
+      "heat": {
+        "type": "number",
+        "minimum": 1,
+        "maximum": 100
+      },
+      "authority": {
+        "type": "string",
+        "enum": ["official", "verified"]
+      },
+      "precision": {
+        "type": "string",
+        "enum": ["exact", "section", "homepage"]
+      },
+      "sourceName": {
+        "type": "string",
+        "minLength": 2
+      },
+      "sourceUrl": {
+        "type": "string",
+        "pattern": "^https?://"
+      },
+      "refs": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["name", "url"],
+          "properties": {
+            "name": { "type": "string", "minLength": 1 },
+            "url": { "type": "string", "pattern": "^https?://" }
+          }
+        }
+      },
+      "article": {
+        "type": "string",
+        "pattern": "^(/blog/)?[0-9]{4}-[0-9]{2}-[0-9]{2}-[a-z0-9-]+\\.(html|md)$"
+      }
+    }
+  }
+}

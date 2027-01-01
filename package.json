@@ -6,9 +6,10 @@
   "scripts": {
     "docs:prepare-reading": "node scripts/prepare-reading.mjs",
     "docs:prepare-blog": "node scripts/prepare-blog.mjs",
-    "predocs:dev": "pnpm run docs:prepare-reading && pnpm run docs:prepare-blog",
+    "docs:prepare-hot": "node scripts/prepare-hot.mjs",
+    "predocs:dev": "pnpm run docs:prepare-reading && pnpm run docs:prepare-blog && pnpm run docs:prepare-hot",
     "docs:dev": "vuepress-vite dev docs --clean-cache",
-    "predocs:build": "pnpm run docs:prepare-reading && pnpm run docs:prepare-blog",
+    "predocs:build": "pnpm run docs:prepare-reading && pnpm run docs:prepare-blog && pnpm run docs:prepare-hot",
     "docs:build": "vuepress-vite build docs --clean-cache",
     "docs:clean-dev": "vuepress-vite dev docs --clean-cache",
     "docs:update-package": "pnpm dlx vp-update",

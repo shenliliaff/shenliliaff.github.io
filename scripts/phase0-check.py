@@ -74,9 +74,16 @@ def _dir_stats(directory: Path, suffix: str | None = None) -> dict:
 
 
 def collect_report() -> dict:
+    hot_dir = REPO_ROOT / "data" / "hot"
     hot_file = REPO_ROOT / "docs" / ".vuepress" / "data" / "hot-ranking.ts"
-    hot_text = hot_file.read_text(encoding="utf-8") if hot_file.is_file() else ""
-    hot_items = len(re.findall(r'^\s*id:\s*"', hot_text, flags=re.MULTILINE))
+    if hot_dir.is_dir() and list(hot_dir.glob("*.json")):
+        hot_files = sorted(hot_dir.glob("*.json"))
+        hot_bytes = sum(p.stat().st_size for p in hot_files)
+        hot_items = sum(len(json.loads(p.read_text(encoding="utf-8"))) for p in hot_files)
+    else:
+        hot_bytes = hot_file.stat().st_size if hot_file.is_file() else 0
+        hot_text = hot_file.read_text(encoding="utf-8") if hot_file.is_file() else ""
+        hot_items = len(re.findall(r'^\s*id:\s*"', hot_text, flags=re.MULTILINE))
 
     blog_dir = REPO_ROOT / "docs" / "blog"
     blog_posts = [
@@ -117,8 +124,8 @@ def collect_report() -> dict:
         },
         "baseline": {
             "blog_posts": len(blog_posts),
-            "hot_ranking_bytes": hot_file.stat().st_size if hot_file.is_file() else 0,
-            "hot_ranking_mb": round(hot_file.stat().st_size / (1024 * 1024), 2) if hot_file.is_file() else 0,
+            "hot_ranking_bytes": hot_bytes,
+            "hot_ranking_mb": round(hot_bytes / (1024 * 1024), 2),
             "hot_ranking_items": hot_items,
             "covers": _dir_stats(REPO_ROOT / "docs" / ".vuepress" / "public" / "covers"),
             "dist_html": _dir_stats(REPO_ROOT / "docs" / ".vuepress" / "dist", suffix=".html"),

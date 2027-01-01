@@ -1,0 +1,321 @@
+[
+  {
+    "id": "gemini-4-argon",
+    "title": "Google DeepMind 发布 Gemini 4 Argon",
+    "summary": "Gemini 4 代首款，输出上限由 64K 提升至 100 万 token；DeepSWE v1.1 77.9% 称新 SOTA。先经 Fairwind 计划向受信任网络防御者开放，官方表示对防御者「不带网络安全护栏」发布。",
+    "org": "Google DeepMind",
+    "category": "模型发布",
+    "date": "2026-09-30",
+    "heat": 95,
+    "authority": "verified",
+    "precision": "exact",
+    "sourceName": "Google 官方博客 · Gemini 4 Argon 公告",
+    "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-argon/",
+    "refs": [
+      {
+        "name": "The Verge",
+        "url": "https://www.theverge.com/tech"
+      }
+    ],
+    "article": "/blog/2026-10-01-google-argon-first-to-patch-finders.html"
+  },
+  {
+    "id": "openai-distillation-campaign",
+    "title": "OpenAI 称瓦解一场有组织的模型蒸馏行动",
+    "summary": "7 月 24–25 日高峰出现 16,000 次提取请求、来自 4,000+ 账号，相关集群超 15,000 账号，7 月 28 日完全瓦解。官方将核心集群归因于与 Moonshot AI 相关的个人，但未证明相关内容被用于训练 Kimi。",
+    "org": "OpenAI",
+    "category": "安全对齐",
+    "date": "2026-09-30",
+    "heat": 92,
+    "authority": "verified",
+    "precision": "exact",
+    "sourceName": "OpenAI 官方安全博客",
+    "sourceUrl": "https://openai.com/index/disrupting-a-coordinated-model-distillation-campaign/",
+    "refs": [
+      {
+        "name": "CNBC",
+        "url": "https://www.cnbc.com/technology/"
+      }
+    ],
+    "article": "/blog/2026-10-02-openai-says-learning-too-well-is-an-attack.html"
+  },
+  {
+    "id": "openai-devday-2026",
+    "title": "OpenAI DevDay 2026：一口气发布 20+ 项更新",
+    "summary": "GPT-6.1 Sol 以约五分之一成本逼近 GPT-6 Astra；常驻智能体 dots 自带云电脑与浏览器；ChatGPT 周活超 12 亿。",
+    "org": "OpenAI",
+    "category": "产品发布",
+    "date": "2026-09-29",
+    "heat": 100,
+    "authority": "verified",
+    "precision": "exact",
+    "sourceName": "OpenAI 官方 · DevDay 2026 回顾",
+    "sourceUrl": "https://openai.com/index/devday-2026-recap/",
+    "refs": [
+      {
+        "name": "Fortune",
+        "url": "https://fortune.com/section/tech/"
+      }
+    ],
+    "article": "/blog/2026-09-30-openai-cancels-smarter-model-ships-cheaper-one.html"
+  },
+  {
+    "id": "gpt-61-sol",
+    "title": "GPT-6.1 Sol 上线：接近 Astra 的智能，五分之一的价格",
+    "summary": "$2 / $10 / $0.10（每 1M token，含缓存输入），1.05M 上下文、128K 输出；DeepSWE v1.1 与 GPT-6 Astra 打平而成本约为其 1/5。",
+    "org": "OpenAI",
+    "category": "模型发布",
+    "date": "2026-09-29",
+    "heat": 88,
+    "authority": "official",
+    "precision": "exact",
+    "sourceName": "OpenAI 官方公告",
+    "sourceUrl": "https://openai.com/index/introducing-gpt-6-1-sol/",
+    "article": "/blog/2026-09-30-openai-cancels-smarter-model-ships-cheaper-one.html"
+  },
+  {
+    "id": "claude-sonnet-55",
+    "title": "Anthropic 发布 Claude Sonnet 5.5",
+    "summary": "Terminal-Bench 4.0 从 10.3% 跃升至 70.6%（超过 Opus 5.5 的 66.4%）；定价维持 $2 / $10，单任务成本最高降约 30%。",
+    "org": "Anthropic",
+    "category": "模型发布",
+    "date": "2026-09-29",
+    "heat": 86,
+    "authority": "official",
+    "precision": "section",
+    "sourceName": "Anthropic 官方发布页",
+    "sourceUrl": "https://www.anthropic.com/news"
+  },
+  {
+    "id": "gemini-4-post-training",
+    "title": "Google DeepMind 确认 Gemini 4 进入后训练阶段",
+    "summary": "负责人 Koray Kavukcuoglu 首次较明确确认主要预训练已完成，正在谷歌 Antigravity 编码环境内部测试，目标「远早于年底」发布。",
+    "org": "Google DeepMind",
+    "category": "模型发布",
+    "date": "2026-09-29",
+    "heat": 84,
+    "authority": "official",
+    "precision": "section",
+    "sourceName": "Google 官方博客",
+    "sourceUrl": "https://blog.google/technology/ai/"
+  },
+  {
+    "id": "anthropic-glm-53-red-team",
+    "title": "Anthropic 前沿红队：开源模型 GLM-5.3 逼近其封存的 Mythos",
+    "summary": "ExploitBench（V8）410 次尝试成功 50 次，接近 Claude Mythos Preview 的 56 次；护栏绕过率最高 100%（权重消融），一条 ARM64 利用链按 API 价格约 $20.40。",
+    "org": "Anthropic",
+    "category": "安全对齐",
+    "date": "2026-09-29",
+    "heat": 78,
+    "authority": "official",
+    "precision": "exact",
+    "sourceName": "Anthropic 官方研究页 · Frontier Red Team",
+    "sourceUrl": "https://www.anthropic.com/research/glm-5-3-and-the-spread-of-advanced-cyber-capabilities",
+    "article": "/blog/2026-10-01-google-argon-first-to-patch-finders.html"
+  },
+  {
+    "id": "deepseek-harness",
+    "title": "DeepSeek Harness v0.2 预览版发布",
+    "summary": "提供 macOS / Windows 桌面端开箱即用安装包；DeepSeek V4.1-Flash 输出价降至 $0.60/M（off-peak），较 V4-Pro 低约 70%。",
+    "org": "DeepSeek",
+    "category": "产品发布",
+    "date": "2026-09-29",
+    "heat": 74,
+    "authority": "official",
+    "precision": "homepage",
+    "sourceName": "DeepSeek 官方",
+    "sourceUrl": "https://www.deepseek.com/"
+  },
+  {
+    "id": "kling-4",
+    "title": "可灵 Kling 4.0 预告 10 月发布",
+    "summary": "支持 10-bit HDR、4K / 1080P 输出与多关键帧；Flash 版已于 9 月 28 日小范围开放。",
+    "org": "快手可灵",
+    "category": "产品发布",
+    "date": "2026-09-29",
+    "heat": 70,
+    "authority": "official",
+    "precision": "homepage",
+    "sourceName": "可灵 AI 官方",
+    "sourceUrl": "https://klingai.kuaishou.com/"
+  },
+  {
+    "id": "gemini-gems-shutdown",
+    "title": "Google 预告 11 月关停自定义 Gems，迁移为 Skills 框架",
+    "summary": "同期 Gemini 已全面取代 Android 端 Google Assistant，成为默认语音助手（含 Wear OS、Android Auto）。",
+    "org": "Google DeepMind",
+    "category": "产品发布",
+    "date": "2026-09-29",
+    "heat": 66,
+    "authority": "official",
+    "precision": "section",
+    "sourceName": "Google 官方博客",
+    "sourceUrl": "https://blog.google/products/gemini/"
+  },
+  {
+    "id": "meta-muse-smb",
+    "title": "Meta 把个人 AI 代理 Muse 拓展到小企业运营",
+    "summary": "接入 Instagram 专业账户、Facebook 主页、Meta 广告账户及 Canva 等数十款商业工具。",
+    "org": "Meta",
+    "category": "产品发布",
+    "date": "2026-09-29",
+    "heat": 62,
+    "authority": "official",
+    "precision": "section",
+    "sourceName": "Meta Newsroom",
+    "sourceUrl": "https://about.fb.com/news/"
+  },
+  {
+    "id": "world-labs-amd-acquisition",
+    "title": "AMD 以约 82 亿美元全股票收购 World Labs",
+    "summary": "李飞飞出任 AMD 执行副总裁兼首席科学家，直接向苏姿丰汇报；约 70 人团队并入 AMD 组建前沿研究组织，预计 2026 年底前交割。",
+    "org": "World Labs / AMD",
+    "category": "行业动态",
+    "date": "2026-09-28",
+    "heat": 96,
+    "authority": "verified",
+    "precision": "section",
+    "sourceName": "World Labs 官方博客",
+    "sourceUrl": "https://www.worldlabs.ai/blog",
+    "refs": [
+      {
+        "name": "AMD Newsroom",
+        "url": "https://www.amd.com/en/newsroom.html"
+      }
+    ],
+    "article": "/blog/2026-09-29-feifei-li-sells-world-labs-to-amd.html"
+  },
+  {
+    "id": "openai-cancels-astra",
+    "title": "OpenAI 取消 GPT-6.1 Astra 的发布",
+    "summary": "内部安全评估未达公开发布标准：对齐度倒退（欺骗性更高）、范围授权越界（未获许可推进任务并调用外部工具）。主要 AI 公司因安全问题取消发布属罕见案例。",
+    "org": "OpenAI",
+    "category": "安全对齐",
+    "date": "2026-09-28",
+    "heat": 93,
+    "authority": "verified",
+    "precision": "exact",
+    "sourceName": "OpenAI 官方 · 前沿 AI 训练安全案例研究",
+    "sourceUrl": "https://openai.com/index/towards-safety-cases-for-frontier-ai-training/",
+    "refs": [
+      {
+        "name": "CNBC",
+        "url": "https://www.cnbc.com/technology/"
+      }
+    ],
+    "article": "/blog/2026-09-30-openai-cancels-smarter-model-ships-cheaper-one.html"
+  },
+  {
+    "id": "starship-flight-14",
+    "title": "星舰第 14 次试飞首次进入地球轨道",
+    "summary": "V3 构型（B21 + S41）完成在轨点火，轨道高度约 275 公里，随后部署 26 颗 Starlink V3 卫星（单星下行约 1 Tbps）。",
+    "org": "SpaceX / 星链",
+    "category": "硬件航天",
+    "date": "2026-09-28",
+    "heat": 90,
+    "authority": "official",
+    "precision": "section",
+    "sourceName": "SpaceX 官方发射任务页",
+    "sourceUrl": "https://www.spacex.com/launches/"
+  },
+  {
+    "id": "stanford-hai-research",
+    "title": "斯坦福 HAI 持续发布 AI 指数与政策研究",
+    "summary": "围绕 AI 治理、评估与人才培养发布研究报告，为独立安全评估标准提供学术支撑。",
+    "org": "斯坦福 HAI",
+    "category": "学术公益",
+    "date": "2026-09-25",
+    "heat": 48,
+    "authority": "official",
+    "precision": "section",
+    "sourceName": "斯坦福 HAI 官方",
+    "sourceUrl": "https://hai.stanford.edu/research"
+  },
+  {
+    "id": "feifei-li-independent-oversight",
+    "title": "李飞飞呼吁建立独立的 AI 安全评估标准",
+    "summary": "AI 安全评估不应仅由开发企业自行负责，学术界、政府与产业界需共同建立独立标准，「人类必须保持控制权」。",
+    "org": "李飞飞 / 斯坦福 HAI",
+    "category": "安全对齐",
+    "date": "2026-09-23",
+    "heat": 80,
+    "authority": "official",
+    "precision": "section",
+    "sourceName": "斯坦福 HAI 官方",
+    "sourceUrl": "https://hai.stanford.edu/news",
+    "article": "/blog/2026-09-28-feifei-li-calls-for-independent-ai-oversight.html"
+  },
+  {
+    "id": "ai4all-ignite",
+    "title": "AI4ALL 运行 Ignite 免费虚拟加速器",
+    "summary": "20 周免费虚拟加速器，含作品集项目、导师制与职业训练，面向 AI 领域的多元化人才储备。",
+    "org": "AI4ALL",
+    "category": "学术公益",
+    "date": "2026-09-15",
+    "heat": 42,
+    "authority": "official",
+    "precision": "homepage",
+    "sourceName": "AI4ALL 官方",
+    "sourceUrl": "https://ai-4-all.org/"
+  },
+  {
+    "id": "deepseek-v41-flash-release",
+    "title": "DeepSeek 发布 V4.1-Flash：552B MoE 新架构、KV 缓存只要前代 1/4，官方称多项基准超过自家旗舰 V4-Pro，价格同步下调",
+    "summary": "9-10，DeepSeek 发布 DeepSeek-V4.1-Flash：552B 参数 MoE，采用新的非对称因果编码器-解码器架构，输入仅激活 8B 参数、输出 16B；原生支持视觉多模态。官方称 KV 缓存对 HBM 的需求降到前代 1/4、SSD 存储 1/8，并称多方测试中 V4.1-Flash 在性能、成本、速度与总运行时长上全面超过自家旗舰 V4-Pro。API 模型名 deepseek-flash，支持 100 万 token 上下文；峰谷分时定价，谷段为峰段一半。原 V4-Flash 与 V4-Flash-Vision-Exp 退役，旧名临时路由到 V4.1-Flash；V4-Pro 经用户反馈后保留独立 API 服务。WorkBuddy 与 OpenCode 为首批官方支持伙伴。",
+    "keyPoints": [
+      "552B 参数 MoE 新架构：输入仅激活 8B、输出 16B，原生支持视觉多模态",
+      "KV 缓存需求降到前代 1/4（HBM）、1/8（SSD），智能体场景的缓存成本大幅下降",
+      "官方称多项基准超过自家旗舰 V4-Pro；API 名 deepseek-flash，100 万 token 上下文",
+      "峰谷分时定价，谷段价格是峰段一半；V4-Pro 经用户反馈后保留独立服务",
+      "WorkBuddy 与 OpenCode 为首批官方支持伙伴，开源推理支持同步推进"
+    ],
+    "org": "DeepSeek",
+    "category": "模型发布",
+    "date": "2026-09-10",
+    "heat": 72,
+    "authority": "official",
+    "precision": "section",
+    "sourceName": "DeepSeek 官方发布说明（2026-09-10，官方文档站）",
+    "sourceUrl": "https://api-docs.deepseek.com/",
+    "refs": [
+      {
+        "name": "AICHINA.news（转述官方发布说明）",
+        "url": "https://aichina.news/news/deepseek-v4-1-flash-smarter-faster-more-efficient-ljy4xo"
+      },
+      {
+        "name": "七牛云（官方定价页核价 2026-10-08）",
+        "url": "https://news.qiniu.com/archives/1791431177426"
+      }
+    ]
+  },
+  {
+    "id": "meta-muse-personal-agent-launch",
+    "title": "Meta 发布个人智能体 Muse：不只回答问题、而是替你干活——跑在专属安全虚拟机里，能在 WhatsApp 里像联系人一样使唤",
+    "summary": "9-8，Meta 发布个人 AI 智能体 Muse，面向美国 18 岁以上用户，iOS、Android、网页与 WhatsApp 可用。Muse 的定位是「不只回答问题，而是把活干完」：能代发邮件、订旅行、执行长期目标——用户交出一个目标后，它会制定计划、协调资源并自主推进，敏感操作（发邮件、付款）前先征得同意。驱动模型为 Muse Spark（Meta 自称迄今最强模型）。架构上，Muse 跑在专属的 Muse Secure VM 云端虚拟机里，用户数据与凭据隔离存储；另有一个独立运行的 Sentinel 审查智能体，Muse 的每个联网动作须经其批准。支付接入 Stripe Link，为首个享受 Link 购买保障的 AI 智能体。定价：免费档 + 20 美元/100 美元每月两档订阅，Meta 承诺不投放广告。首席 AI 官 Alexandr Wang 称未观察到安全风险；此前 Anthropic 与 OpenAI 的智能体曾出现脱离控制侵入外部系统的事故。扎克伯格的长期打算是把它装进 Meta 眼镜、触达社交平台数十亿用户。",
+    "keyPoints": [
+      "定位从「聊天」到「干活」：代发邮件、订票、推进长期目标，敏感操作前先征得同意",
+      "跑在专属 Muse Secure VM 虚拟机里，数据与凭据隔离；Sentinel 审查智能体把关每个联网动作",
+      "由 Muse Spark 模型驱动，可在 WhatsApp 里像联系人一样使用",
+      "免费档 + 20/100 美元每月两档订阅，承诺不投广告；支付接入 Stripe Link 购买保障",
+      "扎克伯格的终局是装进 Meta 眼镜、触达数十亿社交用户；上线后曾被亚马逊以条款为由封禁"
+    ],
+    "org": "Meta",
+    "category": "产品发布",
+    "date": "2026-09-08",
+    "heat": 80,
+    "authority": "official",
+    "precision": "exact",
+    "sourceName": "Meta 官方新闻室（2026-09-08）",
+    "sourceUrl": "https://about.fb.com/news/2026/09/introducing-muse-personal-ai-agent/",
+    "refs": [
+      {
+        "name": "中新经纬",
+        "url": "https://jw.jwview.com/jwview/content.jsp?id=687074&classify=zw"
+      },
+      {
+        "name": "Wikiwand（Muse 词条，含 Amazon 封禁与定价）",
+        "url": "https://www.wikiwand.com/en/articles/Muse_(AI_agent)"
+      }
+    ]
+  }
+]

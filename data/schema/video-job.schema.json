@@ -1,0 +1,80 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://ai.upcloudtech.cn/schema/video-job.schema.json",
+  "title": "fengsKB Video Production Job",
+  "description": "Unified cross-platform job definition replacing duplicated per-slug fetch-clips and generate-bgm scripts.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["slug", "date", "platform", "topic", "title", "media", "bgm", "narration"],
+  "properties": {
+    "slug": { "type": "string", "pattern": "^[a-z0-9][a-z0-9-]{2,80}$" },
+    "date": { "type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$" },
+    "platform": { "type": "string", "enum": ["xhs", "dy", "bili"] },
+    "topic": {
+      "type": "string",
+      "enum": ["wallet", "ai-tech", "workplace", "privacy"],
+      "description": "High-reach content theme used to prioritize Google Drive flow-clips/<topic>/."
+    },
+    "title": { "type": "string", "minLength": 2, "maxLength": 36 },
+    "seed": { "type": "integer" },
+    "batch": { "type": "string", "default": "r1" },
+    "media": {
+      "type": "object",
+      "required": ["slots"],
+      "properties": {
+        "orientation": { "type": "string", "enum": ["portrait", "landscape", "any"], "default": "portrait" },
+        "minWidth": { "type": "integer", "default": 1280 },
+        "minBrightness": { "type": "number", "default": 95.0 },
+        "maxDarkRatio": { "type": "number", "default": 0.35 },
+        "slots": {
+          "type": "array",
+          "minItems": 3,
+          "maxItems": 6,
+          "items": {
+            "type": "object",
+            "required": ["name", "query", "sceneType"],
+            "properties": {
+              "name": { "type": "string" },
+              "query": { "type": "string" },
+              "sceneType": { "type": "string" },
+              "sources": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "enum": ["flow-clips", "self-shot", "pixabay", "mixkit", "wikimedia", "nasa", "internet-archive"]
+                }
+              },
+              "mixkitId": { "type": "integer" },
+              "mixkitSlug": { "type": "string" }
+            }
+          }
+        }
+      }
+    },
+    "bgm": {
+      "type": "object",
+      "required": ["mood"],
+      "properties": {
+        "mood": { "type": "string", "enum": ["alert", "tech", "daily", "deep"] },
+        "provider": { "type": "string", "enum": ["pool-or-synth", "pool", "synth"], "default": "pool-or-synth" },
+        "bpm": { "type": "number" },
+        "transpose": { "type": "integer" },
+        "bars": { "type": "integer", "default": 20 }
+      }
+    },
+    "narration": {
+      "type": "object",
+      "required": ["voice", "sentences"],
+      "properties": {
+        "voice": { "type": "string" },
+        "fps": { "type": "integer", "default": 30 },
+        "sentences": {
+          "type": "array",
+          "minItems": 6,
+          "maxItems": 14,
+          "items": { "type": ["string", "object"] }
+        }
+      }
+    }
+  }
+}

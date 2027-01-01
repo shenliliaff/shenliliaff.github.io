@@ -41,3 +41,10 @@ docs/course/
 # 运营中台本地运行数据与缓存
 ops/dashboard/data/
 ops/dashboard/__pycache__/
+
+# 由 scripts/prepare-hot.mjs 在构建前从 data/hot/*.json 生成
+docs/.vuepress/data/hot-ranking.generated.ts
+
+# Python 字节码与管线本地临时缓存
+**/__pycache__/
+pipeline/.cache/
