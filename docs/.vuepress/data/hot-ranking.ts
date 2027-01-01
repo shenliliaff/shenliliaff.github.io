@@ -60,10 +60,36 @@ export interface HotItem {
   article?: string;
 }
 
-export const hotRankingUpdatedAt = "2027-01-01";
+export const hotRankingUpdatedAt = "2027-01-02";
 
 /** 榜单数据：组件按 date 降序（最新在上）渲染，同日按 heat 降序 */
 export const hotRanking: HotItem[] = [
+  {
+    id: "claude-sift-chat-titles-location-0101",
+    title: "Claude 聊天标题被发给反诈公司 Sift 两年半：逐字引用你的提示词，网页地址与位置一并外泄",
+    summary: "2026 年 12 月 31 日晚，Anthropic 首席技术官 Rahul Patil 在 X 发文道歉，承认反应过于迟缓；官方 support 页披露，2024 年 6 月至 2026 年 12 月，Claude 网页版与桌面端（所有套餐，含 Team/Enterprise 企业客户）将聊天、项目与 Artifact 标题误发给反欺诈供应商 Sift，少数情况下还含移动端位置数据。聊天标题多由 Claude 自动生成，但「也可能逐字引用用户的提示词，且用户可自行编辑」；通过带预填提示词的链接打开 Claude 时，页面地址可能包含该提示词。完整对话、API 请求与响应均未外泄；Sift 承诺不用于训练模型、正配合删除数据。受影响产品不含 Claude API、Amazon Bedrock、Google Vertex AI、Microsoft Foundry、终端版 Claude Code（CLI）、第三方（3P）模式桌面端及 Claude for Government。此前 12 月底 Claude 桌面端被曝隐藏扫描模块 Umber Finch，12-30 已有美国付费用户提起集体诉讼。修复指引：移动端升到 1.260709 及以上、网页版刷新标签页、桌面端重启。",
+    keyPoints: [
+      "12-31 深夜 Anthropic CTO Rahul Patil 发文道歉，承认「跟用户沟通动作太慢」",
+      "2024-06 至 2026-12 共两年半，网页版+桌面端所有套餐的聊天/项目/Artifact 标题被发给反诈商 Sift",
+      "标题可能逐字引用用户提示词；带预填提示词的页面地址、少数移动端位置数据一并外泄",
+      "完整对话与 API 请求响应未外泄；Sift 承诺不用于训练、正删除，企业客户同样中招",
+      "这是继桌面端 Umber Finch 扫描器、12-30 集体诉讼后 Anthropic 一周内第二起隐私事件",
+    ],
+    org: "Anthropic / Sift",
+    category: "安全对齐",
+    date: "2027-01-01",
+    heat: 92,
+    authority: "official",
+    precision: "exact",
+    sourceName: "Anthropic 官方帮助中心《Chat titles and location data erroneously shared with our fraud prevention provider》（2027-01-01）",
+    sourceUrl: "https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider",
+    refs: [
+      { name: "澎湃新闻《偷扫电脑、外传数据，Anthropic跨年夜道歉》（1-1）", url: "https://www.thepaper.cn/newsDetail_forward_34834930" },
+      { name: "虎嗅《Claude承认，他们把你和AI的聊天全扬了》（1-1）", url: "https://www.huxiu.com/article/4919096.html" },
+      { name: "华尔街见闻《Anthropic工程主管道歉：承认隐私处理失误》（1-1）", url: "https://wallstreetcn.com/articles/3789367" },
+    ],
+    article: "2027-01-02-claude-sift-chat-titles",
+  },
   {
     id: "southcn-ai-training-elderly-scam-0101",
     title: "交 6479 元学 AI 带货，发了 84 条视频赚回 0.4 元：南都调查「月入过万」直播课围猎中老年人",
