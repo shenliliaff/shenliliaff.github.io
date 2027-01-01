@@ -283,6 +283,24 @@ class Phase5FourTrackAndSkillsTest(unittest.TestCase):
             self.assertIn("cover-prompts.internal.txt", text)
             self.assertIn("pipeline", text)
 
+        brief_skills = [
+            REPO_ROOT / ".github" / "skills" / "morning-brief" / "SKILL.md",
+            REPO_ROOT / ".github" / "skills" / "evening-brief" / "SKILL.md",
+        ]
+        for sk in brief_skills:
+            self.assertTrue(sk.is_file(), f"Missing brief skill: {sk}")
+            text = sk.read_text(encoding="utf-8")
+            self.assertIn("data/hot/YYYY-MM.json", text)
+            self.assertIn("validate-hot.py", text)
+            self.assertIn("PR-A", text)
+            self.assertIn("PR-B", text)
+            self.assertIn("三不写", text)
+            self.assertIn("王小波", text)
+            self.assertNotIn("ck_t_", text)
+            self.assertNotIn("buddy-image-processing.py", text)
+            self.assertNotIn("C:/Users/anfeng", text)
+            self.assertNotIn("git push origin main", text)
+
 
 if __name__ == "__main__":
     unittest.main()
