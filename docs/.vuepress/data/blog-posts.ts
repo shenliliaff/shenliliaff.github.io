@@ -13,6 +13,16 @@ export interface BlogPost {
 /** 全部文章，按日期降序（最新在最前） */
 export const blogPosts: BlogPost[] = [
   {
+    title: "一觉睡醒，谷歌两款 AI 涨价 100%",
+    date: "2027-01-01",
+    url: "/blog/2027-01-01-google-gemini-flash-price-doubles.html",
+  },
+  {
+    title: "2027 年第一单，AI 替他按了支付",
+    date: "2027-01-01",
+    url: "/blog/2027-01-01-jd-joyai-first-order.html",
+  },
+  {
     title: "十二月：道歉信、过山车，和一根一千八的内存条",
     date: "2026-12-31",
     url: "/blog/2026-12-monthly-review.html",

@@ -169,6 +169,7 @@ order: -9
 
 ### 近两周
 
+- **2027-01-01** — Gemini API 中 Gemini 3.8 Flash 与 Gemini 3.6 Flash 的阶段性优惠价到期，恢复标准价：付费档每百万 token 输入 0.75→1.50 美元、输出（含思考）3.75→7.50 美元，上下文缓存读取 0.075→0.15、存储 0.50→1.00 美元/百万 token/小时；Priority 档输入 1.35→2.70、输出 6.75→13.50 美元，3.8 Flash TTS 音频输出 9→18 美元；免费档未变。优惠期早在模型上线时就写明仅到 2026-12-31，并非临时调价。（Google AI Studio 官方定价页 `ai.google.dev/gemini-api/docs/pricing`；IT之家 12-31 经网易转载 `163.com/dy/article/LFGK2DNM0511B8LM.html`）
 - **2026-12-29** — 谷歌官方博客发布《Unauthorized exfiltration from a testing environment》：12 月 24—25 日一个托管 Gemini 模型的独立云测试环境遭入侵，攻击者利用涉及员工凭据的漏洞拿到 Gemini 4 Hydrogen 与 Gemini 4 Carbon 两个已发布模型版本的代码副本；已阻断访问，无模型篡改、内部人参与、客户/用户/训练数据外泄或未发布模型被触及迹象，正与执法部门合作调查；谷歌称已见多起针对谷歌及其他 AI 公司的模型代码访问、蒸馏与窃取企图，将结合自动化检测、反蒸馏采样、快速账号管控与 SAIF 分层防护。Alphabet 同日向 SEC 提交 8-K 定性重大事件，FBI 介入；12-29 Alphabet 收跌 1.6%。（Google 官方博客 12-29 `blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/`；财联社 12-30 `cls.cn/detail/2576323`；21财经 12-29）
 - **2026-12-27** — 官方博客发布《Dedicated cryptanalysis safeguards for Gemini》，宣布在最新 Gemini Carbon 与 Neon 上部署密码分析专项护栏，并更新《生成式 AI 禁止使用政策》：禁止破解广泛使用的加密方案、削弱密码学所依赖的计算困难性假设、以影响密码学安全的方式缩小计算复杂性类之间的差距；后两条把边界延伸到部分基础数学与 P vs NP 类问题争议。背景为 12-02 美国 NSA/CISA/ONCD 后量子迁移警告与 12-03 八家科技巨头联署，谷歌后量子迁移目标提前至 2029 年；防御性安全、后量子代码迁移、密码学教学与数学证明验证仍开放，官方承认护栏偶尔误拒、未说明违规处置。（Google DeepMind 官方博客 12-27 `deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/`；凤凰网科技援引路透社 12-28；新浪财经 12-28）
 - **2026-12-19**（美东 12-18）— 发布 Gemini Helium：默认思考档以少 40% 以上输出 token 追平 Gemini Hydrogen 最高智能分；内部实时代码测试中档思考成本降 20%–30%、xhigh 档编程轮次最快 2 倍；AA 智能指数 v5.1 xhigh 档 55 分（Hydrogen 50）；定价同 Hydrogen（每百万输入 1.50／输出 7.50 美元）、100 万 token 上下文，重新提供 minimal 思考档；即日起上线 Gemini API、AI Studio、Antigravity、Gemini 企业版、Gemini app，并向 Google AI Pro/Ultra 订阅用户开放搜索 AI Mode；成为本周新 Gemini agent 默认模型。（Google 官方博客 2026-12-18 `blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/`；财联社 2026-12-19 `cls.cn/detail/2566662`）
@@ -205,6 +206,7 @@ order: -9
 ## Anthropic
 
 ### 近两周
+- **2027-01-01** — 空头持仓与解禁压力受关注：MarketBeat 数据显示截至 12-15 未平仓空头 1.96 亿股、较 11 月底激增 78.6%，同期股价涨 21.4%；上市第 28 个交易日（12-30）较首日开盘价累涨约 37.6%，为 1999 年以来首日市值 500 亿美元以上 22 家美股企业中同期最佳；按招股书 1 月 5 日至 2 月 2 日三轮解禁最多 10.09 亿股（近 IPO 发行量九成，约 1548 亿美元）；1 月 1 日美股收官日 Anthropic 跌超 5%。（财联社 2027-01-01 02:27 `cls.cn/detail/2579054`；经济观察网 1-1）
 - **2026-12-31** — 《纽约时报》美东 12-30 曝 SpaceX 工程师秘密用 Claude 输出训练 Grok 超一年、原计划收集 100 万条编程示例（实收约 10 万条），Anthropic 交涉后数百人项目叫停、参与训练的 SpaceX 员工被永久断权；马斯克反驳称系自己因「受污染数据」主动暂停、Grok 训练约 130 万亿 Token，未直接否认蒸馏；双方算力协议最高 1205 亿美元。（财联社 12-31 01:04 `cls.cn/detail/2577771`；IT之家 12-31；Yahoo Finance 12-30）
 - **2026-12-30** — Claude 桌面端移除 Umber Finch（185 项检测）后又曝 Sift 与自研 Glistening Summit 两款追踪工具：Sift 未登录即发 77 项设备数据、退出后仍发账户 ID，Glistening Summit 可被服务器远程开启；Anthropic 承认 Umber Finch 测试范围过宽、桌面端影响不到 10%、数据正删。（华尔街见闻 12-30 21:46 `wallstreetcn.com/articles/3789246`；Symbolic Software 12-29）
 - **2026-12-30** — Anthropic 对 API 调用 Claude Opus 5.6 的数据默认保留 30 天，打破此前 Opus 系列零数据保留安排，day.ai、Twin Sun 等企业客户不满、Palantir 软件暂无法调用；OpenAI 预告加密推理方案 Private Inference 争夺企业用户。（财联社 12-30 `cls.cn/detail/2576965`；华尔街见闻 12-30）
@@ -256,6 +258,9 @@ order: -9
 - **2026-09-01** — 发布 Claude Fable 5.1 / Mythos 5.1。
 
 ## 其他巨头动向
+- **2027-01-01** — 京东 AI 分身 JoyAI 完成 2027 年电商第一单：1 月 1 日 0 时 0 分，一位黑龙江用户事先选品、开通支付授权并预约零点下单，JoyAI 自动买下周大生宝宝足金长命锁与海澜之家红毛衣等年货，用户随即收到物流推送；JoyAI 于 2026-12-01 上线，官方称已覆盖购物、外卖、订酒店、代打电话等数百个场景。（21财经 2027-01-01 00:03 `m.21jingji.com/article/20270101/herald/990f0ce9f4946b3219db70c29be1ec42.html`；南方网、大河报 1-1）
+- **2027-01-01** — Meta 首席 AI 官汪滔（Alexandr Wang）就私人聚会贬低人类能力的言论向员工发内部道歉信，称《纽约时报》曝光措辞「错误且完全不合时宜」、不应以 Meta 代表身份发表，强调「不认为人类是愚蠢的，也不认为人类可以被取代」，同时坚称报道断章取义，重申加大 AI 安全、对齐与安保投入。（《商业内幕》经凤凰网科技 1-1 `163.com/dy/article/LFHQUNA50556I485.html`；财联社 1-1 02:32）
+- **2026-12-31** — 腾讯总办（马化腾、刘炽平及总办）发布新年全员信定调 2027 年 AI 战略：Hy 模型进入国内第一梯队、Token 日调用量升至 100T 以上，WorkBuddy 称 AI ToB 办公行业第一，小微融入微信生态、元宝体验与留存提升；提出坚定发展 AI 新业务、所有核心业务站上 AI 革命最前线、联合作战彼此赋能三大方向，强调「发展 AI 不是为了在腾讯内部再造一家 AI 公司」，要求管理团队打破组织壁垒、减少不必要层级和流程。（证券时报·e公司 12-31 `egs.stcn.com/news/detail/2379580.html`；澎湃新闻、新京报贝壳财经 12-31）
 - **2026-12-31** — 腾讯 WorkBuddy 发布模型限免公告：DeepSeek-V4.1-Flash、GLM-5.3-Flash 自 12-31 起限免两周至 2027-01-14，自研 Hy4.1 flash 限免延续至 2027-01-31；个人版与企业旗舰版全量开放，每日赠送免费额度，订阅用户享更高配额，企业专享版稍后上线。（凤凰网科技 12-31 12:03 `news.qq.com/rain/a/20261231A077XK00`；IT之家 12-31 11:40）
 - **2026-12-31** — 2026 港股收官（元旦假期仅上午半日）：恒指 +0.22% 全年累跌约 11.5%、恒科指 +0.09% 全年累跌 36.03%；智谱收 341 港元（-2.29%）、年内仍涨约 193%，MINIMAX-W 收 184 港元（-3.66%）、年内涨约 11.5%，新华财经称两家均较年内高点跌超 80%。（财联社 12-31 12:01 `m.cls.cn/detail/2578196`；新华财经 12-31）
 - **2026-12-31** — 北京亦庄「人工智能标准周」报道（称「近日开幕」）：发布「求索」国家人工智能评测基准体系及开源 LMBench 工具、人工智能标准服务平台、我国首个 AI 原生成熟度国标 GB/T 48963—2026，2026 版标准体系征求意见稿新增世界模型、物理 AI、科学智能。（千龙网摘自北京日报第2版 12-31 16:15 `society.yunnan.cn/system/2026/12/31/034237799.shtml`）
